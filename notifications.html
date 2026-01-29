@@ -1,0 +1,689 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, user-scalable=yes, viewport-fit=cover">
+    <meta name="description" content="KIUMA Notifications - Stay updated with latest announcements and events">
+    <meta name="theme-color" content="#4CAF50">
+    <meta name="mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <title>Notifications - KIUMA</title>
+    <link rel="manifest" href="manifest.json">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="styles-mobile.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body class="notifications-page">
+    <!-- Navigation Menu -->
+    <nav class="nav-menu" id="navMenu">
+        <div class="nav-header">
+            <span class="nav-close" id="navClose"><i class="fas fa-times"></i></span>
+        </div>
+        <ul class="nav-list">
+            <li><a href="index.html" class="nav-link"><i class="fas fa-home"></i> Home</a></li>
+            <li><a href="about.html" class="nav-link"><i class="fas fa-info-circle"></i> About</a></li>
+            <li><a href="values.html" class="nav-link"><i class="fas fa-heart"></i> Values</a></li>
+            <li><a href="programs.html" class="nav-link"><i class="fas fa-book"></i> Programs</a></li>
+            <li><a href="quran.html" class="nav-link"><i class="fas fa-quran"></i> Quran</a></li>
+            <li><a href="counselling.html" class="nav-link"><i class="fas fa-comments"></i> Counselling</a></li>
+            <li><a href="activities.html" class="nav-link"><i class="fas fa-running"></i> Activities</a></li>
+            <li><a href="events.html" class="nav-link"><i class="fas fa-calendar-alt"></i> Events</a></li>
+            <li><a href="leadership.html" class="nav-link"><i class="fas fa-users"></i> Leadership</a></li>
+            <li><a href="contact.html" class="nav-link"><i class="fas fa-phone"></i> Contact</a></li>
+            <li><a href="library.html" class="nav-link"><i class="fas fa-book-open"></i> Library</a></li>
+            <li><a href="media.html" class="nav-link"><i class="fas fa-photo-video"></i> Media</a></li>
+            <li><a href="ask-question.html" class="nav-link"><i class="fas fa-question-circle"></i> Ask Question</a></li>
+            <li><a href="join-programs.html" class="nav-link"><i class="fas fa-user-plus"></i> Join Programs</a></li>
+            <li><a href="notifications.html" class="nav-link active"><i class="fas fa-bell"></i> Notifications</a></li>
+            <li><a href="pay.html" class="nav-link"><i class="fas fa-credit-card"></i> Pay</a></li>
+            <li><a href="join-us.html" class="nav-link"><i class="fas fa-hand-holding-heart"></i> Join Us</a></li>
+        </ul>
+    </nav>
+
+    <!-- Main Container -->
+    <div class="container">
+        <!-- Header -->
+        <header class="header">
+            <div class="header-content">
+                <button class="menu-toggle" id="menuToggle"><i class="fas fa-bars"></i></button>
+                <h1 class="page-title">Notifications</h1>
+                <button class="notifications-btn" id="notificationsBtn">
+                    <i class="fas fa-bell"></i>
+                    <span class="badge" id="notificationBadge">0</span>
+                </button>
+            </div>
+        </header>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <!-- Notifications Header -->
+            <section class="notifications-header">
+                <div class="card">
+                    <div class="card-header">
+                        <h3><i class="fas fa-bell"></i> Notifications</h3>
+                        <div class="notification-actions">
+                            <button class="btn btn-sm btn-ghost" onclick="markAllAsRead()">
+                                <i class="fas fa-check-double"></i> Mark All Read
+                            </button>
+                            <button class="btn btn-sm btn-ghost" onclick="clearAllNotifications()">
+                                <i class="fas fa-trash"></i> Clear All
+                            </button>
+                        </div>
+                    </div>
+                    <div class="card-body">
+                        <div class="notification-filters">
+                            <button class="filter-tab active" data-filter="all">All</button>
+                            <button class="filter-tab" data-filter="unread">Unread</button>
+                            <button class="filter-tab" data-filter="events">Events</button>
+                            <button class="filter-tab" data-filter="programs">Programs</button>
+                            <button class="filter-tab" data-filter="announcements">Announcements</button>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Notifications List -->
+            <section class="notifications-list">
+                <div id="notificationsContainer">
+                    <!-- Notifications will be loaded here -->
+                </div>
+            </section>
+
+            <!-- Notification Settings -->
+            <section class="notification-settings">
+                <div class="card">
+                    <div class="card-header">
+                        <h3><i class="fas fa-cog"></i> Notification Settings</h3>
+                    </div>
+                    <div class="card-body">
+                        <div class="settings-list">
+                            <div class="setting-item">
+                                <div class="setting-info">
+                                    <h4>Push Notifications</h4>
+                                    <p>Receive notifications on your device</p>
+                                </div>
+                                <label class="switch">
+                                    <input type="checkbox" id="pushNotifications" checked>
+                                    <span class="slider"></span>
+                                </label>
+                            </div>
+
+                            <div class="setting-item">
+                                <div class="setting-info">
+                                    <h4>Event Reminders</h4>
+                                    <p>Get notified about upcoming events</p>
+                                </div>
+                                <label class="switch">
+                                    <input type="checkbox" id="eventReminders" checked>
+                                    <span class="slider"></span>
+                                </label>
+                            </div>
+
+                            <div class="setting-item">
+                                <div class="setting-info">
+                                    <h4>Program Updates</h4>
+                                    <p>Stay updated with program changes</p>
+                                </div>
+                                <label class="switch">
+                                    <input type="checkbox" id="programUpdates" checked>
+                                    <span class="slider"></span>
+                                </label>
+                            </div>
+
+                            <div class="setting-item">
+                                <div class="setting-info">
+                                    <h4>Prayer Times</h4>
+                                    <p>Daily prayer time notifications</p>
+                                </div>
+                                <label class="switch">
+                                    <input type="checkbox" id="prayerNotifications" checked>
+                                    <span class="slider"></span>
+                                </label>
+                            </div>
+
+                            <div class="setting-item">
+                                <div class="setting-info">
+                                    <h4>Weekly Newsletter</h4>
+                                    <p>Receive weekly updates via email</p>
+                                </div>
+                                <label class="switch">
+                                    <input type="checkbox" id="newsletterNotifications">
+                                    <span class="slider"></span>
+                                </label>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <!-- Bottom Navigation -->
+        <nav class="bottom-nav">
+            <a href="index.html" class="nav-link">
+                <i class="fas fa-home"></i>
+                <span>Home</span>
+            </a>
+            <a href="programs.html" class="nav-link">
+                <i class="fas fa-book"></i>
+                <span>Programs</span>
+            </a>
+            <a href="events.html" class="nav-link">
+                <i class="fas fa-calendar"></i>
+                <span>Events</span>
+            </a>
+            <a href="pay.html" class="nav-link">
+                <i class="fas fa-credit-card"></i>
+                <span>Pay</span>
+            </a>
+            <a href="join-us.html" class="nav-link" id="accountNavItem">
+                <i class="fas fa-user-circle"></i>
+                <span id="accountNavText">Join</span>
+            </a>
+        </nav>
+    </div>
+
+    <!-- JavaScript -->
+    <script src="js/app.js"></script>
+    <script src="js/navigation.js"></script>
+    <script>
+        // Global variables
+        let notifications = [];
+        let currentFilter = 'all';
+
+        // Initialize page
+        document.addEventListener('DOMContentLoaded', function() {
+            // Initialize navigation
+            if (typeof initNavigation === 'function') {
+                initNavigation();
+            }
+            
+            // Check authentication
+            checkAuthState();
+            
+            // Load notifications
+            loadNotifications();
+            
+            // Initialize filters
+            initFilters();
+            
+            // Initialize settings
+            initSettings();
+            
+            // Request notification permission
+            requestNotificationPermission();
+        });
+
+        // Check authentication state
+        function checkAuthState() {
+            const userData = localStorage.getItem('userData');
+            const accountNavText = document.getElementById('accountNavText');
+            
+            if (userData) {
+                try {
+                    const user = JSON.parse(userData);
+                    if (user.name) {
+                        if (accountNavText) accountNavText.textContent = 'Account';
+                        const accountIcon = document.querySelector('#accountNavItem i');
+                        if (accountIcon) accountIcon.className = 'fas fa-user';
+                    }
+                } catch (e) {
+                    console.error('Error parsing user data:', e);
+                }
+            }
+        }
+
+        // Load notifications
+        function loadNotifications() {
+            const saved = localStorage.getItem('kiumaNotifications');
+            if (saved) {
+                notifications = JSON.parse(saved);
+            } else {
+                // Create sample notifications
+                notifications = [
+                    {
+                        id: 1,
+                        title: 'Weekly Halaqa',
+                        message: 'Join us every Thursday for Islamic studies',
+                        type: 'programs',
+                        date: new Date(Date.now() - 2 * 60 * 60 * 1000).toISOString(),
+                        read: false,
+                        icon: 'fas fa-book-reader',
+                        color: 'bg-primary'
+                    },
+                    {
+                        id: 2,
+                        title: 'Ramadan Preparation',
+                        message: 'Special programs starting next month',
+                        type: 'events',
+                        date: new Date(Date.now() - 5 * 60 * 60 * 1000).toISOString(),
+                        read: false,
+                        icon: 'fas fa-calendar-alt',
+                        color: 'bg-warning'
+                    },
+                    {
+                        id: 3,
+                        title: 'Membership Dues',
+                        message: 'Please clear your membership dues for this year',
+                        type: 'announcements',
+                        date: new Date(Date.now() - 24 * 60 * 60 * 1000).toISOString(),
+                        read: true,
+                        icon: 'fas fa-credit-card',
+                        color: 'bg-info'
+                    },
+                    {
+                        id: 4,
+                        title: 'New Arabic Class',
+                        message: 'Registration now open for beginner Arabic classes',
+                        type: 'programs',
+                        date: new Date(Date.now() - 3 * 24 * 60 * 60 * 1000).toISOString(),
+                        read: true,
+                        icon: 'fas fa-language',
+                        color: 'bg-success'
+                    },
+                    {
+                        id: 5,
+                        title: 'Community Service',
+                        message: 'Volunteer opportunity this weekend',
+                        type: 'events',
+                        date: new Date(Date.now() - 7 * 24 * 60 * 60 * 1000).toISOString(),
+                        read: true,
+                        icon: 'fas fa-hands-helping',
+                        color: 'bg-error'
+                    }
+                ];
+                localStorage.setItem('kiumaNotifications', JSON.stringify(notifications));
+            }
+            
+            displayNotifications();
+            updateNotificationBadge();
+        }
+
+        // Display notifications
+        function displayNotifications() {
+            const container = document.getElementById('notificationsContainer');
+            
+            let filteredNotifications = notifications;
+            if (currentFilter !== 'all') {
+                if (currentFilter === 'unread') {
+                    filteredNotifications = notifications.filter(n => !n.read);
+                } else {
+                    filteredNotifications = notifications.filter(n => n.type === currentFilter);
+                }
+            }
+
+            if (filteredNotifications.length === 0) {
+                container.innerHTML = `
+                    <div class="card">
+                        <div class="card-body text-center">
+                            <i class="fas fa-bell-slash" style="font-size: 48px; color: #ccc; margin-bottom: 16px;"></i>
+                            <h4>No notifications</h4>
+                            <p>You're all caught up!</p>
+                        </div>
+                    </div>
+                `;
+                return;
+            }
+
+            container.innerHTML = filteredNotifications.map(notification => `
+                <div class="notification-item ${notification.read ? 'read' : 'unread'}" onclick="viewNotification(${notification.id})">
+                    <div class="notification-icon ${notification.color}">
+                        <i class="${notification.icon}"></i>
+                    </div>
+                    <div class="notification-content">
+                        <div class="notification-header">
+                            <h4>${notification.title}</h4>
+                            <span class="notification-time">${formatTime(notification.date)}</span>
+                        </div>
+                        <p class="notification-message">${notification.message}</p>
+                    </div>
+                    <div class="notification-actions">
+                        <button class="btn btn-sm btn-ghost" onclick="markAsRead(${notification.id}, event)">
+                            <i class="fas fa-check"></i>
+                        </button>
+                        <button class="btn btn-sm btn-ghost" onclick="deleteNotification(${notification.id}, event)">
+                            <i class="fas fa-trash"></i>
+                        </button>
+                    </div>
+                </div>
+            `).join('');
+        }
+
+        // Format time
+        function formatTime(dateString) {
+            const date = new Date(dateString);
+            const now = new Date();
+            const diffMs = now - date;
+            const diffMins = Math.floor(diffMs / 60000);
+            const diffHours = Math.floor(diffMs / 3600000);
+            const diffDays = Math.floor(diffMs / 86400000);
+
+            if (diffMins < 1) return 'Just now';
+            if (diffMins < 60) return `${diffMins}m ago`;
+            if (diffHours < 24) return `${diffHours}h ago`;
+            if (diffDays < 7) return `${diffDays}d ago`;
+            return date.toLocaleDateString();
+        }
+
+        // Update notification badge
+        function updateNotificationBadge() {
+            const unreadCount = notifications.filter(n => !n.read).length;
+            const badge = document.getElementById('notificationBadge');
+            
+            if (unreadCount > 0) {
+                badge.textContent = unreadCount;
+                badge.style.display = 'flex';
+            } else {
+                badge.style.display = 'none';
+            }
+        }
+
+        // Initialize filters
+        function initFilters() {
+            const filterTabs = document.querySelectorAll('.filter-tab');
+            
+            filterTabs.forEach(tab => {
+                tab.addEventListener('click', () => {
+                    filterTabs.forEach(t => t.classList.remove('active'));
+                    tab.classList.add('active');
+                    currentFilter = tab.dataset.filter;
+                    displayNotifications();
+                });
+            });
+        }
+
+        // Initialize settings
+        function initSettings() {
+            const settings = [
+                'pushNotifications',
+                'eventReminders',
+                'programUpdates',
+                'prayerNotifications',
+                'newsletterNotifications'
+            ];
+
+            settings.forEach(setting => {
+                const checkbox = document.getElementById(setting);
+                const saved = localStorage.getItem(setting);
+                
+                if (saved !== null) {
+                    checkbox.checked = saved === 'true';
+                }
+                
+                checkbox.addEventListener('change', () => {
+                    localStorage.setItem(setting, checkbox.checked);
+                    
+                    if (window.kiuma) {
+                        window.kiuma.showToast(`${setting.replace(/([A-Z])/g, ' $1').trim()} ${checkbox.checked ? 'enabled' : 'disabled'}`, 'success');
+                    }
+                });
+            });
+        }
+
+        // Request notification permission
+        function requestNotificationPermission() {
+            if ('Notification' in window && Notification.permission === 'default') {
+                Notification.requestPermission().then(permission => {
+                    if (permission === 'granted') {
+                        if (window.kiuma) {
+                            window.kiuma.showToast('Notifications enabled!', 'success');
+                        }
+                    }
+                });
+            }
+        }
+
+        // View notification
+        function viewNotification(id) {
+            const notification = notifications.find(n => n.id === id);
+            if (notification && !notification.read) {
+                markAsRead(id);
+            }
+            
+            // Handle notification click based on type
+            if (notification.type === 'programs') {
+                window.location.href = 'programs.html';
+            } else if (notification.type === 'events') {
+                window.location.href = 'events.html';
+            } else if (notification.type === 'announcements') {
+                window.location.href = 'index.html';
+            }
+        }
+
+        // Mark as read
+        function markAsRead(id, event) {
+            if (event) {
+                event.stopPropagation();
+            }
+            
+            const notification = notifications.find(n => n.id === id);
+            if (notification) {
+                notification.read = true;
+                localStorage.setItem('kiumaNotifications', JSON.stringify(notifications));
+                displayNotifications();
+                updateNotificationBadge();
+            }
+        }
+
+        // Delete notification
+        function deleteNotification(id, event) {
+            if (event) {
+                event.stopPropagation();
+            }
+            
+            if (confirm('Delete this notification?')) {
+                notifications = notifications.filter(n => n.id !== id);
+                localStorage.setItem('kiumaNotifications', JSON.stringify(notifications));
+                displayNotifications();
+                updateNotificationBadge();
+                
+                if (window.kiuma) {
+                    window.kiuma.showToast('Notification deleted', 'info');
+                }
+            }
+        }
+
+        // Mark all as read
+        function markAllAsRead() {
+            notifications.forEach(n => n.read = true);
+            localStorage.setItem('kiumaNotifications', JSON.stringify(notifications));
+            displayNotifications();
+            updateNotificationBadge();
+            
+            if (window.kiuma) {
+                window.kiuma.showToast('All notifications marked as read', 'success');
+            }
+        }
+
+        // Clear all notifications
+        function clearAllNotifications() {
+            if (confirm('Clear all notifications?')) {
+                notifications = [];
+                localStorage.setItem('kiumaNotifications', JSON.stringify(notifications));
+                displayNotifications();
+                updateNotificationBadge();
+                
+                if (window.kiuma) {
+                    window.kiuma.showToast('All notifications cleared', 'success');
+                }
+            }
+        }
+
+        // Notifications button
+        document.getElementById('notificationsBtn').addEventListener('click', function() {
+            // Refresh notifications
+            loadNotifications();
+        });
+    </script>
+
+    <style>
+        /* Toggle Switch Styles */
+        .switch {
+            position: relative;
+            display: inline-block;
+            width: 50px;
+            height: 24px;
+        }
+
+        .switch input {
+            opacity: 0;
+            width: 0;
+            height: 0;
+        }
+
+        .slider {
+            position: absolute;
+            cursor: pointer;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background-color: #ccc;
+            transition: .4s;
+            border-radius: 24px;
+        }
+
+        .slider:before {
+            position: absolute;
+            content: "";
+            height: 18px;
+            width: 18px;
+            left: 3px;
+            bottom: 3px;
+            background-color: white;
+            transition: .4s;
+            border-radius: 50%;
+        }
+
+        input:checked + .slider {
+            background-color: var(--primary-green);
+        }
+
+        input:checked + .slider:before {
+            transform: translateX(26px);
+        }
+
+        /* Notification Item Styles */
+        .notification-item {
+            display: flex;
+            align-items: flex-start;
+            padding: var(--space-md);
+            background: var(--white);
+            border: 1px solid var(--gray-200);
+            border-radius: var(--radius-lg);
+            margin-bottom: var(--space-sm);
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+
+        .notification-item:hover {
+            box-shadow: var(--shadow-md);
+            transform: translateY(-2px);
+        }
+
+        .notification-item.unread {
+            background: var(--gray-50);
+            border-left: 4px solid var(--primary-green);
+        }
+
+        .notification-item.read {
+            opacity: 0.8;
+        }
+
+        .notification-icon {
+            width: 40px;
+            height: 40px;
+            border-radius: var(--radius-full);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--white);
+            margin-right: var(--space-md);
+            flex-shrink: 0;
+        }
+
+        .notification-content {
+            flex: 1;
+        }
+
+        .notification-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: var(--space-xs);
+        }
+
+        .notification-header h4 {
+            font-size: var(--text-base);
+            font-weight: 600;
+            margin: 0;
+        }
+
+        .notification-time {
+            font-size: var(--text-xs);
+            color: var(--gray-500);
+        }
+
+        .notification-message {
+            font-size: var(--text-sm);
+            color: var(--gray-700);
+            margin: 0;
+        }
+
+        .notification-actions {
+            display: flex;
+            gap: var(--space-xs);
+            margin-left: var(--space-sm);
+        }
+
+        .notification-filters {
+            display: flex;
+            gap: var(--space-sm);
+            overflow-x: auto;
+            padding-bottom: var(--space-sm);
+        }
+
+        .filter-tab {
+            padding: var(--space-sm) var(--space-md);
+            border: 1px solid var(--gray-300);
+            border-radius: var(--radius-full);
+            background: var(--white);
+            color: var(--gray-700);
+            font-size: var(--text-sm);
+            white-space: nowrap;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+
+        .filter-tab.active {
+            background: var(--primary-green);
+            color: var(--white);
+            border-color: var(--primary-green);
+        }
+
+        .setting-item {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: var(--space-md) 0;
+            border-bottom: 1px solid var(--gray-200);
+        }
+
+        .setting-item:last-child {
+            border-bottom: none;
+        }
+
+        .setting-info h4 {
+            font-size: var(--text-base);
+            font-weight: 600;
+            margin: 0 0 var(--space-xs) 0;
+        }
+
+        .setting-info p {
+            font-size: var(--text-sm);
+            color: var(--gray-600);
+            margin: 0;
+        }
+    </style>
+</body>
+</html>

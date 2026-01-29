@@ -1,0 +1,902 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, user-scalable=yes, viewport-fit=cover">
+    <meta name="description" content="Join KIUMA - Become a member of Kampala International University Muslim Students Association">
+    <meta name="theme-color" content="#4CAF50">
+    <meta name="mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <title>Join KIUMA</title>
+    <link rel="manifest" href="manifest.json">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="styles-mobile.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body class="join-us-page">
+    <!-- Navigation Menu -->
+    <nav class="nav-menu" id="navMenu">
+        <div class="nav-header">
+            <span class="nav-close" id="navClose"><i class="fas fa-times"></i></span>
+        </div>
+        <ul class="nav-list">
+            <li><a href="index.html" class="nav-link"><i class="fas fa-home"></i> Home</a></li>
+            <li><a href="about.html" class="nav-link"><i class="fas fa-info-circle"></i> About</a></li>
+            <li><a href="values.html" class="nav-link"><i class="fas fa-heart"></i> Values</a></li>
+            <li><a href="programs.html" class="nav-link"><i class="fas fa-book"></i> Programs</a></li>
+            <li><a href="quran.html" class="nav-link"><i class="fas fa-quran"></i> Quran</a></li>
+            <li><a href="counselling.html" class="nav-link"><i class="fas fa-comments"></i> Counselling</a></li>
+            <li><a href="activities.html" class="nav-link"><i class="fas fa-running"></i> Activities</a></li>
+            <li><a href="events.html" class="nav-link"><i class="fas fa-calendar-alt"></i> Events</a></li>
+            <li><a href="leadership.html" class="nav-link"><i class="fas fa-users"></i> Leadership</a></li>
+            <li><a href="contact.html" class="nav-link"><i class="fas fa-phone"></i> Contact</a></li>
+            <li><a href="library.html" class="nav-link"><i class="fas fa-book-open"></i> Library</a></li>
+            <li><a href="media.html" class="nav-link"><i class="fas fa-photo-video"></i> Media</a></li>
+            <li><a href="ask-question.html" class="nav-link"><i class="fas fa-question-circle"></i> Ask Question</a></li>
+            <li><a href="join-programs.html" class="nav-link"><i class="fas fa-user-plus"></i> Join Programs</a></li>
+            <li><a href="notifications.html" class="nav-link"><i class="fas fa-bell"></i> Notifications</a></li>
+            <li><a href="pay.html" class="nav-link"><i class="fas fa-credit-card"></i> Pay</a></li>
+            <li><a href="join-us.html" class="nav-link active"><i class="fas fa-hand-holding-heart"></i> Join Us</a></li>
+        </ul>
+    </nav>
+
+    <!-- Main Container -->
+    <div class="container">
+        <!-- Header -->
+        <header class="header">
+            <div class="header-content">
+                <button class="menu-toggle" id="menuToggle"><i class="fas fa-bars"></i></button>
+                <h1 class="page-title">Join KIUMA</h1>
+                <button class="notifications-btn" id="notificationsBtn">
+                    <i class="fas fa-bell"></i>
+                    <span class="badge" style="display: none;">0</span>
+                </button>
+            </div>
+        </header>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <!-- Join Hero -->
+            <section class="join-hero">
+                <div class="card bg-primary">
+                    <div class="card-body text-center">
+                        <h2><i class="fas fa-hand-holding-heart"></i> Join Our Community</h2>
+                        <p>Become part of a vibrant Muslim community that supports your spiritual and academic journey</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Login/Signup Section -->
+            <section class="auth-section" id="authSection">
+                <!-- Login Form -->
+                <div class="auth-form" id="loginForm">
+                    <div class="card">
+                        <div class="card-header">
+                            <h3><i class="fas fa-sign-in-alt"></i> Sign In</h3>
+                            <p>Access your KIUMA account</p>
+                        </div>
+                        <div class="card-body">
+                            <form id="loginFormElement">
+                                <div class="form-group">
+                                    <label class="form-label" for="loginEmail">Email Address</label>
+                                    <input type="email" id="loginEmail" class="form-input" placeholder="Enter your email" required>
+                                </div>
+                                <div class="form-group">
+                                    <label class="form-label" for="loginPassword">Password</label>
+                                    <div class="password-wrapper">
+                                        <input type="password" id="loginPassword" class="form-input" placeholder="Enter your password" required>
+                                        <button type="button" class="password-toggle" onclick="togglePassword('loginPassword')">
+                                            <i class="fas fa-eye"></i>
+                                        </button>
+                                    </div>
+                                </div>
+                                <div class="form-group">
+                                    <label class="checkbox-label">
+                                        <input type="checkbox" id="rememberMe">
+                                        <span class="checkmark"></span>
+                                        Remember me
+                                    </label>
+                                </div>
+                                <button type="submit" class="btn btn-primary btn-block">Sign In</button>
+                                <div class="auth-footer">
+                                    <a href="#" onclick="showForgotPassword()">Forgot Password?</a>
+                                    <a href="#" onclick="showSignupForm()">Don't have an account? Sign Up</a>
+                                </div>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Signup Form -->
+                <div class="auth-form" id="signupForm" style="display: none;">
+                    <div class="card">
+                        <div class="card-header">
+                            <h3><i class="fas fa-user-plus"></i> Create Account</h3>
+                            <p>Join KIUMA community today</p>
+                        </div>
+                        <div class="card-body">
+                            <form id="signupFormElement">
+                                <div class="form-group">
+                                    <label class="form-label" for="fullName">Full Name</label>
+                                    <input type="text" id="fullName" class="form-input" placeholder="Enter your full name" required>
+                                </div>
+                                <div class="form-group">
+                                    <label class="form-label" for="signupEmail">Email Address</label>
+                                    <input type="email" id="signupEmail" class="form-input" placeholder="Enter your email" required>
+                                </div>
+                                <div class="form-group">
+                                    <label class="form-label" for="studentId">Student ID</label>
+                                    <input type="text" id="studentId" class="form-input" placeholder="Enter your student ID" required>
+                                </div>
+                                <div class="form-group">
+                                    <label class="form-label" for="signupPassword">Password</label>
+                                    <div class="password-wrapper">
+                                        <input type="password" id="signupPassword" class="form-input" placeholder="Create a password" required>
+                                        <button type="button" class="password-toggle" onclick="togglePassword('signupPassword')">
+                                            <i class="fas fa-eye"></i>
+                                        </button>
+                                    </div>
+                                    <div class="password-strength" id="passwordStrength"></div>
+                                </div>
+                                <div class="form-group">
+                                    <label class="form-label" for="confirmPassword">Confirm Password</label>
+                                    <div class="password-wrapper">
+                                        <input type="password" id="confirmPassword" class="form-input" placeholder="Confirm your password" required>
+                                        <button type="button" class="password-toggle" onclick="togglePassword('confirmPassword')">
+                                            <i class="fas fa-eye"></i>
+                                        </button>
+                                    </div>
+                                    <div class="password-match" id="passwordMatch"></div>
+                                </div>
+                                <div class="form-group">
+                                    <label class="checkbox-label">
+                                        <input type="checkbox" id="agreeTerms" required>
+                                        <span class="checkmark"></span>
+                                        I agree to the <a href="#" onclick="showTerms()">Terms and Conditions</a>
+                                    </label>
+                                </div>
+                                <button type="submit" class="btn btn-primary btn-block">Create Account</button>
+                                <div class="auth-footer">
+                                    <a href="#" onclick="showLoginForm()">Already have an account? Sign In</a>
+                                </div>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Forgot Password Form -->
+                <div class="auth-form" id="forgotPasswordForm" style="display: none;">
+                    <div class="card">
+                        <div class="card-header">
+                            <h3><i class="fas fa-key"></i> Reset Password</h3>
+                            <p>Enter your email to reset your password</p>
+                        </div>
+                        <div class="card-body">
+                            <form id="forgotPasswordFormElement">
+                                <div class="form-group">
+                                    <label class="form-label" for="resetEmail">Email Address</label>
+                                    <input type="email" id="resetEmail" class="form-input" placeholder="Enter your email" required>
+                                </div>
+                                <button type="submit" class="btn btn-primary btn-block">Send Reset Link</button>
+                                <div class="auth-footer">
+                                    <a href="#" onclick="showLoginForm()">Back to Sign In</a>
+                                </div>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Account Section (shown when logged in) -->
+            <section class="account-section" id="accountSection" style="display: none;">
+                <!-- User Info Card -->
+                <div class="card" id="userInfoCard">
+                    <div class="card-header">
+                        <h3><i class="fas fa-user"></i> My Account</h3>
+                        <button class="btn btn-sm btn-ghost" onclick="showEditNameModal()">
+                            <i class="fas fa-edit"></i>
+                        </button>
+                    </div>
+                    <div class="card-body">
+                        <div class="user-profile">
+                            <div class="user-avatar">
+                                <i class="fas fa-user-circle"></i>
+                            </div>
+                            <div class="user-info">
+                                <h4 id="userName">Loading...</h4>
+                                <p id="userEmail">loading@example.com</p>
+                                <p id="userStudentId">Student ID: Loading...</p>
+                            </div>
+                        </div>
+                        <div class="user-stats">
+                            <div class="stat-item">
+                                <div class="stat-value" id="joinedPrograms">0</div>
+                                <div class="stat-label">Programs Joined</div>
+                            </div>
+                            <div class="stat-item">
+                                <div class="stat-value" id="attendedEvents">0</div>
+                                <div class="stat-label">Events Attended</div>
+                            </div>
+                            <div class="stat-item">
+                                <div class="stat-value" id="memberSince">-</div>
+                                <div class="stat-label">Member Since</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Settings Menu -->
+                <div class="settings-menu">
+                    <div class="card">
+                        <div class="card-header">
+                            <h3><i class="fas fa-cog"></i> Settings</h3>
+                        </div>
+                        <div class="card-body">
+                            <div class="settings-list">
+                                <div class="settings-item" id="editProfileItem" onclick="showEditNameModal()">
+                                    <div class="settings-icon" style="background: #4CAF50;">
+                                        <i class="fas fa-user-edit"></i>
+                                    </div>
+                                    <div class="settings-content">
+                                        <h4>Edit Profile</h4>
+                                        <p>Update your personal information</p>
+                                    </div>
+                                    <i class="fas fa-chevron-right"></i>
+                                </div>
+
+                                <div class="settings-item" id="notificationsItem" onclick="showNotificationsModal()">
+                                    <div class="settings-icon" style="background: #2196F3;">
+                                        <i class="fas fa-bell"></i>
+                                    </div>
+                                    <div class="settings-content">
+                                        <h4>Notifications</h4>
+                                        <p>Manage your notification preferences</p>
+                                    </div>
+                                    <i class="fas fa-chevron-right"></i>
+                                </div>
+
+                                <div class="settings-item" id="privacyItem" onclick="showPrivacyModal()">
+                                    <div class="settings-icon" style="background: #FF9800;">
+                                        <i class="fas fa-shield-alt"></i>
+                                    </div>
+                                    <div class="settings-content">
+                                        <h4>Privacy</h4>
+                                        <p>Control your privacy settings</p>
+                                    </div>
+                                    <i class="fas fa-chevron-right"></i>
+                                </div>
+
+                                <div class="settings-item" onclick="showPaymentHistory()">
+                                    <div class="settings-icon" style="background: #9C27B0;">
+                                        <i class="fas fa-credit-card"></i>
+                                    </div>
+                                    <div class="settings-content">
+                                        <h4>Payment History</h4>
+                                        <p>View your payment records</p>
+                                    </div>
+                                    <i class="fas fa-chevron-right"></i>
+                                </div>
+
+                                <div class="settings-item" onclick="showHelp()">
+                                    <div class="settings-icon" style="background: #607D8B;">
+                                        <i class="fas fa-question-circle"></i>
+                                    </div>
+                                    <div class="settings-content">
+                                        <h4>Help & Support</h4>
+                                        <p>Get help and contact support</p>
+                                    </div>
+                                    <i class="fas fa-chevron-right"></i>
+                                </div>
+
+                                <div class="settings-item" id="signOutItem" onclick="signOut()">
+                                    <div class="settings-icon" style="background: #f44336;">
+                                        <i class="fas fa-sign-out-alt"></i>
+                                    </div>
+                                    <div class="settings-content">
+                                        <h4>Sign Out</h4>
+                                        <p>Sign out of your account</p>
+                                    </div>
+                                    <i class="fas fa-chevron-right"></i>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Membership Benefits -->
+            <section class="benefits-section">
+                <div class="card">
+                    <div class="card-header">
+                        <h3><i class="fas fa-star"></i> Membership Benefits</h3>
+                    </div>
+                    <div class="card-body">
+                        <div class="benefits-grid">
+                            <div class="benefit-item">
+                                <div class="benefit-icon bg-primary">
+                                    <i class="fas fa-users"></i>
+                                </div>
+                                <h4>Community</h4>
+                                <p>Connect with Muslim students and build lasting friendships</p>
+                            </div>
+                            <div class="benefit-item">
+                                <div class="benefit-icon bg-success">
+                                    <i class="fas fa-book-open"></i>
+                                </div>
+                                <h4>Learning</h4>
+                                <p>Access Islamic education and spiritual development programs</p>
+                            </div>
+                            <div class="benefit-item">
+                                <div class="benefit-icon bg-info">
+                                    <i class="fas fa-calendar-alt"></i>
+                                </div>
+                                <h4>Events</h4>
+                                <p>Participate in exclusive events and activities</p>
+                            </div>
+                            <div class="benefit-item">
+                                <div class="benefit-icon bg-warning">
+                                    <i class="fas fa-hands-helping"></i>
+                                </div>
+                                <h4>Service</h4>
+                                <p>Opportunities for community service and leadership</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <!-- Bottom Navigation -->
+        <nav class="bottom-nav">
+            <a href="index.html" class="nav-link">
+                <i class="fas fa-home"></i>
+                <span>Home</span>
+            </a>
+            <a href="programs.html" class="nav-link">
+                <i class="fas fa-book"></i>
+                <span>Programs</span>
+            </a>
+            <a href="events.html" class="nav-link">
+                <i class="fas fa-calendar"></i>
+                <span>Events</span>
+            </a>
+            <a href="pay.html" class="nav-link">
+                <i class="fas fa-credit-card"></i>
+                <span>Pay</span>
+            </a>
+            <a href="join-us.html" class="nav-link active" id="accountNavItem">
+                <i class="fas fa-user-circle"></i>
+                <span id="accountNavText">Join</span>
+            </a>
+        </nav>
+    </div>
+
+    <!-- Edit Name Modal -->
+    <div class="modal-overlay" id="editNameModal" style="display: none;">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3><i class="fas fa-user-edit"></i> Edit Profile</h3>
+                <button class="modal-close" id="closeEditNameModal">
+                    <i class="fas fa-times"></i>
+                </button>
+            </div>
+            <div class="modal-body">
+                <form id="editNameForm">
+                    <div class="form-group">
+                        <label class="form-label" for="editNameInput">Full Name</label>
+                        <input type="text" id="editNameInput" class="form-input" placeholder="Enter your full name" required>
+                    </div>
+                    <div class="form-group">
+                        <label class="form-label" for="editStudentIdInput">Student ID</label>
+                        <input type="text" id="editStudentIdInput" class="form-input" placeholder="Enter your student ID">
+                    </div>
+                    <div class="modal-actions">
+                        <button type="submit" class="btn btn-primary">Save Changes</button>
+                        <button type="button" class="btn btn-secondary" onclick="closeEditNameModal()">Cancel</button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <!-- Notifications Modal -->
+    <div class="modal-overlay" id="notificationsModal" style="display: none;">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3><i class="fas fa-bell"></i> Notification Settings</h3>
+                <button class="modal-close" id="closeNotificationsModal">
+                    <i class="fas fa-times"></i>
+                </button>
+            </div>
+            <div class="modal-body">
+                <div class="notification-settings">
+                    <div class="setting-item">
+                        <label class="checkbox-label">
+                            <input type="checkbox" id="eventNotifications" checked>
+                            <span class="checkmark"></span>
+                            Event Reminders
+                        </label>
+                    </div>
+                    <div class="setting-item">
+                        <label class="checkbox-label">
+                            <input type="checkbox" id="programNotifications" checked>
+                            <span class="checkmark"></span>
+                            Program Updates
+                        </label>
+                    </div>
+                    <div class="setting-item">
+                        <label class="checkbox-label">
+                            <input type="checkbox" id="prayerNotifications" checked>
+                            <span class="checkmark"></span>
+                            Prayer Times
+                        </label>
+                    </div>
+                    <div class="setting-item">
+                        <label class="checkbox-label">
+                            <input type="checkbox" id="newsletterNotifications">
+                            <span class="checkmark"></span>
+                            Newsletter
+                        </label>
+                    </div>
+                </div>
+                <div class="modal-actions">
+                    <button class="btn btn-primary" onclick="saveNotificationSettings()">Save Settings</button>
+                    <button class="btn btn-secondary" onclick="closeNotificationsModal()">Cancel</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Privacy Modal -->
+    <div class="modal-overlay" id="privacyModal" style="display: none;">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3><i class="fas fa-shield-alt"></i> Privacy Settings</h3>
+                <button class="modal-close" id="closePrivacyModal">
+                    <i class="fas fa-times"></i>
+                </button>
+            </div>
+            <div class="modal-body">
+                <div class="privacy-settings">
+                    <div class="setting-item">
+                        <label class="checkbox-label">
+                            <input type="checkbox" id="profileVisible" checked>
+                            <span class="checkmark"></span>
+                            Make profile visible to other members
+                        </label>
+                    </div>
+                    <div class="setting-item">
+                        <label class="checkbox-label">
+                            <input type="checkbox" id="showEmail">
+                            <span class="checkmark"></span>
+                            Show email to other members
+                        </label>
+                    </div>
+                    <div class="setting-item">
+                        <label class="checkbox-label">
+                            <input type="checkbox" id="showStudentId">
+                            <span class="checkmark"></span>
+                            Show student ID to administrators
+                        </label>
+                    </div>
+                </div>
+                <div class="modal-actions">
+                    <button class="btn btn-primary" onclick="savePrivacySettings()">Save Settings</button>
+                    <button class="btn btn-secondary" onclick="closePrivacyModal()">Cancel</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- JavaScript -->
+    <script src="js/app.js"></script>
+    <script src="js/navigation.js"></script>
+    <script>
+        // Global variables
+        let currentUser = null;
+
+        // Initialize page
+        document.addEventListener('DOMContentLoaded', function() {
+            // Initialize navigation
+            if (typeof initNavigation === 'function') {
+                initNavigation();
+            }
+            
+            // Check authentication state
+            checkAuthState();
+            
+            // Initialize form handlers
+            initFormHandlers();
+        });
+
+        // Check authentication state
+        function checkAuthState() {
+            const userData = localStorage.getItem('userData');
+            
+            if (userData) {
+                try {
+                    currentUser = JSON.parse(userData);
+                    showAccountSection();
+                    updateUserInfo();
+                } catch (e) {
+                    console.error('Error parsing user data:', e);
+                    localStorage.removeItem('userData');
+                    showLoginSection();
+                }
+            } else {
+                showLoginSection();
+            }
+        }
+
+        // Show login section
+        function showLoginSection() {
+            document.getElementById('authSection').style.display = 'block';
+            document.getElementById('accountSection').style.display = 'none';
+            document.getElementById('loginForm').style.display = 'block';
+            document.getElementById('signupForm').style.display = 'none';
+            document.getElementById('forgotPasswordForm').style.display = 'none';
+            
+            // Update navigation
+            document.getElementById('accountNavText').textContent = 'Join';
+            const accountIcon = document.querySelector('#accountNavItem i');
+            if (accountIcon) accountIcon.className = 'fas fa-user-circle';
+        }
+
+        // Show account section
+        function showAccountSection() {
+            document.getElementById('authSection').style.display = 'none';
+            document.getElementById('accountSection').style.display = 'block';
+            
+            // Update navigation
+            document.getElementById('accountNavText').textContent = 'Account';
+            const accountIcon = document.querySelector('#accountNavItem i');
+            if (accountIcon) accountIcon.className = 'fas fa-user';
+        }
+
+        // Update user info display
+        function updateUserInfo() {
+            if (!currentUser) return;
+            
+            document.getElementById('userName').textContent = currentUser.name || 'User';
+            document.getElementById('userEmail').textContent = currentUser.email || 'No email';
+            document.getElementById('userStudentId').textContent = `Student ID: ${currentUser.studentId || 'Not set'}`;
+            
+            // Update stats
+            const joinedPrograms = JSON.parse(localStorage.getItem('joinedPrograms') || '[]').length;
+            const attendedEvents = JSON.parse(localStorage.getItem('eventRegistrations') || '[]').length;
+            const memberSince = currentUser.memberSince || new Date().toLocaleDateString();
+            
+            document.getElementById('joinedPrograms').textContent = joinedPrograms;
+            document.getElementById('attendedEvents').textContent = attendedEvents;
+            document.getElementById('memberSince').textContent = memberSince;
+        }
+
+        // Initialize form handlers
+        function initFormHandlers() {
+            // Login form
+            document.getElementById('loginFormElement').addEventListener('submit', function(e) {
+                e.preventDefault();
+                handleLogin();
+            });
+
+            // Signup form
+            document.getElementById('signupFormElement').addEventListener('submit', function(e) {
+                e.preventDefault();
+                handleSignup();
+            });
+
+            // Forgot password form
+            document.getElementById('forgotPasswordFormElement').addEventListener('submit', function(e) {
+                e.preventDefault();
+                handleForgotPassword();
+            });
+
+            // Edit name form
+            document.getElementById('editNameForm').addEventListener('submit', function(e) {
+                e.preventDefault();
+                handleEditName();
+            });
+
+            // Password strength checker
+            document.getElementById('signupPassword').addEventListener('input', checkPasswordStrength);
+            document.getElementById('confirmPassword').addEventListener('input', checkPasswordMatch);
+        }
+
+        // Handle login
+        function handleLogin() {
+            const email = document.getElementById('loginEmail').value;
+            const password = document.getElementById('loginPassword').value;
+            const rememberMe = document.getElementById('rememberMe').checked;
+
+            // Simulate authentication (in real app, this would be an API call)
+            if (email && password) {
+                const userData = {
+                    name: email.split('@')[0].replace('.', ' ').replace(/\b\w/g, l => l.toUpperCase()),
+                    email: email,
+                    studentId: 'KIU' + Math.floor(Math.random() * 10000),
+                    memberSince: new Date().toLocaleDateString(),
+                    uid: 'user_' + Date.now()
+                };
+
+                currentUser = userData;
+                localStorage.setItem('userData', JSON.stringify(userData));
+                
+                if (rememberMe) {
+                    localStorage.setItem('rememberMe', 'true');
+                }
+
+                if (window.kiuma) {
+                    window.kiuma.showToast('Login successful!', 'success');
+                }
+
+                showAccountSection();
+                updateUserInfo();
+            }
+        }
+
+        // Handle signup
+        function handleSignup() {
+            const fullName = document.getElementById('fullName').value;
+            const email = document.getElementById('signupEmail').value;
+            const studentId = document.getElementById('studentId').value;
+            const password = document.getElementById('signupPassword').value;
+            const confirmPassword = document.getElementById('confirmPassword').value;
+            const agreeTerms = document.getElementById('agreeTerms').checked;
+
+            // Validation
+            if (password !== confirmPassword) {
+                if (window.kiuma) {
+                    window.kiuma.showToast('Passwords do not match', 'error');
+                }
+                return;
+            }
+
+            if (!agreeTerms) {
+                if (window.kiuma) {
+                    window.kiuma.showToast('Please agree to the terms and conditions', 'error');
+                }
+                return;
+            }
+
+            // Create user account
+            const userData = {
+                name: fullName,
+                email: email,
+                studentId: studentId,
+                memberSince: new Date().toLocaleDateString(),
+                uid: 'user_' + Date.now()
+            };
+
+            currentUser = userData;
+            localStorage.setItem('userData', JSON.stringify(userData));
+
+            if (window.kiuma) {
+                window.kiuma.showToast('Account created successfully!', 'success');
+            }
+
+            showAccountSection();
+            updateUserInfo();
+        }
+
+        // Handle forgot password
+        function handleForgotPassword() {
+            const email = document.getElementById('resetEmail').value;
+            
+            if (email) {
+                if (window.kiuma) {
+                    window.kiuma.showToast('Password reset link sent to your email', 'success');
+                }
+                showLoginForm();
+            }
+        }
+
+        // Handle edit name
+        function handleEditName() {
+            const newName = document.getElementById('editNameInput').value;
+            const newStudentId = document.getElementById('editStudentIdInput').value;
+
+            if (newName && currentUser) {
+                currentUser.name = newName;
+                if (newStudentId) {
+                    currentUser.studentId = newStudentId;
+                }
+                
+                localStorage.setItem('userData', JSON.stringify(currentUser));
+                updateUserInfo();
+                closeEditNameModal();
+                
+                if (window.kiuma) {
+                    window.kiuma.showToast('Profile updated successfully!', 'success');
+                }
+            }
+        }
+
+        // Password strength checker
+        function checkPasswordStrength() {
+            const password = document.getElementById('signupPassword').value;
+            const strengthElement = document.getElementById('passwordStrength');
+            
+            let strength = 0;
+            if (password.length >= 8) strength++;
+            if (password.match(/[a-z]/)) strength++;
+            if (password.match(/[A-Z]/)) strength++;
+            if (password.match(/[0-9]/)) strength++;
+            if (password.match(/[^a-zA-Z0-9]/)) strength++;
+
+            const strengthText = ['Very Weak', 'Weak', 'Fair', 'Good', 'Strong'];
+            const strengthColor = ['#f44336', '#ff9800', '#ffeb3b', '#8bc34a', '#4caf50'];
+            
+            strengthElement.textContent = strengthText[strength];
+            strengthElement.style.color = strengthColor[strength];
+        }
+
+        // Password match checker
+        function checkPasswordMatch() {
+            const password = document.getElementById('signupPassword').value;
+            const confirmPassword = document.getElementById('confirmPassword').value;
+            const matchElement = document.getElementById('passwordMatch');
+
+            if (confirmPassword === '') {
+                matchElement.textContent = '';
+                return;
+            }
+
+            if (password === confirmPassword) {
+                matchElement.textContent = '✓ Passwords match';
+                matchElement.style.color = '#4caf50';
+            } else {
+                matchElement.textContent = '✗ Passwords do not match';
+                matchElement.style.color = '#f44336';
+            }
+        }
+
+        // Toggle password visibility
+        function togglePassword(inputId) {
+            const input = document.getElementById(inputId);
+            const icon = input.nextElementSibling.querySelector('i');
+            
+            if (input.type === 'password') {
+                input.type = 'text';
+                icon.className = 'fas fa-eye-slash';
+            } else {
+                input.type = 'password';
+                icon.className = 'fas fa-eye';
+            }
+        }
+
+        // Show/hide forms
+        function showSignupForm() {
+            document.getElementById('loginForm').style.display = 'none';
+            document.getElementById('signupForm').style.display = 'block';
+            document.getElementById('forgotPasswordForm').style.display = 'none';
+        }
+
+        function showLoginForm() {
+            document.getElementById('loginForm').style.display = 'block';
+            document.getElementById('signupForm').style.display = 'none';
+            document.getElementById('forgotPasswordForm').style.display = 'none';
+        }
+
+        function showForgotPassword() {
+            document.getElementById('loginForm').style.display = 'none';
+            document.getElementById('signupForm').style.display = 'none';
+            document.getElementById('forgotPasswordForm').style.display = 'block';
+        }
+
+        // Modal functions
+        function showEditNameModal() {
+            if (!currentUser) return;
+            
+            document.getElementById('editNameInput').value = currentUser.name || '';
+            document.getElementById('editStudentIdInput').value = currentUser.studentId || '';
+            document.getElementById('editNameModal').style.display = 'flex';
+        }
+
+        function closeEditNameModal() {
+            document.getElementById('editNameModal').style.display = 'none';
+        }
+
+        function showNotificationsModal() {
+            document.getElementById('notificationsModal').style.display = 'flex';
+        }
+
+        function closeNotificationsModal() {
+            document.getElementById('notificationsModal').style.display = 'none';
+        }
+
+        function showPrivacyModal() {
+            document.getElementById('privacyModal').style.display = 'flex';
+        }
+
+        function closePrivacyModal() {
+            document.getElementById('privacyModal').style.display = 'none';
+        }
+
+        // Save settings
+        function saveNotificationSettings() {
+            const settings = {
+                eventNotifications: document.getElementById('eventNotifications').checked,
+                programNotifications: document.getElementById('programNotifications').checked,
+                prayerNotifications: document.getElementById('prayerNotifications').checked,
+                newsletterNotifications: document.getElementById('newsletterNotifications').checked
+            };
+            
+            localStorage.setItem('notificationSettings', JSON.stringify(settings));
+            closeNotificationsModal();
+            
+            if (window.kiuma) {
+                window.kiuma.showToast('Notification settings saved!', 'success');
+            }
+        }
+
+        function savePrivacySettings() {
+            const settings = {
+                profileVisible: document.getElementById('profileVisible').checked,
+                showEmail: document.getElementById('showEmail').checked,
+                showStudentId: document.getElementById('showStudentId').checked
+            };
+            
+            localStorage.setItem('privacySettings', JSON.stringify(settings));
+            closePrivacyModal();
+            
+            if (window.kiuma) {
+                window.kiuma.showToast('Privacy settings saved!', 'success');
+            }
+        }
+
+        // Sign out
+        function signOut() {
+            if (confirm('Are you sure you want to sign out?')) {
+                localStorage.removeItem('userData');
+                currentUser = null;
+                showLoginSection();
+                
+                if (window.kiuma) {
+                    window.kiuma.showToast('Signed out successfully', 'info');
+                }
+            }
+        }
+
+        // Other functions
+        function showTerms() {
+            if (window.kiuma) {
+                window.kiuma.showToast('Terms and Conditions page coming soon', 'info');
+            }
+        }
+
+        function showPaymentHistory() {
+            if (window.kiuma) {
+                window.kiuma.showToast('Payment history coming soon', 'info');
+            }
+        }
+
+        function showHelp() {
+            if (window.kiuma) {
+                window.kiuma.showToast('Help and support coming soon', 'info');
+            }
+        }
+
+        // Modal close handlers
+        document.getElementById('closeEditNameModal').addEventListener('click', closeEditNameModal);
+        document.getElementById('closeNotificationsModal').addEventListener('click', closeNotificationsModal);
+        document.getElementById('closePrivacyModal').addEventListener('click', closePrivacyModal);
+
+        // Close modals on outside click
+        document.getElementById('editNameModal').addEventListener('click', function(e) {
+            if (e.target === this) closeEditNameModal();
+        });
+        document.getElementById('notificationsModal').addEventListener('click', function(e) {
+            if (e.target === this) closeNotificationsModal();
+        });
+        document.getElementById('privacyModal').addEventListener('click', function(e) {
+            if (e.target === this) closePrivacyModal();
+        });
+
+        // Notifications button
+        document.getElementById('notificationsBtn').addEventListener('click', function() {
+            window.location.href = 'notifications.html';
+        });
+    </script>
+</body>
+</html>

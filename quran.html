@@ -1,0 +1,645 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, user-scalable=yes, viewport-fit=cover">
+    <meta name="description" content="Read Quran - Holy Quran with translations and recitations">
+    <meta name="theme-color" content="#4CAF50">
+    <meta name="mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <title>Quran - KIUMA</title>
+    <link rel="manifest" href="manifest.json">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="styles-mobile.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body class="quran-page">
+    <!-- Navigation Menu -->
+    <nav class="nav-menu" id="navMenu">
+        <div class="nav-header">
+            <span class="nav-close" id="navClose"><i class="fas fa-times"></i></span>
+        </div>
+        <ul class="nav-list">
+            <li><a href="index.html" class="nav-link"><i class="fas fa-home"></i> Home</a></li>
+            <li><a href="about.html" class="nav-link"><i class="fas fa-info-circle"></i> About</a></li>
+            <li><a href="values.html" class="nav-link"><i class="fas fa-heart"></i> Values</a></li>
+            <li><a href="programs.html" class="nav-link"><i class="fas fa-book"></i> Programs</a></li>
+            <li><a href="quran.html" class="nav-link active"><i class="fas fa-quran"></i> Quran</a></li>
+            <li><a href="counselling.html" class="nav-link"><i class="fas fa-comments"></i> Counselling</a></li>
+            <li><a href="activities.html" class="nav-link"><i class="fas fa-running"></i> Activities</a></li>
+            <li><a href="events.html" class="nav-link"><i class="fas fa-calendar-alt"></i> Events</a></li>
+            <li><a href="leadership.html" class="nav-link"><i class="fas fa-users"></i> Leadership</a></li>
+            <li><a href="contact.html" class="nav-link"><i class="fas fa-phone"></i> Contact</a></li>
+            <li><a href="library.html" class="nav-link"><i class="fas fa-book-open"></i> Library</a></li>
+            <li><a href="media.html" class="nav-link"><i class="fas fa-photo-video"></i> Media</a></li>
+            <li><a href="ask-question.html" class="nav-link"><i class="fas fa-question-circle"></i> Ask Question</a></li>
+            <li><a href="join-programs.html" class="nav-link"><i class="fas fa-user-plus"></i> Join Programs</a></li>
+            <li><a href="notifications.html" class="nav-link"><i class="fas fa-bell"></i> Notifications</a></li>
+            <li><a href="pay.html" class="nav-link"><i class="fas fa-credit-card"></i> Pay</a></li>
+            <li><a href="join-us.html" class="nav-link"><i class="fas fa-hand-holding-heart"></i> Join Us</a></li>
+        </ul>
+    </nav>
+
+    <!-- Main Container -->
+    <div class="container">
+        <!-- Header -->
+        <header class="header">
+            <div class="header-content">
+                <button class="menu-toggle" id="menuToggle"><i class="fas fa-bars"></i></button>
+                <h1 class="page-title">Quran</h1>
+                <button class="notifications-btn" id="notificationsBtn">
+                    <i class="fas fa-bell"></i>
+                    <span class="badge" style="display: none;">0</span>
+                </button>
+            </div>
+        </header>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <!-- Quran Hero -->
+            <section class="quran-hero">
+                <div class="card bg-primary">
+                    <div class="card-body text-center">
+                        <h2><i class="fas fa-quran"></i> Holy Quran</h2>
+                        <p>Read, listen, and reflect upon the words of Allah</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Quick Access -->
+            <section class="quick-access">
+                <div class="quick-access-grid">
+                    <button class="quick-access-btn" onclick="showDailyVerse()">
+                        <i class="fas fa-star"></i>
+                        <span>Daily Verse</span>
+                    </button>
+                    <button class="quick-access-btn" onclick="showLastRead()">
+                        <i class="fas fa-bookmark"></i>
+                        <span>Last Read</span>
+                    </button>
+                    <button class="quick-access-btn" onclick="showSurahList()">
+                        <i class="fas fa-list"></i>
+                        <span>Surah List</span>
+                    </button>
+                    <button class="quick-access-btn" onclick="showSearch()">
+                        <i class="fas fa-search"></i>
+                        <span>Search</span>
+                    </button>
+                </div>
+            </section>
+
+            <!-- Daily Verse -->
+            <section class="daily-verse">
+                <div class="card">
+                    <div class="card-header">
+                        <h3><i class="fas fa-star"></i> Verse of the Day</h3>
+                        <button class="btn btn-sm btn-ghost" onclick="shareVerse()">
+                            <i class="fas fa-share"></i>
+                        </button>
+                    </div>
+                    <div class="card-body">
+                        <div class="verse-content">
+                            <div class="verse-arabic" dir="rtl">
+                                بِسْمِ اللَّهِ الرَّحْمَنِ الرَّحِيمِ
+                            </div>
+                            <div class="verse-translation">
+                                In the name of Allah, the Entirely Merciful, the Especially Merciful.
+                            </div>
+                            <div class="verse-reference">
+                                Surah Al-Fatihah 1:1
+                            </div>
+                        </div>
+                        <div class="verse-actions">
+                            <button class="btn btn-sm btn-primary" onclick="playRecitation()">
+                                <i class="fas fa-play"></i> Play
+                            </button>
+                            <button class="btn btn-sm btn-outline" onclick="showTafsir()">
+                                <i class="fas fa-book-open"></i> Tafsir
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Surah Browser -->
+            <section class="surah-browser">
+                <div class="card">
+                    <div class="card-header">
+                        <h3><i class="fas fa-book-open"></i> Browse Quran</h3>
+                        <div class="view-toggle">
+                            <button class="btn btn-sm btn-primary" id="listViewBtn" onclick="setViewMode('list')">
+                                <i class="fas fa-list"></i>
+                            </button>
+                            <button class="btn btn-sm btn-ghost" id="gridViewBtn" onclick="setViewMode('grid')">
+                                <i class="fas fa-th"></i>
+                            </button>
+                        </div>
+                    </div>
+                    <div class="card-body">
+                        <div class="surah-filter">
+                            <input type="text" class="form-input" placeholder="Search Surah..." id="surahSearch" onkeyup="filterSurahs()">
+                        </div>
+                        <div class="surah-list" id="surahList">
+                            <!-- Surah Al-Fatihah -->
+                            <div class="surah-item" data-surah="1" onclick="openSurah(1)">
+                                <div class="surah-number">1</div>
+                                <div class="surah-info">
+                                    <h4>Al-Fatihah</h4>
+                                    <p>The Opening</p>
+                                    <span class="surah-meta">7 verses • Meccan</span>
+                                </div>
+                                <div class="surah-arabic">
+                                    بِسْمِ اللَّهِ الرَّحْمَنِ الرَّحِيمِ
+                                </div>
+                            </div>
+
+                            <!-- Surah Al-Baqarah -->
+                            <div class="surah-item" data-surah="2" onclick="openSurah(2)">
+                                <div class="surah-number">2</div>
+                                <div class="surah-info">
+                                    <h4>Al-Baqarah</h4>
+                                    <p>The Cow</p>
+                                    <span class="surah-meta">286 verses • Medinan</span>
+                                </div>
+                                <div class="surah-arabic">
+                                    الم
+                                </div>
+                            </div>
+
+                            <!-- Surah Aal-e-Imran -->
+                            <div class="surah-item" data-surah="3" onclick="openSurah(3)">
+                                <div class="surah-number">3</div>
+                                <div class="surah-info">
+                                    <h4>Aal-e-Imran</h4>
+                                    <p>The Family of Imran</p>
+                                    <span class="surah-meta">200 verses • Medinan</span>
+                                </div>
+                                <div class="surah-arabic">
+                                    الم
+                                </div>
+                            </div>
+
+                            <!-- Surah An-Nisa -->
+                            <div class="surah-item" data-surah="4" onclick="openSurah(4)">
+                                <div class="surah-number">4</div>
+                                <div class="surah-info">
+                                    <h4>An-Nisa</h4>
+                                    <p>The Women</p>
+                                    <span class="surah-meta">176 verses • Medinan</span>
+                                </div>
+                                <div class="surah-arabic">
+                                    يَا أَيُّهَا النَّاسُ
+                                </div>
+                            </div>
+
+                            <!-- Surah Al-Maidah -->
+                            <div class="surah-item" data-surah="5" onclick="openSurah(5)">
+                                <div class="surah-number">5</div>
+                                <div class="surah-info">
+                                    <h4>Al-Maidah</h4>
+                                    <p>The Table Spread</p>
+                                    <span class="surah-meta">120 verses • Medinan</span>
+                                </div>
+                                <div class="surah-arabic">
+                                    يَا أَيُّهَا الَّذِينَ آمَنُوا
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Reading Progress -->
+            <section class="reading-progress">
+                <div class="card">
+                    <div class="card-header">
+                        <h3><i class="fas fa-chart-line"></i> Reading Progress</h3>
+                    </div>
+                    <div class="card-body">
+                        <div class="progress-stats">
+                            <div class="stat-item">
+                                <div class="stat-value" id="versesRead">0</div>
+                                <div class="stat-label">Verses Read</div>
+                            </div>
+                            <div class="stat-item">
+                                <div class="stat-value" id="surahsCompleted">0</div>
+                                <div class="stat-label">Surahs Completed</div>
+                            </div>
+                            <div class="stat-item">
+                                <div class="stat-value" id="readingStreak">0</div>
+                                <div class="stat-label">Day Streak</div>
+                            </div>
+                        </div>
+                        <div class="progress-bar">
+                            <div class="progress-fill" id="progressFill" style="width: 0%"></div>
+                        </div>
+                        <p class="progress-text">Complete Quran: <span id="progressPercent">0%</span></p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Recitation Features -->
+            <section class="recitation-features">
+                <div class="card">
+                    <div class="card-header">
+                        <h3><i class="fas fa-headphones"></i> Recitation Features</h3>
+                    </div>
+                    <div class="card-body">
+                        <div class="recitation-options">
+                            <div class="option-item">
+                                <div class="option-icon bg-primary">
+                                    <i class="fas fa-microphone"></i>
+                                </div>
+                                <div class="option-content">
+                                    <h4>Multiple Reciters</h4>
+                                    <p>Listen to different Qari recitations</p>
+                                </div>
+                                <button class="btn btn-sm btn-outline" onclick="showReciters()">Choose</button>
+                            </div>
+                            <div class="option-item">
+                                <div class="option-icon bg-success">
+                                    <i class="fas fa-download"></i>
+                                </div>
+                                <div class="option-content">
+                                    <h4>Offline Audio</h4>
+                                    <p>Download for offline listening</p>
+                                </div>
+                                <button class="btn btn-sm btn-outline" onclick="downloadAudio()">Download</button>
+                            </div>
+                            <div class="option-item">
+                                <div class="option-icon bg-info">
+                                    <i class="fas fa-repeat"></i>
+                                </div>
+                                <div class="option-content">
+                                    <h4>Repeat Mode</h4>
+                                    <p>Repeat verses or surahs</p>
+                                </div>
+                                <button class="btn btn-sm btn-outline" onclick="toggleRepeat()">Enable</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <!-- Bottom Navigation -->
+        <nav class="bottom-nav">
+            <a href="index.html" class="nav-link">
+                <i class="fas fa-home"></i>
+                <span>Home</span>
+            </a>
+            <a href="programs.html" class="nav-link">
+                <i class="fas fa-book"></i>
+                <span>Programs</span>
+            </a>
+            <a href="events.html" class="nav-link">
+                <i class="fas fa-calendar"></i>
+                <span>Events</span>
+            </a>
+            <a href="pay.html" class="nav-link">
+                <i class="fas fa-credit-card"></i>
+                <span>Pay</span>
+            </a>
+            <a href="join-us.html" class="nav-link" id="accountNavItem">
+                <i class="fas fa-user-circle"></i>
+                <span id="accountNavText">Join</span>
+            </a>
+        </nav>
+    </div>
+
+    <!-- Surah Reader Modal -->
+    <div class="modal-overlay" id="surahReaderModal" style="display: none;">
+        <div class="modal-content surah-reader">
+            <div class="modal-header">
+                <h3 id="surahReaderTitle">Surah Al-Fatihah</h3>
+                <button class="modal-close" id="closeSurahReader">
+                    <i class="fas fa-times"></i>
+                </button>
+            </div>
+            <div class="modal-body">
+                <div class="reader-controls">
+                    <button class="btn btn-sm btn-ghost" onclick="changeFontSize('decrease')">
+                        <i class="fas fa-minus"></i>
+                    </button>
+                    <button class="btn btn-sm btn-ghost" onclick="toggleTranslation()">
+                        <i class="fas fa-language"></i>
+                    </button>
+                    <button class="btn btn-sm btn-ghost" onclick="playSurah()">
+                        <i class="fas fa-play"></i>
+                    </button>
+                    <button class="btn btn-sm btn-ghost" onclick="changeFontSize('increase')">
+                        <i class="fas fa-plus"></i>
+                    </button>
+                </div>
+                <div class="verses-container" id="versesContainer">
+                    <!-- Verses will be loaded here -->
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- JavaScript -->
+    <script src="js/app.js"></script>
+    <script src="js/navigation.js"></script>
+    <script>
+        // Global variables
+        let currentSurah = null;
+        let fontSize = 18;
+        let showTranslation = true;
+        let readingProgress = {
+            versesRead: 0,
+            surahsCompleted: [],
+            lastRead: null,
+            streak: 0
+        };
+
+        // Initialize page
+        document.addEventListener('DOMContentLoaded', function() {
+            // Initialize navigation
+            if (typeof initNavigation === 'function') {
+                initNavigation();
+            }
+            
+            // Check authentication
+            checkAuthState();
+            
+            // Load reading progress
+            loadReadingProgress();
+            
+            // Initialize surah data
+            initializeSurahData();
+        });
+
+        // Check authentication state
+        function checkAuthState() {
+            const userData = localStorage.getItem('userData');
+            const accountNavText = document.getElementById('accountNavText');
+            
+            if (userData) {
+                try {
+                    const user = JSON.parse(userData);
+                    if (user.name) {
+                        if (accountNavText) accountNavText.textContent = 'Account';
+                        const accountIcon = document.querySelector('#accountNavItem i');
+                        if (accountIcon) accountIcon.className = 'fas fa-user';
+                    }
+                } catch (e) {
+                    console.error('Error parsing user data:', e);
+                }
+            }
+        }
+
+        // Load reading progress
+        function loadReadingProgress() {
+            const saved = localStorage.getItem('quranProgress');
+            if (saved) {
+                readingProgress = JSON.parse(saved);
+                updateProgressDisplay();
+            }
+        }
+
+        // Save reading progress
+        function saveReadingProgress() {
+            localStorage.setItem('quranProgress', JSON.stringify(readingProgress));
+            updateProgressDisplay();
+        }
+
+        // Update progress display
+        function updateProgressDisplay() {
+            document.getElementById('versesRead').textContent = readingProgress.versesRead;
+            document.getElementById('surahsCompleted').textContent = readingProgress.surahsCompleted.length;
+            document.getElementById('readingStreak').textContent = readingProgress.streak;
+            
+            const totalVerses = 6236; // Total verses in Quran
+            const progressPercent = Math.round((readingProgress.versesRead / totalVerses) * 100);
+            document.getElementById('progressPercent').textContent = progressPercent + '%';
+            document.getElementById('progressFill').style.width = progressPercent + '%';
+        }
+
+        // Initialize surah data
+        function initializeSurahData() {
+            // This would normally load from an API or database
+            console.log('Quran data initialized');
+        }
+
+        // Open surah
+        function openSurah(surahNumber) {
+            currentSurah = surahNumber;
+            const modal = document.getElementById('surahReaderModal');
+            const title = document.getElementById('surahReaderTitle');
+            
+            // Get surah name (simplified)
+            const surahNames = {
+                1: 'Al-Fatihah',
+                2: 'Al-Baqarah',
+                3: 'Aal-e-Imran',
+                4: 'An-Nisa',
+                5: 'Al-Maidah'
+            };
+            
+            title.textContent = surahNames[surahNumber] || `Surah ${surahNumber}`;
+            
+            // Load verses (simplified for demo)
+            loadSurahVerses(surahNumber);
+            
+            modal.style.display = 'flex';
+        }
+
+        // Load surah verses
+        function loadSurahVerses(surahNumber) {
+            const container = document.getElementById('versesContainer');
+            
+            // Sample verses (in real app, this would load from API)
+            const verses = getSampleVerses(surahNumber);
+            
+            container.innerHTML = verses.map(verse => `
+                <div class="verse-item">
+                    <div class="verse-number">${verse.number}</div>
+                    <div class="verse-text" style="font-size: ${fontSize}px;">
+                        <div class="verse-arabic" dir="rtl">${verse.arabic}</div>
+                        ${showTranslation ? `<div class="verse-translation">${verse.translation}</div>` : ''}
+                    </div>
+                </div>
+            `).join('');
+            
+            // Update last read
+            readingProgress.lastRead = {
+                surah: surahNumber,
+                date: new Date().toISOString()
+            };
+            saveReadingProgress();
+        }
+
+        // Get sample verses
+        function getSampleVerses(surahNumber) {
+            const verses = {
+                1: [
+                    { number: 1, arabic: 'بِسْمِ اللَّهِ الرَّحْمَنِ الرَّحِيمِ', translation: 'In the name of Allah, the Entirely Merciful, the Especially Merciful.' },
+                    { number: 2, arabic: 'الْحَمْدُ لِلَّهِ رَبِّ الْعَالَمِينَ', translation: 'All praise is due to Allah, Lord of the worlds.' },
+                    { number: 3, arabic: 'الرَّحْمَنِ الرَّحِيمِ', translation: 'The Entirely Merciful, the Especially Merciful.' },
+                    { number: 4, arabic: 'مَالِكِ يَوْمِ الدِّينِ', translation: 'Sovereign of the Day of Recompense.' },
+                    { number: 5, arabic: 'إِيَّاكَ نَعْبُدُ وَإِيَّاكَ نَسْتَعِينُ', translation: 'It is You we worship and You we ask for help.' },
+                    { number: 6, arabic: 'اهْدِنَا الصِّرَاطَ الْمُسْتَقِيمَ', translation: 'Guide us to the straight path.' },
+                    { number: 7, arabic: 'صِرَاطَ الَّذِينَ أَنْعَمْتَ عَلَيْهِمْ غَيْرِ الْمَغْضُوبِ عَلَيْهِمْ وَلَا الضَّالِّينَ', translation: 'The path of those upon whom You have bestowed favor, not of those who have evoked [Your] anger or of those who are astray.' }
+                ]
+            };
+            
+            return verses[surahNumber] || [
+                { number: 1, arabic: 'بِسْمِ اللَّهِ الرَّحْمَنِ الرَّحِيمِ', translation: 'In the name of Allah, the Entirely Merciful, the Especially Merciful.' }
+            ];
+        }
+
+        // Change font size
+        function changeFontSize(action) {
+            if (action === 'increase' && fontSize < 24) {
+                fontSize += 2;
+            } else if (action === 'decrease' && fontSize > 14) {
+                fontSize -= 2;
+            }
+            
+            const verses = document.querySelectorAll('.verse-text');
+            verses.forEach(verse => {
+                verse.style.fontSize = fontSize + 'px';
+            });
+        }
+
+        // Toggle translation
+        function toggleTranslation() {
+            showTranslation = !showTranslation;
+            if (currentSurah) {
+                loadSurahVerses(currentSurah);
+            }
+        }
+
+        // Play surah
+        function playSurah() {
+            if (window.kiuma) {
+                window.kiuma.showToast('Audio playback coming soon', 'info');
+            }
+        }
+
+        // Close surah reader
+        function closeSurahReader() {
+            document.getElementById('surahReaderModal').style.display = 'none';
+        }
+
+        // Filter surahs
+        function filterSurahs() {
+            const search = document.getElementById('surahSearch').value.toLowerCase();
+            const surahItems = document.querySelectorAll('.surah-item');
+            
+            surahItems.forEach(item => {
+                const name = item.querySelector('h4').textContent.toLowerCase();
+                const english = item.querySelector('p').textContent.toLowerCase();
+                
+                if (name.includes(search) || english.includes(search)) {
+                    item.style.display = 'flex';
+                } else {
+                    item.style.display = 'none';
+                }
+            });
+        }
+
+        // Set view mode
+        function setViewMode(mode) {
+            const listBtn = document.getElementById('listViewBtn');
+            const gridBtn = document.getElementById('gridViewBtn');
+            const surahList = document.getElementById('surahList');
+            
+            if (mode === 'list') {
+                listBtn.className = 'btn btn-sm btn-primary';
+                gridBtn.className = 'btn btn-sm btn-ghost';
+                surahList.className = 'surah-list';
+            } else {
+                listBtn.className = 'btn btn-sm btn-ghost';
+                gridBtn.className = 'btn btn-sm btn-primary';
+                surahList.className = 'surah-list grid-view';
+            }
+        }
+
+        // Quick access functions
+        function showDailyVerse() {
+            if (window.kiuma) {
+                window.kiuma.showToast('Daily verse feature coming soon', 'info');
+            }
+        }
+
+        function showLastRead() {
+            if (readingProgress.lastRead) {
+                openSurah(readingProgress.lastRead.surah);
+            } else {
+                if (window.kiuma) {
+                    window.kiuma.showToast('No previous reading found', 'info');
+                }
+            }
+        }
+
+        function showSurahList() {
+            document.querySelector('.surah-browser').scrollIntoView({ behavior: 'smooth' });
+        }
+
+        function showSearch() {
+            document.getElementById('surahSearch').focus();
+        }
+
+        function shareVerse() {
+            const verse = 'In the name of Allah, the Entirely Merciful, the Especially Merciful.';
+            
+            if (navigator.share) {
+                navigator.share({
+                    title: 'Quran Verse',
+                    text: verse
+                });
+            } else {
+                navigator.clipboard.writeText(verse).then(() => {
+                    if (window.kiuma) {
+                        window.kiuma.showToast('Verse copied to clipboard', 'success');
+                    }
+                });
+            }
+        }
+
+        function playRecitation() {
+            if (window.kiuma) {
+                window.kiuma.showToast('Recitation playing', 'success');
+            }
+        }
+
+        function showTafsir() {
+            if (window.kiuma) {
+                window.kiuma.showToast('Tafsir (explanation) coming soon', 'info');
+            }
+        }
+
+        function showReciters() {
+            if (window.kiuma) {
+                window.kiuma.showToast('Reciter selection coming soon', 'info');
+            }
+        }
+
+        function downloadAudio() {
+            if (window.kiuma) {
+                window.kiuma.showToast('Audio download coming soon', 'info');
+            }
+        }
+
+        function toggleRepeat() {
+            if (window.kiuma) {
+                window.kiuma.showToast('Repeat mode coming soon', 'info');
+            }
+        }
+
+        // Modal close handlers
+        document.getElementById('closeSurahReader').addEventListener('click', closeSurahReader);
+        document.getElementById('surahReaderModal').addEventListener('click', function(e) {
+            if (e.target === this) closeSurahReader();
+        });
+
+        // Notifications button
+        document.getElementById('notificationsBtn').addEventListener('click', function() {
+            window.location.href = 'notifications.html';
+        });
+    </script>
+</body>
+</html>

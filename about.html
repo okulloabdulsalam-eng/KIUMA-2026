@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, user-scalable=yes, viewport-fit=cover">
+    <meta name="description" content="About KIUMA - Kampala International University Muslim Students Association">
+    <meta name="theme-color" content="#4CAF50">
+    <meta name="mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <title>About KIUMA</title>
+    <link rel="manifest" href="manifest.json">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="styles-mobile.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body class="about-page">
+    <!-- Navigation Menu -->
+    <nav class="nav-menu" id="navMenu">
+        <div class="nav-header">
+            <span class="nav-close" id="navClose"><i class="fas fa-times"></i></span>
+        </div>
+        <ul class="nav-list">
+            <li><a href="index.html" class="nav-link"><i class="fas fa-home"></i> Home</a></li>
+            <li><a href="about.html" class="nav-link active"><i class="fas fa-info-circle"></i> About</a></li>
+            <li><a href="values.html" class="nav-link"><i class="fas fa-heart"></i> Values</a></li>
+            <li><a href="programs.html" class="nav-link"><i class="fas fa-book"></i> Programs</a></li>
+            <li><a href="quran.html" class="nav-link"><i class="fas fa-quran"></i> Quran</a></li>
+            <li><a href="counselling.html" class="nav-link"><i class="fas fa-comments"></i> Counselling</a></li>
+            <li><a href="activities.html" class="nav-link"><i class="fas fa-running"></i> Activities</a></li>
+            <li><a href="events.html" class="nav-link"><i class="fas fa-calendar-alt"></i> Events</a></li>
+            <li><a href="leadership.html" class="nav-link"><i class="fas fa-users"></i> Leadership</a></li>
+            <li><a href="contact.html" class="nav-link"><i class="fas fa-phone"></i> Contact</a></li>
+            <li><a href="library.html" class="nav-link"><i class="fas fa-book-open"></i> Library</a></li>
+            <li><a href="media.html" class="nav-link"><i class="fas fa-photo-video"></i> Media</a></li>
+            <li><a href="ask-question.html" class="nav-link"><i class="fas fa-question-circle"></i> Ask Question</a></li>
+            <li><a href="join-programs.html" class="nav-link"><i class="fas fa-user-plus"></i> Join Programs</a></li>
+            <li><a href="notifications.html" class="nav-link"><i class="fas fa-bell"></i> Notifications</a></li>
+            <li><a href="pay.html" class="nav-link"><i class="fas fa-credit-card"></i> Pay</a></li>
+            <li><a href="join-us.html" class="nav-link"><i class="fas fa-hand-holding-heart"></i> Join Us</a></li>
+        </ul>
+    </nav>
+
+    <!-- Main Container -->
+    <div class="container">
+        <!-- Header -->
+        <header class="header">
+            <div class="header-content">
+                <button class="menu-toggle" id="menuToggle"><i class="fas fa-bars"></i></button>
+                <h1 class="page-title">About KIUMA</h1>
+                <button class="notifications-btn" id="notificationsBtn">
+                    <i class="fas fa-bell"></i>
+                    <span class="badge" style="display: none;">0</span>
+                </button>
+            </div>
+        </header>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <!-- Hero Section -->
+            <section class="hero-section">
+                <div class="hero-content">
+                    <div class="hero-logo">
+                        <img src="logo.png" alt="KIUMA Logo" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';">
+                        <svg class="hero-logo-svg" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg" style="display: none;">
+                            <circle cx="100" cy="100" r="95" fill="none" stroke="#4CAF50" stroke-width="4"/>
+                            <path id="topArc" d="M 20,100 A 80,80 0 0,1 180,100" fill="none"/>
+                            <text fill="#4CAF50" font-size="9" font-weight="bold" font-family="Arial, sans-serif" letter-spacing="0.5">
+                                <textPath href="#topArc" startOffset="50%" text-anchor="middle">KAMPALA INTERNATIONAL UNIVERSITY</textPath>
+                            </text>
+                            <path id="bottomArc" d="M 180,100 A 80,80 0 0,1 20,100" fill="none"/>
+                            <text fill="#4CAF50" font-size="9" font-weight="bold" font-family="Arial, sans-serif" letter-spacing="0.5">
+                                <textPath href="#bottomArc" startOffset="50%" text-anchor="middle">MUSLIM ASSOCIATION</textPath>
+                            </text>
+                            <text x="100" y="145" font-size="22" font-weight="bold" fill="#4CAF50" text-anchor="middle" font-family="Arial, sans-serif" letter-spacing="2">KIUMA</text>
+                        </svg>
+                    </div>
+                    <h2 class="hero-title">Kampala International University Muslim Students Association</h2>
+                    <p class="hero-subtitle">Building a strong Muslim community through faith, knowledge, and service</p>
+                </div>
+            </section>
+
+            <!-- Mission Section -->
+            <section class="mission-section">
+                <div class="card">
+                    <div class="card-header">
+                        <h3><i class="fas fa-bullseye"></i> Our Mission</h3>
+                    </div>
+                    <div class="card-body">
+                        <p>To unite Muslim students at Kampala International University, fostering spiritual growth, academic excellence, and community service based on Islamic principles.</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Vision Section -->
+            <section class="vision-section">
+                <div class="card">
+                    <div class="card-header">
+                        <h3><i class="fas fa-eye"></i> Our Vision</h3>
+                    </div>
+                    <div class="card-body">
+                        <p>To be a leading Muslim student association that nurtures future leaders who are spiritually grounded, academically accomplished, and socially responsible.</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Core Values -->
+            <section class="values-section">
+                <h3 class="section-title">Our Core Values</h3>
+                <div class="values-grid">
+                    <div class="value-card">
+                        <div class="value-icon bg-primary">
+                            <i class="fas fa-pray"></i>
+                        </div>
+                        <h4>Faith</h4>
+                        <p>Strengthening our connection with Allah through regular prayers and Islamic practices</p>
+                    </div>
+                    <div class="value-card">
+                        <div class="value-icon bg-success">
+                            <i class="fas fa-graduation-cap"></i>
+                        </div>
+                        <h4>Knowledge</h4>
+                        <p>Pursuing excellence in education while integrating Islamic teachings</p>
+                    </div>
+                    <div class="value-card">
+                        <div class="value-icon bg-warning">
+                            <i class="fas fa-hands-helping"></i>
+                        </div>
+                        <h4>Service</h4>
+                        <p>Serving the community through volunteer work and charitable activities</p>
+                    </div>
+                    <div class="value-card">
+                        <div class="value-icon bg-info">
+                            <i class="fas fa-users"></i>
+                        </div>
+                        <h4>Unity</h4>
+                        <p>Fostering brotherhood and sisterhood among Muslim students</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- History Section -->
+            <section class="history-section">
+                <div class="card">
+                    <div class="card-header">
+                        <h3><i class="fas fa-history"></i> Our History</h3>
+                    </div>
+                    <div class="card-body">
+                        <div class="timeline">
+                            <div class="timeline-item">
+                                <div class="timeline-year">2015</div>
+                                <div class="timeline-content">
+                                    <h4>Foundation</h4>
+                                    <p>KIUMA was established by a group of dedicated Muslim students at Kampala International University.</p>
+                                </div>
+                            </div>
+                            <div class="timeline-item">
+                                <div class="timeline-year">2017</div>
+                                <div class="timeline-content">
+                                    <h4>Growth</h4>
+                                    <p>Membership grew to over 100 students with regular prayer services and Islamic programs.</p>
+                                </div>
+                            </div>
+                            <div class="timeline-item">
+                                <div class="timeline-year">2020</div>
+                                <div class="timeline-content">
+                                    <h4>Expansion</h4>
+                                    <p>Launched educational programs, community service initiatives, and digital presence.</p>
+                                </div>
+                            </div>
+                            <div class="timeline-item">
+                                <div class="timeline-year">2024</div>
+                                <div class="timeline-content">
+                                    <h4>Digital Transformation</h4>
+                                    <p>Launched mobile-first website and digital platforms to better serve the community.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Leadership Section -->
+            <section class="leadership-preview">
+                <div class="section-header">
+                    <h3 class="section-title">Leadership Team</h3>
+                    <a href="leadership.html" class="btn btn-sm btn-ghost">View All</a>
+                </div>
+                <div class="leadership-grid">
+                    <div class="leader-card">
+                        <div class="leader-avatar">
+                            <i class="fas fa-user"></i>
+                        </div>
+                        <div class="leader-info">
+                            <h4>Chairperson</h4>
+                            <p>Leading the association with vision and dedication</p>
+                        </div>
+                    </div>
+                    <div class="leader-card">
+                        <div class="leader-avatar">
+                            <i class="fas fa-user"></i>
+                        </div>
+                        <div class="leader-info">
+                            <h4>Vice Chairperson</h4>
+                            <p>Supporting programs and member engagement</p>
+                        </div>
+                    </div>
+                    <div class="leader-card">
+                        <div class="leader-avatar">
+                            <i class="fas fa-user"></i>
+                        </div>
+                        <div class="leader-info">
+                            <h4>Secretary</h4>
+                            <p>Managing communications and documentation</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Statistics Section -->
+            <section class="stats-section">
+                <div class="card">
+                    <div class="card-header">
+                        <h3><i class="fas fa-chart-bar"></i> Our Impact</h3>
+                    </div>
+                    <div class="card-body">
+                        <div class="stats-grid">
+                            <div class="stat-item">
+                                <div class="stat-number">500+</div>
+                                <div class="stat-label">Active Members</div>
+                            </div>
+                            <div class="stat-item">
+                                <div class="stat-number">50+</div>
+                                <div class="stat-label">Annual Events</div>
+                            </div>
+                            <div class="stat-item">
+                                <div class="stat-number">1000+</div>
+                                <div class="stat-label">Lives Impacted</div>
+                            </div>
+                            <div class="stat-item">
+                                <div class="stat-number">10+</div>
+                                <div class="stat-label">Programs</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Join Us CTA -->
+            <section class="join-section">
+                <div class="card bg-primary">
+                    <div class="card-body text-center">
+                        <h3><i class="fas fa-hand-holding-heart"></i> Join Our Community</h3>
+                        <p>Be part of a vibrant Muslim community that supports your spiritual and academic journey.</p>
+                        <a href="join-us.html" class="btn btn-white">Join KIUMA Today</a>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <!-- Bottom Navigation -->
+        <nav class="bottom-nav">
+            <a href="index.html" class="nav-link">
+                <i class="fas fa-home"></i>
+                <span>Home</span>
+            </a>
+            <a href="programs.html" class="nav-link">
+                <i class="fas fa-book"></i>
+                <span>Programs</span>
+            </a>
+            <a href="events.html" class="nav-link">
+                <i class="fas fa-calendar"></i>
+                <span>Events</span>
+            </a>
+            <a href="pay.html" class="nav-link">
+                <i class="fas fa-credit-card"></i>
+                <span>Pay</span>
+            </a>
+            <a href="join-us.html" class="nav-link" id="accountNavItem">
+                <i class="fas fa-user-circle"></i>
+                <span id="accountNavText">Join</span>
+            </a>
+        </nav>
+    </div>
+
+    <!-- JavaScript -->
+    <script src="js/app.js"></script>
+    <script src="js/navigation.js"></script>
+    <script>
+        // Initialize page
+        document.addEventListener('DOMContentLoaded', function() {
+            // Initialize navigation
+            if (typeof initNavigation === 'function') {
+                initNavigation();
+            }
+            
+            // Check authentication
+            checkAuthState();
+            
+            // Animate stats on scroll
+            animateStats();
+        });
+
+        // Check authentication state
+        function checkAuthState() {
+            const userData = localStorage.getItem('userData');
+            const accountNavText = document.getElementById('accountNavText');
+            const accountIcon = document.getElementById('accountIcon');
+            
+            if (userData) {
+                try {
+                    const user = JSON.parse(userData);
+                    if (user.name) {
+                        if (accountNavText) accountNavText.textContent = 'Account';
+                        const accountIcon = document.querySelector('#accountNavItem i');
+                        if (accountIcon) accountIcon.className = 'fas fa-user';
+                    }
+                } catch (e) {
+                    console.error('Error parsing user data:', e);
+                }
+            }
+        }
+
+        // Animate statistics
+        function animateStats() {
+            const stats = document.querySelectorAll('.stat-number');
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        const target = entry.target;
+                        const finalValue = target.textContent;
+                        const numericValue = parseInt(finalValue.replace(/\D/g, ''));
+                        const suffix = finalValue.replace(/\d/g, '');
+                        
+                        let current = 0;
+                        const increment = numericValue / 50;
+                        const timer = setInterval(() => {
+                            current += increment;
+                            if (current >= numericValue) {
+                                target.textContent = finalValue;
+                                clearInterval(timer);
+                            } else {
+                                target.textContent = Math.floor(current) + suffix;
+                            }
+                        }, 30);
+                        
+                        observer.unobserve(target);
+                    }
+                });
+            });
+            
+            stats.forEach(stat => observer.observe(stat));
+        }
+
+        // Notifications button
+        document.getElementById('notificationsBtn').addEventListener('click', function() {
+            window.location.href = 'notifications.html';
+        });
+    </script>
+</body>
+</html>

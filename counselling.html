@@ -1,0 +1,728 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, user-scalable=yes, viewport-fit=cover">
+    <meta name="description" content="KIUMA Counselling - Islamic counselling services and support">
+    <meta name="theme-color" content="#4CAF50">
+    <meta name="mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <title>Counselling - KIUMA</title>
+    <link rel="manifest" href="manifest.json">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="styles-mobile.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body class="counselling-page">
+    <!-- Navigation Menu -->
+    <nav class="nav-menu" id="navMenu">
+        <div class="nav-header">
+            <span class="nav-close" id="navClose"><i class="fas fa-times"></i></span>
+        </div>
+        <ul class="nav-list">
+            <li><a href="index.html" class="nav-link"><i class="fas fa-home"></i> Home</a></li>
+            <li><a href="about.html" class="nav-link"><i class="fas fa-info-circle"></i> About</a></li>
+            <li><a href="values.html" class="nav-link"><i class="fas fa-heart"></i> Values</a></li>
+            <li><a href="programs.html" class="nav-link"><i class="fas fa-book"></i> Programs</a></li>
+            <li><a href="quran.html" class="nav-link"><i class="fas fa-quran"></i> Quran</a></li>
+            <li><a href="counselling.html" class="nav-link active"><i class="fas fa-comments"></i> Counselling</a></li>
+            <li><a href="activities.html" class="nav-link"><i class="fas fa-running"></i> Activities</a></li>
+            <li><a href="events.html" class="nav-link"><i class="fas fa-calendar-alt"></i> Events</a></li>
+            <li><a href="leadership.html" class="nav-link"><i class="fas fa-users"></i> Leadership</a></li>
+            <li><a href="contact.html" class="nav-link"><i class="fas fa-phone"></i> Contact</a></li>
+            <li><a href="library.html" class="nav-link"><i class="fas fa-book-open"></i> Library</a></li>
+            <li><a href="media.html" class="nav-link"><i class="fas fa-photo-video"></i> Media</a></li>
+            <li><a href="ask-question.html" class="nav-link"><i class="fas fa-question-circle"></i> Ask Question</a></li>
+            <li><a href="join-programs.html" class="nav-link"><i class="fas fa-user-plus"></i> Join Programs</a></li>
+            <li><a href="notifications.html" class="nav-link"><i class="fas fa-bell"></i> Notifications</a></li>
+            <li><a href="pay.html" class="nav-link"><i class="fas fa-credit-card"></i> Pay</a></li>
+            <li><a href="join-us.html" class="nav-link"><i class="fas fa-hand-holding-heart"></i> Join Us</a></li>
+        </ul>
+    </nav>
+
+    <!-- Main Container -->
+    <div class="container">
+        <!-- Header -->
+        <header class="header">
+            <div class="header-content">
+                <button class="menu-toggle" id="menuToggle"><i class="fas fa-bars"></i></button>
+                <h1 class="page-title">Counselling</h1>
+                <button class="notifications-btn" id="notificationsBtn">
+                    <i class="fas fa-bell"></i>
+                    <span class="badge" style="display: none;">0</span>
+                </button>
+            </div>
+        </header>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <!-- Counselling Hero -->
+            <section class="counselling-hero">
+                <div class="card bg-primary">
+                    <div class="card-body text-center">
+                        <h2><i class="fas fa-comments"></i> Islamic Counselling</h2>
+                        <p>Professional Islamic counselling services for students</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Counselling Services -->
+            <section class="counselling-services">
+                <h3 class="section-title">Our Services</h3>
+                <div class="services-grid">
+                    <div class="service-card">
+                        <div class="service-icon bg-primary">
+                            <i class="fas fa-heart"></i>
+                        </div>
+                        <h4>Spiritual Guidance</h4>
+                        <p>Islamic spiritual counseling and guidance for personal growth</p>
+                        <button class="btn btn-primary btn-sm" onclick="bookCounselling('Spiritual Guidance')">Book Session</button>
+                    </div>
+
+                    <div class="service-card">
+                        <div class="service-icon bg-success">
+                            <i class="fas fa-users"></i>
+                        </div>
+                        <h4>Relationship Counseling</h4>
+                        <p>Islamic perspective on relationships, marriage, and family</p>
+                        <button class="btn btn-primary btn-sm" onclick="bookCounselling('Relationship Counseling')">Book Session</button>
+                    </div>
+
+                    <div class="service-card">
+                        <div class="service-icon bg-info">
+                            <i class="fas fa-graduation-cap"></i>
+                        </div>
+                        <h4>Academic Support</h4>
+                        <p>Balancing academic life with Islamic principles and practices</p>
+                        <button class="btn btn-primary btn-sm" onclick="bookCounselling('Academic Support')">Book Session</button>
+                    </div>
+
+                    <div class="service-card">
+                        <div class="service-icon bg-warning">
+                            <i class="fas fa-brain"></i>
+                        </div>
+                        <h4>Mental Health</h4>
+                        <p>Islamic approach to mental wellness and emotional support</p>
+                        <button class="btn btn-primary btn-sm" onclick="bookCounselling('Mental Health')">Book Session</button>
+                    </div>
+
+                    <div class="service-card">
+                        <div class="service-icon" style="background: #9C27B0;">
+                            <i class="fas fa-pray"></i>
+                        </div>
+                        <h4>Religious Doubts</h4>
+                        <p>Addressing questions about faith and religious practices</p>
+                        <button class="btn btn-primary btn-sm" onclick="bookCounselling('Religious Doubts')">Book Session</button>
+                    </div>
+
+                    <div class="service-card">
+                        <div class="service-icon" style="background: #FF5722;">
+                            <i class="fas fa-life-ring"></i>
+                        </div>
+                        <h4>Crisis Support</h4>
+                        <p>Immediate support for urgent personal and spiritual crises</p>
+                        <button class="btn btn-primary btn-sm" onclick="bookCounselling('Crisis Support')">Get Help Now</button>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Counsellors -->
+            <section class="counsellors-section">
+                <div class="card">
+                    <div class="card-header">
+                        <h3><i class="fas fa-user-tie"></i> Our Counsellors</h3>
+                    </div>
+                    <div class="card-body">
+                        <div class="counsellors-list">
+                            <div class="counsellor-card">
+                                <div class="counsellor-avatar">
+                                    <i class="fas fa-user"></i>
+                                </div>
+                                <div class="counsellor-info">
+                                    <h4>Sheikh Ibrahim Yusuf</h4>
+                                    <p class="counsellor-title">Senior Islamic Counselor</p>
+                                    <p class="counsellor-specialty">Spiritual Guidance, Religious Doubts</p>
+                                    <div class="counsellor-qualifications">
+                                        <span><i class="fas fa-certificate"></i> 15+ years experience</span>
+                                        <span><i class="fas fa-graduation-cap"></i> MA in Islamic Counseling</span>
+                                    </div>
+                                    <div class="counsellor-actions">
+                                        <button class="btn btn-sm btn-primary" onclick="bookWithCounsellor('Sheikh Ibrahim Yusuf')">Book Session</button>
+                                        <button class="btn btn-sm btn-outline" onclick="viewCounsellorProfile('Sheikh Ibrahim Yusuf')">Profile</button>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="counsellor-card">
+                                <div class="counsellor-avatar">
+                                    <i class="fas fa-user"></i>
+                                </div>
+                                <div class="counsellor-info">
+                                    <h4>Dr. Aisha Mohammed</h4>
+                                    <p class="counsellor-title">Family & Relationship Counselor</p>
+                                    <p class="counsellor-specialty">Marriage, Family Issues, Women's Counseling</p>
+                                    <div class="counsellor-qualifications">
+                                        <span><i class="fas fa-certificate"></i> PhD in Psychology</span>
+                                        <span><i class="fas fa-graduation-cap"></i> Certified Islamic Counselor</span>
+                                    </div>
+                                    <div class="counsellor-actions">
+                                        <button class="btn btn-sm btn-primary" onclick="bookWithCounsellor('Dr. Aisha Mohammed')">Book Session</button>
+                                        <button class="btn btn-sm btn-outline" onclick="viewCounsellorProfile('Dr. Aisha Mohammed')">Profile</button>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="counsellor-card">
+                                <div class="counsellor-avatar">
+                                    <i class="fas fa-user"></i>
+                                </div>
+                                <div class="counsellor-info">
+                                    <h4>Brother Ahmed Hassan</h4>
+                                    <p class="counsellor-title">Youth & Academic Counselor</p>
+                                    <p class="counsellor-specialty">Student Life, Academic Pressure, Career Guidance</p>
+                                    <div class="counsellor-qualifications">
+                                        <span><i class="fas fa-certificate"></i> 10+ years experience</span>
+                                        <span><i class="fas fa-graduation-cap"></i> MS in Counseling</span>
+                                    </div>
+                                    <div class="counsellor-actions">
+                                        <button class="btn btn-sm btn-primary" onclick="bookWithCounsellor('Brother Ahmed Hassan')">Book Session</button>
+                                        <button class="btn btn-sm btn-outline" onclick="viewCounsellorProfile('Brother Ahmed Hassan')">Profile</button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Booking Form -->
+            <section class="booking-form-section" id="bookingFormSection" style="display: none;">
+                <div class="card">
+                    <div class="card-header">
+                        <h3 id="bookingFormTitle"><i class="fas fa-calendar-check"></i> Book Counselling Session</h3>
+                        <button class="btn btn-sm btn-ghost" onclick="closeBookingForm()">
+                            <i class="fas fa-times"></i>
+                        </button>
+                    </div>
+                    <div class="card-body">
+                        <form id="bookingForm">
+                            <div class="form-group">
+                                <label class="form-label" for="bookingName">Full Name</label>
+                                <input type="text" id="bookingName" class="form-input" placeholder="Enter your full name" required>
+                            </div>
+
+                            <div class="form-group">
+                                <label class="form-label" for="bookingEmail">Email Address</label>
+                                <input type="email" id="bookingEmail" class="form-input" placeholder="Enter your email" required>
+                            </div>
+
+                            <div class="form-group">
+                                <label class="form-label" for="bookingPhone">Phone Number</label>
+                                <input type="tel" id="bookingPhone" class="form-input" placeholder="Enter your phone number" required>
+                            </div>
+
+                            <div class="form-group">
+                                <label class="form-label" for="bookingStudentId">Student ID</label>
+                                <input type="text" id="bookingStudentId" class="form-input" placeholder="Enter your student ID">
+                            </div>
+
+                            <div class="form-group">
+                                <label class="form-label" for="bookingService">Service Type</label>
+                                <input type="text" id="bookingService" class="form-input" readonly>
+                            </div>
+
+                            <div class="form-group">
+                                <label class="form-label" for="bookingCounsellor">Preferred Counsellor</label>
+                                <select id="bookingCounsellor" class="form-input">
+                                    <option value="">Any available counsellor</option>
+                                    <option value="Sheikh Ibrahim Yusuf">Sheikh Ibrahim Yusuf</option>
+                                    <option value="Dr. Aisha Mohammed">Dr. Aisha Mohammed</option>
+                                    <option value="Brother Ahmed Hassan">Brother Ahmed Hassan</option>
+                                </select>
+                            </div>
+
+                            <div class="form-group">
+                                <label class="form-label" for="bookingIssue">Issue Description</label>
+                                <textarea id="bookingIssue" class="form-input form-textarea" placeholder="Please describe the issue you'd like to discuss (confidential)" rows="4" required></textarea>
+                            </div>
+
+                            <div class="form-group">
+                                <label class="form-label" for="bookingUrgency">Urgency Level</label>
+                                <select id="bookingUrgency" class="form-input" required>
+                                    <option value="normal">Normal (within 1 week)</option>
+                                    <option value="urgent">Urgent (within 48 hours)</option>
+                                    <option value="very-urgent">Very Urgent (within 24 hours)</option>
+                                </select>
+                            </div>
+
+                            <div class="form-group">
+                                <label class="form-label" for="bookingDate">Preferred Date</label>
+                                <input type="date" id="bookingDate" class="form-input">
+                            </div>
+
+                            <div class="form-group">
+                                <label class="form-label" for="bookingTime">Preferred Time</label>
+                                <select id="bookingTime" class="form-input">
+                                    <option value="">Any time</option>
+                                    <option value="morning">Morning (9:00 AM - 12:00 PM)</option>
+                                    <option value="afternoon">Afternoon (2:00 PM - 5:00 PM)</option>
+                                    <option value="evening">Evening (5:00 PM - 8:00 PM)</option>
+                                </select>
+                            </div>
+
+                            <div class="form-group">
+                                <label class="form-label" for="bookingMode">Session Mode</label>
+                                <select id="bookingMode" class="form-input" required>
+                                    <option value="in-person">In-Person</option>
+                                    <option value="online">Online (Video Call)</option>
+                                    <option value="phone">Phone Call</option>
+                                </select>
+                            </div>
+
+                            <div class="form-group">
+                                <label class="checkbox-label">
+                                    <input type="checkbox" id="bookingConfidential" checked>
+                                    <span class="checkmark"></span>
+                                    I understand that all sessions are completely confidential
+                                </label>
+                            </div>
+
+                            <div class="form-group">
+                                <label class="checkbox-label">
+                                    <input type="checkbox" id="bookingConsent" required>
+                                    <span class="checkmark"></span>
+                                    I consent to the counselling terms and conditions
+                                </label>
+                            </div>
+
+                            <button type="submit" class="btn btn-primary btn-block">
+                                <i class="fas fa-calendar-check"></i> Book Session
+                            </button>
+                        </form>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Emergency Contact -->
+            <section class="emergency-contact">
+                <div class="card bg-error">
+                    <div class="card-body text-center">
+                        <h3><i class="fas fa-exclamation-triangle"></i> Emergency Support</h3>
+                        <p>If you are in immediate crisis or need urgent support, please contact us:</p>
+                        <div class="emergency-info">
+                            <div class="emergency-item">
+                                <i class="fas fa-phone"></i>
+                                <span>Emergency Hotline: +256 123 456 789</span>
+                            </div>
+                            <div class="emergency-item">
+                                <i class="fab fa-whatsapp"></i>
+                                <span>WhatsApp: +256 123 456 789</span>
+                            </div>
+                            <div class="emergency-item">
+                                <i class="fas fa-envelope"></i>
+                                <span>Email: emergency@kiuma.org</span>
+                            </div>
+                        </div>
+                        <button class="btn btn-white" onclick="callEmergency()">
+                            <i class="fas fa-phone-alt"></i> Call Emergency
+                        </button>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Resources -->
+            <section class="resources-section">
+                <div class="card">
+                    <div class="card-header">
+                        <h3><i class="fas fa-book-open"></i> Helpful Resources</h3>
+                    </div>
+                    <div class="card-body">
+                        <div class="resources-grid">
+                            <div class="resource-item">
+                                <div class="resource-icon bg-primary">
+                                    <i class="fas fa-book"></i>
+                                </div>
+                                <h4>Islamic Self-Help Books</h4>
+                                <p>Collection of Islamic self-help books and resources</p>
+                                <button class="btn btn-sm btn-outline" onclick="viewResources('books')">View Books</button>
+                            </div>
+
+                            <div class="resource-item">
+                                <div class="resource-icon bg-success">
+                                    <i class="fas fa-headphones"></i>
+                                </div>
+                                <h4>Audio Resources</h4>
+                                <p>Lectures and talks on various Islamic topics</p>
+                                <button class="btn btn-sm btn-outline" onclick="viewResources('audio')">Listen Now</button>
+                            </div>
+
+                            <div class="resource-item">
+                                <div class="resource-icon bg-info">
+                                    <i class="fas fa-video"></i>
+                                </div>
+                                <h4>Video Content</h4>
+                                <p>Educational videos on mental health and spirituality</p>
+                                <button class="btn btn-sm btn-outline" onclick="viewResources('videos')">Watch Videos</button>
+                            </div>
+
+                            <div class="resource-item">
+                                <div class="resource-icon bg-warning">
+                                    <i class="fas fa-file-alt"></i>
+                                </div>
+                                <h4>Articles & Guides</h4>
+                                <p>Written resources on various counseling topics</p>
+                                <button class="btn btn-sm btn-outline" onclick="viewResources('articles')">Read Articles</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <!-- Bottom Navigation -->
+        <nav class="bottom-nav">
+            <a href="index.html" class="nav-link">
+                <i class="fas fa-home"></i>
+                <span>Home</span>
+            </a>
+            <a href="programs.html" class="nav-link">
+                <i class="fas fa-book"></i>
+                <span>Programs</span>
+            </a>
+            <a href="events.html" class="nav-link">
+                <i class="fas fa-calendar"></i>
+                <span>Events</span>
+            </a>
+            <a href="pay.html" class="nav-link">
+                <i class="fas fa-credit-card"></i>
+                <span>Pay</span>
+            </a>
+            <a href="join-us.html" class="nav-link" id="accountNavItem">
+                <i class="fas fa-user-circle"></i>
+                <span id="accountNavText">Join</span>
+            </a>
+        </nav>
+    </div>
+
+    <!-- JavaScript -->
+    <script src="js/app.js"></script>
+    <script src="js/navigation.js"></script>
+    <script>
+        // Initialize page
+        document.addEventListener('DOMContentLoaded', function() {
+            // Initialize navigation
+            if (typeof initNavigation === 'function') {
+                initNavigation();
+            }
+            
+            // Check authentication
+            checkAuthState();
+            
+            // Initialize booking form
+            initBookingForm();
+        });
+
+        // Check authentication state
+        function checkAuthState() {
+            const userData = localStorage.getItem('userData');
+            const accountNavText = document.getElementById('accountNavText');
+            
+            if (userData) {
+                try {
+                    const user = JSON.parse(userData);
+                    if (user.name) {
+                        if (accountNavText) accountNavText.textContent = 'Account';
+                        const accountIcon = document.querySelector('#accountNavItem i');
+                        if (accountIcon) accountIcon.className = 'fas fa-user';
+                        
+                        // Pre-fill form with user data
+                        document.getElementById('bookingName').value = user.name || '';
+                        document.getElementById('bookingEmail').value = user.email || '';
+                        document.getElementById('bookingStudentId').value = user.studentId || '';
+                    }
+                } catch (e) {
+                    console.error('Error parsing user data:', e);
+                }
+            }
+        }
+
+        // Initialize booking form
+        function initBookingForm() {
+            const form = document.getElementById('bookingForm');
+            
+            form.addEventListener('submit', function(e) {
+                e.preventDefault();
+                submitBooking();
+            });
+        }
+
+        // Book counselling session
+        function bookCounselling(serviceType) {
+            const formSection = document.getElementById('bookingFormSection');
+            const title = document.getElementById('bookingFormTitle');
+            const serviceInput = document.getElementById('bookingService');
+
+            // Show form
+            formSection.style.display = 'block';
+            title.innerHTML = `<i class="fas fa-calendar-check"></i> Book ${serviceType} Session`;
+            serviceInput.value = serviceType;
+
+            // Scroll to form
+            formSection.scrollIntoView({ behavior: 'smooth' });
+        }
+
+        // Book with specific counsellor
+        function bookWithCounsellor(counsellorName) {
+            bookCounselling('Counselling Session');
+            document.getElementById('bookingCounsellor').value = counsellorName;
+        }
+
+        // Submit booking
+        function submitBooking() {
+            const bookingData = {
+                name: document.getElementById('bookingName').value,
+                email: document.getElementById('bookingEmail').value,
+                phone: document.getElementById('bookingPhone').value,
+                studentId: document.getElementById('bookingStudentId').value,
+                service: document.getElementById('bookingService').value,
+                counsellor: document.getElementById('bookingCounsellor').value,
+                issue: document.getElementById('bookingIssue').value,
+                urgency: document.getElementById('bookingUrgency').value,
+                date: document.getElementById('bookingDate').value,
+                time: document.getElementById('bookingTime').value,
+                mode: document.getElementById('bookingMode').value,
+                confidential: document.getElementById('bookingConfidential').checked,
+                consent: document.getElementById('bookingConsent').checked,
+                timestamp: new Date().toISOString()
+            };
+
+            // Save booking
+            const bookings = JSON.parse(localStorage.getItem('counsellingBookings') || '[]');
+            bookings.push(bookingData);
+            localStorage.setItem('counsellingBookings', JSON.stringify(bookings));
+
+            // Show success message
+            if (window.kiuma) {
+                window.kiuma.showToast('Booking submitted successfully! We will contact you soon.', 'success');
+            }
+
+            // Reset form
+            document.getElementById('bookingForm').reset();
+            closeBookingForm();
+        }
+
+        // Close booking form
+        function closeBookingForm() {
+            document.getElementById('bookingFormSection').style.display = 'none';
+            document.getElementById('bookingForm').reset();
+        }
+
+        // View counsellor profile
+        function viewCounsellorProfile(counsellorName) {
+            if (window.kiuma) {
+                window.kiuma.showToast(`Viewing profile for ${counsellorName}...`, 'info');
+            }
+        }
+
+        // Call emergency
+        function callEmergency() {
+            window.location.href = 'tel:+256123456789';
+        }
+
+        // View resources
+        function viewResources(type) {
+            if (window.kiuma) {
+                window.kiuma.showToast(`Opening ${type} resources...`, 'info');
+            }
+        }
+
+        // Notifications button
+        document.getElementById('notificationsBtn').addEventListener('click', function() {
+            window.location.href = 'notifications.html';
+        });
+    </script>
+
+    <style>
+        /* Counselling Page Styles */
+        .services-grid {
+            display: grid;
+            gap: var(--space-md);
+        }
+
+        .service-card {
+            background: var(--white);
+            border: 1px solid var(--gray-200);
+            border-radius: var(--radius-lg);
+            padding: var(--space-md);
+            text-align: center;
+            transition: all 0.3s ease;
+        }
+
+        .service-card:hover {
+            box-shadow: var(--shadow-md);
+            transform: translateY(-2px);
+        }
+
+        .service-icon {
+            width: 60px;
+            height: 60px;
+            border-radius: var(--radius-full);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--white);
+            font-size: var(--text-xl);
+            margin: 0 auto var(--space-md);
+        }
+
+        .service-card h4 {
+            font-size: var(--text-lg);
+            font-weight: 600;
+            color: var(--gray-900);
+            margin: 0 0 var(--space-xs) 0;
+        }
+
+        .service-card p {
+            font-size: var(--text-sm);
+            color: var(--gray-600);
+            margin: 0 0 var(--space-md) 0;
+        }
+
+        .counsellors-list {
+            display: grid;
+            gap: var(--space-md);
+        }
+
+        .counsellor-card {
+            display: flex;
+            align-items: flex-start;
+            padding: var(--space-md);
+            background: var(--gray-50);
+            border-radius: var(--radius-lg);
+            transition: all 0.3s ease;
+        }
+
+        .counsellor-card:hover {
+            background: var(--gray-100);
+            transform: translateX(4px);
+        }
+
+        .counsellor-avatar {
+            width: 60px;
+            height: 60px;
+            border-radius: var(--radius-full);
+            background: var(--primary-green);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--white);
+            font-size: var(--text-xl);
+            margin-right: var(--space-md);
+            flex-shrink: 0;
+        }
+
+        .counsellor-info {
+            flex: 1;
+        }
+
+        .counsellor-info h4 {
+            font-size: var(--text-base);
+            font-weight: 600;
+            color: var(--gray-900);
+            margin: 0 0 var(--space-xs) 0;
+        }
+
+        .counsellor-title {
+            font-size: var(--text-sm);
+            font-weight: 500;
+            color: var(--primary-green);
+            margin: 0 0 var(--space-xs) 0;
+        }
+
+        .counsellor-specialty {
+            font-size: var(--text-sm);
+            color: var(--gray-600);
+            margin: 0 0 var(--space-sm) 0;
+        }
+
+        .counsellor-qualifications {
+            display: flex;
+            flex-direction: column;
+            gap: var(--space-xs);
+            margin-bottom: var(--space-md);
+        }
+
+        .counsellor-qualifications span {
+            font-size: var(--text-xs);
+            color: var(--gray-500);
+        }
+
+        .counsellor-actions {
+            display: flex;
+            gap: var(--space-sm);
+        }
+
+        .emergency-info {
+            display: grid;
+            gap: var(--space-sm);
+            margin: var(--space-md) 0;
+        }
+
+        .emergency-item {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: var(--space-sm);
+            font-size: var(--text-sm);
+            color: var(--white);
+        }
+
+        .resources-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: var(--space-md);
+        }
+
+        .resource-item {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            text-align: center;
+            padding: var(--space-md);
+            background: var(--gray-50);
+            border-radius: var(--radius-lg);
+            transition: all 0.3s ease;
+        }
+
+        .resource-item:hover {
+            background: var(--gray-100);
+            transform: translateY(-2px);
+        }
+
+        .resource-icon {
+            width: 48px;
+            height: 48px;
+            border-radius: var(--radius-lg);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--white);
+            margin-bottom: var(--space-sm);
+        }
+
+        .resource-item h4 {
+            font-size: var(--text-base);
+            font-weight: 600;
+            color: var(--gray-900);
+            margin: 0 0 var(--space-xs) 0;
+        }
+
+        .resource-item p {
+            font-size: var(--text-sm);
+            color: var(--gray-600);
+            margin: 0 0 var(--space-md) 0;
+        }
+    </style>
+</body>
+</html>

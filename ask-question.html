@@ -1,0 +1,759 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, user-scalable=yes, viewport-fit=cover">
+    <meta name="description" content="Ask Islamic Questions - Get answers from Islamic scholars">
+    <meta name="theme-color" content="#4CAF50">
+    <meta name="mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <title>Ask Question - KIUMA</title>
+    <link rel="manifest" href="manifest.json">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="styles-mobile.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body class="ask-question-page">
+    <!-- Navigation Menu -->
+    <nav class="nav-menu" id="navMenu">
+        <div class="nav-header">
+            <span class="nav-close" id="navClose"><i class="fas fa-times"></i></span>
+        </div>
+        <ul class="nav-list">
+            <li><a href="index.html" class="nav-link"><i class="fas fa-home"></i> Home</a></li>
+            <li><a href="about.html" class="nav-link"><i class="fas fa-info-circle"></i> About</a></li>
+            <li><a href="values.html" class="nav-link"><i class="fas fa-heart"></i> Values</a></li>
+            <li><a href="programs.html" class="nav-link"><i class="fas fa-book"></i> Programs</a></li>
+            <li><a href="quran.html" class="nav-link"><i class="fas fa-quran"></i> Quran</a></li>
+            <li><a href="counselling.html" class="nav-link"><i class="fas fa-comments"></i> Counselling</a></li>
+            <li><a href="activities.html" class="nav-link"><i class="fas fa-running"></i> Activities</a></li>
+            <li><a href="events.html" class="nav-link"><i class="fas fa-calendar-alt"></i> Events</a></li>
+            <li><a href="leadership.html" class="nav-link"><i class="fas fa-users"></i> Leadership</a></li>
+            <li><a href="contact.html" class="nav-link"><i class="fas fa-phone"></i> Contact</a></li>
+            <li><a href="library.html" class="nav-link"><i class="fas fa-book-open"></i> Library</a></li>
+            <li><a href="media.html" class="nav-link"><i class="fas fa-photo-video"></i> Media</a></li>
+            <li><a href="ask-question.html" class="nav-link active"><i class="fas fa-question-circle"></i> Ask Question</a></li>
+            <li><a href="join-programs.html" class="nav-link"><i class="fas fa-user-plus"></i> Join Programs</a></li>
+            <li><a href="notifications.html" class="nav-link"><i class="fas fa-bell"></i> Notifications</a></li>
+            <li><a href="pay.html" class="nav-link"><i class="fas fa-credit-card"></i> Pay</a></li>
+            <li><a href="join-us.html" class="nav-link"><i class="fas fa-hand-holding-heart"></i> Join Us</a></li>
+        </ul>
+    </nav>
+
+    <!-- Main Container -->
+    <div class="container">
+        <!-- Header -->
+        <header class="header">
+            <div class="header-content">
+                <button class="menu-toggle" id="menuToggle"><i class="fas fa-bars"></i></button>
+                <h1 class="page-title">Ask Question</h1>
+                <button class="notifications-btn" id="notificationsBtn">
+                    <i class="fas fa-bell"></i>
+                    <span class="badge" style="display: none;">0</span>
+                </button>
+            </div>
+        </header>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <!-- Ask Question Hero -->
+            <section class="ask-hero">
+                <div class="card bg-primary">
+                    <div class="card-body text-center">
+                        <h2><i class="fas fa-question-circle"></i> Ask Islamic Questions</h2>
+                        <p>Get answers from qualified Islamic scholars</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Question Form -->
+            <section class="question-form-section">
+                <div class="card">
+                    <div class="card-header">
+                        <h3><i class="fas fa-edit"></i> Submit Your Question</h3>
+                    <button class="btn btn-sm btn-ghost" onclick="viewGuidelines()">
+                        <i class="fas fa-info-circle"></i> Guidelines
+                    </button>
+                    </div>
+                    <div class="card-body">
+                        <form id="questionForm">
+                            <div class="form-group">
+                                <label class="form-label" for="questionCategory">Category</label>
+                                <select id="questionCategory" class="form-input" required>
+                                    <option value="">Select a category</option>
+                                    <option value="fiqh">Fiqh (Islamic Jurisprudence)</option>
+                                    <option value="aqidah">Aqidah (Islamic Creed)</option>
+                                    <option value="hadith">Hadith</option>
+                                    <option value="quran">Quran</option>
+                                    <option value="seerah">Seerah (Prophet's Life)</option>
+                                    <option value="family">Family & Marriage</option>
+                                    <option value="business">Business & Finance</option>
+                                    <option value="personal">Personal Issues</option>
+                                    <option value="general">General Islamic Knowledge</option>
+                                </select>
+                            </div>
+
+                            <div class="form-group">
+                                <label class="form-label" for="questionTitle">Question Title</label>
+                                <input type="text" id="questionTitle" class="form-input" placeholder="Brief title for your question" required>
+                            </div>
+
+                            <div class="form-group">
+                                <label class="form-label" for="questionDetails">Your Question</label>
+                                <textarea id="questionDetails" class="form-input form-textarea" placeholder="Provide detailed information about your question" rows="5" required></textarea>
+                            </div>
+
+                            <div class="form-group">
+                                <label class="form-label" for="questionerName">Your Name</label>
+                                <input type="text" id="questionerName" class="form-input" placeholder="Your name (optional)">
+                            </div>
+
+                            <div class="form-group">
+                                <label class="form-label" for="questionerEmail">Email Address</label>
+                                <input type="email" id="questionerEmail" class="form-input" placeholder="Your email for response">
+                            </div>
+
+                            <div class="form-group">
+                                <label class="form-label" for="questionerPhone">Phone Number</label>
+                                <input type="tel" id="questionerPhone" class="form-input" placeholder="Your phone number (optional)">
+                            </div>
+
+                            <div class="form-group">
+                                <label class="form-label" for="urgency">Urgency Level</label>
+                                <select id="urgency" class="form-input">
+                                    <option value="normal">Normal</option>
+                                    <option value="urgent">Urgent</option>
+                                    <option value="very-urgent">Very Urgent</option>
+                                </select>
+                            </div>
+
+                            <div class="form-group">
+                                <label class="checkbox-label">
+                                    <input type="checkbox" id="anonymousQuestion">
+                                    <span class="checkmark"></span>
+                                    Ask anonymously (your name will not be displayed)
+                                </label>
+                            </div>
+
+                            <div class="form-group">
+                                <label class="checkbox-label">
+                                    <input type="checkbox" id="publicQuestion" checked>
+                                    <span class="checkmark"></span>
+                                    Allow this question to be displayed publicly (with anonymous option)
+                                </label>
+                            </div>
+
+                            <button type="submit" class="btn btn-primary btn-block">
+                                <i class="fas fa-paper-plane"></i> Submit Question
+                            </button>
+                        </form>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Recent Questions -->
+            <section class="recent-questions">
+                <div class="card">
+                    <div class="card-header">
+                        <h3><i class="fas fa-history"></i> Recent Questions</h3>
+                        <button class="btn btn-sm btn-ghost" onclick="viewAllQuestions()">View All</button>
+                    </div>
+                    <div class="card-body">
+                        <div class="questions-list" id="questionsList">
+                            <!-- Questions will be loaded here -->
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Popular Categories -->
+            <section class="popular-categories">
+                <div class="card">
+                    <div class="card-header">
+                        <h3><i class="fas fa-tags"></i> Popular Categories</h3>
+                    </div>
+                    <div class="card-body">
+                        <div class="categories-grid">
+                            <div class="category-item" onclick="filterByCategory('fiqh')">
+                                <div class="category-icon bg-primary">
+                                    <i class="fas fa-balance-scale"></i>
+                                </div>
+                                <h4>Fiqh</h4>
+                                <p>45 questions</p>
+                            </div>
+
+                            <div class="category-item" onclick="filterByCategory('family')">
+                                <div class="category-icon bg-success">
+                                    <i class="fas fa-home"></i>
+                                </div>
+                                <h4>Family</h4>
+                                <p>32 questions</p>
+                            </div>
+
+                            <div class="category-item" onclick="filterByCategory('quran')">
+                                <div class="category-icon bg-info">
+                                    <i class="fas fa-quran"></i>
+                                </div>
+                                <h4>Quran</h4>
+                                <p>28 questions</p>
+                            </div>
+
+                            <div class="category-item" onclick="filterByCategory('business')">
+                                <div class="category-icon bg-warning">
+                                    <i class="fas fa-briefcase"></i>
+                                </div>
+                                <h4>Business</h4>
+                                <p>18 questions</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Scholars -->
+            <section class="scholars-section">
+                <div class="card">
+                    <div class="card-header">
+                        <h3><i class="fas fa-user-graduate"></i> Our Scholars</h3>
+                    </div>
+                    <div class="card-body">
+                        <div class="scholars-list">
+                            <div class="scholar-item">
+                                <div class="scholar-avatar">
+                                    <i class="fas fa-user"></i>
+                                </div>
+                                <div class="scholar-info">
+                                    <h4>Sheikh Ibrahim Yusuf</h4>
+                                    <p>Expertise: Fiqh, Islamic Law</p>
+                                    <p class="scholar-bio">20+ years of Islamic scholarship</p>
+                                    <div class="scholar-stats">
+                                        <span><i class="fas fa-question-circle"></i> 150+ answers</span>
+                                        <span><i class="fas fa-star"></i> 4.9 rating</span>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="scholar-item">
+                                <div class="scholar-avatar">
+                                    <i class="fas fa-user"></i>
+                                </div>
+                                <div class="scholar-info">
+                                    <h4>Dr. Aisha Mohammed</h4>
+                                    <p>Expertise: Family, Women's Issues</p>
+                                    <p class="scholar-bio">PhD in Islamic Studies</p>
+                                    <div class="scholar-stats">
+                                        <span><i class="fas fa-question-circle"></i> 120+ answers</span>
+                                        <span><i class="fas fa-star"></i> 4.8 rating</span>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="scholar-item">
+                                <div class="scholar-avatar">
+                                    <i class="fas fa-user"></i>
+                                </div>
+                                <div class="scholar-info">
+                                    <h4>Sheikh Ahmed Hassan</h4>
+                                    <p>Expertise: Quran, Hadith</p>
+                                    <p class="scholar-bio">Specialized in Quranic exegesis</p>
+                                    <div class="scholar-stats">
+                                        <span><i class="fas fa-question-circle"></i> 95+ answers</span>
+                                        <span><i class="fas fa-star"></i> 4.7 rating</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Response Time -->
+            <section class="response-time">
+                <div class="card bg-success">
+                    <div class="card-body text-center">
+                        <h3><i class="fas fa-clock"></i> Average Response Time</h3>
+                        <div class="response-stats">
+                            <div class="stat-item">
+                                <div class="stat-number">24-48</div>
+                                <div class="stat-label">Hours</div>
+                            </div>
+                            <div class="stat-item">
+                                <div class="stat-number">95%</div>
+                                <div class="stat-label">Response Rate</div>
+                            </div>
+                            <div class="stat-item">
+                                <div class="stat-number">4.8</div>
+                                <div class="stat-label">Satisfaction</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <!-- Bottom Navigation -->
+        <nav class="bottom-nav">
+            <a href="index.html" class="nav-link">
+                <i class="fas fa-home"></i>
+                <span>Home</span>
+            </a>
+            <a href="programs.html" class="nav-link">
+                <i class="fas fa-book"></i>
+                <span>Programs</span>
+            </a>
+            <a href="events.html" class="nav-link">
+                <i class="fas fa-calendar"></i>
+                <span>Events</span>
+            </a>
+            <a href="pay.html" class="nav-link">
+                <i class="fas fa-credit-card"></i>
+                <span>Pay</span>
+            </a>
+            <a href="join-us.html" class="nav-link" id="accountNavItem">
+                <i class="fas fa-user-circle"></i>
+                <span id="accountNavText">Join</span>
+            </a>
+        </nav>
+    </div>
+
+    <!-- JavaScript -->
+    <script src="js/app.js"></script>
+    <script src="js/navigation.js"></script>
+    <script>
+        // Global variables
+        let questions = [];
+
+        // Initialize page
+        document.addEventListener('DOMContentLoaded', function() {
+            // Initialize navigation
+            if (typeof initNavigation === 'function') {
+                initNavigation();
+            }
+            
+            // Check authentication
+            checkAuthState();
+            
+            // Load questions
+            loadQuestions();
+            
+            // Initialize form
+            initQuestionForm();
+        });
+
+        // Check authentication state
+        function checkAuthState() {
+            const userData = localStorage.getItem('userData');
+            const accountNavText = document.getElementById('accountNavText');
+            
+            if (userData) {
+                try {
+                    const user = JSON.parse(userData);
+                    if (user.name) {
+                        if (accountNavText) accountNavText.textContent = 'Account';
+                        const accountIcon = document.querySelector('#accountNavItem i');
+                        if (accountIcon) accountIcon.className = 'fas fa-user';
+                        
+                        // Pre-fill form with user data
+                        document.getElementById('questionerName').value = user.name || '';
+                        document.getElementById('questionerEmail').value = user.email || '';
+                    }
+                } catch (e) {
+                    console.error('Error parsing user data:', e);
+                }
+            }
+        }
+
+        // Load questions
+        function loadQuestions() {
+            const saved = localStorage.getItem('kiumaQuestions');
+            if (saved) {
+                questions = JSON.parse(saved);
+            } else {
+                // Sample questions
+                questions = [
+                    {
+                        id: 1,
+                        category: 'fiqh',
+                        title: 'How to perform wudu correctly?',
+                        details: 'I want to know the correct way to perform ablution before prayer.',
+                        name: 'Anonymous',
+                        date: new Date(Date.now() - 2 * 60 * 60 * 1000).toISOString(),
+                        answered: true,
+                        answer: 'Wudu (ablution) is performed by washing hands, face, arms, head, and feet in the prescribed manner...',
+                        scholar: 'Sheikh Ibrahim Yusuf'
+                    },
+                    {
+                        id: 2,
+                        category: 'family',
+                        title: 'Can I pray at work?',
+                        details: 'I work in a non-Muslim environment and need guidance on prayer arrangements.',
+                        name: 'Ahmed',
+                        date: new Date(Date.now() - 5 * 60 * 60 * 1000).toISOString(),
+                        answered: true,
+                        answer: 'Yes, you can and should pray at work. Find a clean space and perform your prayers on time...',
+                        scholar: 'Dr. Aisha Mohammed'
+                    },
+                    {
+                        id: 3,
+                        category: 'quran',
+                        title: 'Best time for Quran recitation',
+                        details: 'What is the recommended time for reading Quran?',
+                        name: 'Anonymous',
+                        date: new Date(Date.now() - 24 * 60 * 60 * 1000).toISOString(),
+                        answered: false,
+                        answer: null,
+                        scholar: null
+                    }
+                ];
+                localStorage.setItem('kiumaQuestions', JSON.stringify(questions));
+            }
+            displayQuestions();
+        }
+
+        // Display questions
+        function displayQuestions() {
+            const container = document.getElementById('questionsList');
+            
+            if (questions.length === 0) {
+                container.innerHTML = '<p class="text-center text-muted">No questions yet</p>';
+                return;
+            }
+
+            container.innerHTML = questions.slice(0, 5).map(question => `
+                <div class="question-item ${question.answered ? 'answered' : 'pending'}">
+                    <div class="question-header">
+                        <div class="question-category">${question.category}</div>
+                        <div class="question-date">${formatDate(question.date)}</div>
+                    </div>
+                    <div class="question-content">
+                        <h4>${question.title}</h4>
+                        <p>${question.details}</p>
+                        <div class="question-meta">
+                            <span class="question-author">
+                                <i class="fas fa-user"></i> ${question.name}
+                            </span>
+                            ${question.answered ? `
+                                <span class="question-status answered">
+                                    <i class="fas fa-check-circle"></i> Answered by ${question.scholar}
+                                </span>
+                            ` : `
+                                <span class="question-status pending">
+                                    <i class="fas fa-clock"></i> Pending response
+                                </span>
+                            `}
+                        </div>
+                    </div>
+                    ${question.answered ? `
+                        <div class="question-answer">
+                            <h5><i class="fas fa-reply"></i> Answer:</h5>
+                            <p>${question.answer}</p>
+                        </div>
+                    ` : ''}
+                </div>
+            `).join('');
+        }
+
+        // Format date
+        function formatDate(dateString) {
+            const date = new Date(dateString);
+            const now = new Date();
+            const diffMs = now - date;
+            const diffHours = Math.floor(diffMs / 3600000);
+            const diffDays = Math.floor(diffMs / 86400000);
+
+            if (diffHours < 1) return 'Just now';
+            if (diffHours < 24) return `${diffHours}h ago`;
+            if (diffDays < 7) return `${diffDays}d ago`;
+            return date.toLocaleDateString();
+        }
+
+        // Initialize question form
+        function initQuestionForm() {
+            const form = document.getElementById('questionForm');
+            
+            form.addEventListener('submit', function(e) {
+                e.preventDefault();
+                submitQuestion();
+            });
+        }
+
+        // Submit question
+        function submitQuestion() {
+            const formData = {
+                id: Date.now(),
+                category: document.getElementById('questionCategory').value,
+                title: document.getElementById('questionTitle').value,
+                details: document.getElementById('questionDetails').value,
+                name: document.getElementById('anonymousQuestion').checked ? 'Anonymous' : document.getElementById('questionerName').value || 'Anonymous',
+                email: document.getElementById('questionerEmail').value,
+                phone: document.getElementById('questionerPhone').value,
+                urgency: document.getElementById('urgency').value,
+                anonymous: document.getElementById('anonymousQuestion').checked,
+                public: document.getElementById('publicQuestion').checked,
+                date: new Date().toISOString(),
+                answered: false,
+                answer: null,
+                scholar: null
+            };
+
+            // Save question
+            questions.unshift(formData);
+            localStorage.setItem('kiumaQuestions', JSON.stringify(questions));
+
+            // Show success message
+            if (window.kiuma) {
+                window.kiuma.showToast('Question submitted successfully! You will receive a response within 24-48 hours.', 'success');
+            }
+
+            // Reset form
+            document.getElementById('questionForm').reset();
+
+            // Update display
+            displayQuestions();
+        }
+
+        // View guidelines
+        function viewGuidelines() {
+            if (window.kiuma) {
+                window.kiuma.showToast('Question guidelines: Be respectful, provide context, ask one question at a time', 'info');
+            }
+        }
+
+        // View all questions
+        function viewAllQuestions() {
+            if (window.kiuma) {
+                window.kiuma.showToast('Full question archive coming soon', 'info');
+            }
+        }
+
+        // Filter by category
+        function filterByCategory(category) {
+            if (window.kiuma) {
+                window.kiuma.showToast(`Filtering by ${category}...`, 'info');
+            }
+        }
+
+        // Notifications button
+        document.getElementById('notificationsBtn').addEventListener('click', function() {
+            window.location.href = 'notifications.html';
+        });
+    </script>
+
+    <style>
+        /* Ask Question Page Styles */
+        .question-item {
+            padding: var(--space-md);
+            background: var(--white);
+            border: 1px solid var(--gray-200);
+            border-radius: var(--radius-lg);
+            margin-bottom: var(--space-sm);
+            transition: all 0.3s ease;
+        }
+
+        .question-item:hover {
+            box-shadow: var(--shadow-md);
+        }
+
+        .question-item.answered {
+            border-left: 4px solid var(--success);
+        }
+
+        .question-item.pending {
+            border-left: 4px solid var(--warning);
+        }
+
+        .question-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: var(--space-sm);
+        }
+
+        .question-category {
+            font-size: var(--text-xs);
+            background: var(--primary-green);
+            color: var(--white);
+            padding: 2px 6px;
+            border-radius: var(--radius-sm);
+            text-transform: uppercase;
+        }
+
+        .question-date {
+            font-size: var(--text-xs);
+            color: var(--gray-500);
+        }
+
+        .question-content h4 {
+            font-size: var(--text-base);
+            font-weight: 600;
+            color: var(--gray-900);
+            margin: 0 0 var(--space-xs) 0;
+        }
+
+        .question-content p {
+            font-size: var(--text-sm);
+            color: var(--gray-700);
+            margin: 0 0 var(--space-sm) 0;
+        }
+
+        .question-meta {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            font-size: var(--text-xs);
+        }
+
+        .question-author {
+            color: var(--gray-600);
+        }
+
+        .question-status.answered {
+            color: var(--success);
+        }
+
+        .question-status.pending {
+            color: var(--warning);
+        }
+
+        .question-answer {
+            margin-top: var(--space-md);
+            padding-top: var(--space-md);
+            border-top: 1px solid var(--gray-200);
+        }
+
+        .question-answer h5 {
+            font-size: var(--text-sm);
+            font-weight: 600;
+            color: var(--success);
+            margin: 0 0 var(--space-xs) 0;
+        }
+
+        .question-answer p {
+            font-size: var(--text-sm);
+            color: var(--gray-700);
+            margin: 0;
+        }
+
+        .categories-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: var(--space-md);
+        }
+
+        .category-item {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            padding: var(--space-md);
+            background: var(--gray-50);
+            border-radius: var(--radius-lg);
+            text-align: center;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+
+        .category-item:hover {
+            background: var(--gray-100);
+            transform: translateY(-2px);
+        }
+
+        .category-icon {
+            width: 48px;
+            height: 48px;
+            border-radius: var(--radius-lg);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--white);
+            margin-bottom: var(--space-sm);
+        }
+
+        .category-item h4 {
+            font-size: var(--text-base);
+            font-weight: 600;
+            color: var(--gray-900);
+            margin: 0 0 var(--space-xs) 0;
+        }
+
+        .category-item p {
+            font-size: var(--text-sm);
+            color: var(--gray-600);
+            margin: 0;
+        }
+
+        .scholars-list {
+            display: grid;
+            gap: var(--space-md);
+        }
+
+        .scholar-item {
+            display: flex;
+            align-items: flex-start;
+            padding: var(--space-md);
+            background: var(--gray-50);
+            border-radius: var(--radius-lg);
+        }
+
+        .scholar-avatar {
+            width: 60px;
+            height: 60px;
+            border-radius: var(--radius-full);
+            background: var(--primary-green);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--white);
+            font-size: var(--text-xl);
+            margin-right: var(--space-md);
+            flex-shrink: 0;
+        }
+
+        .scholar-info {
+            flex: 1;
+        }
+
+        .scholar-info h4 {
+            font-size: var(--text-base);
+            font-weight: 600;
+            color: var(--gray-900);
+            margin: 0 0 var(--space-xs) 0;
+        }
+
+        .scholar-info p {
+            font-size: var(--text-sm);
+            color: var(--gray-600);
+            margin: 0 0 var(--space-xs) 0;
+        }
+
+        .scholar-bio {
+            font-style: italic;
+        }
+
+        .scholar-stats {
+            display: flex;
+            gap: var(--space-md);
+            font-size: var(--text-xs);
+            color: var(--gray-500);
+        }
+
+        .response-stats {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: var(--space-md);
+            text-align: center;
+        }
+
+        .response-stats .stat-number {
+            font-size: var(--text-2xl);
+            font-weight: bold;
+            color: var(--white);
+        }
+
+        .response-stats .stat-label {
+            font-size: var(--text-sm);
+            color: rgba(255, 255, 255, 0.9);
+        }
+    </style>
+</body>
+</html>

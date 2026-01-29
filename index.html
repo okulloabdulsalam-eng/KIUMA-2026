@@ -1,0 +1,479 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, user-scalable=yes, viewport-fit=cover">
+    <meta name="description" content="KIUMA - Kampala International University Muslim Students Association - Your guide to Islamic values, programs, and activities">
+    <meta name="theme-color" content="#4CAF50">
+    <meta name="mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <title>KIUMA - Kampala International University Muslim Students Association</title>
+    <link rel="manifest" href="manifest.json">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="styles-mobile.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body class="home-page">
+    <!-- Navigation Menu -->
+    <nav class="nav-menu" id="navMenu">
+        <div class="nav-header">
+            <span class="nav-close" id="navClose"><i class="fas fa-times"></i></span>
+        </div>
+        <ul class="nav-list">
+            <li><a href="index.html" class="nav-link active"><i class="fas fa-home"></i> Home</a></li>
+            <li><a href="about.html" class="nav-link"><i class="fas fa-info-circle"></i> About</a></li>
+            <li><a href="values.html" class="nav-link"><i class="fas fa-heart"></i> Values</a></li>
+            <li><a href="programs.html" class="nav-link"><i class="fas fa-book"></i> Programs</a></li>
+            <li><a href="quran.html" class="nav-link"><i class="fas fa-quran"></i> Quran</a></li>
+            <li><a href="counselling.html" class="nav-link"><i class="fas fa-comments"></i> Counselling</a></li>
+            <li><a href="activities.html" class="nav-link"><i class="fas fa-running"></i> Activities</a></li>
+            <li><a href="events.html" class="nav-link"><i class="fas fa-calendar-alt"></i> Events</a></li>
+            <li><a href="leadership.html" class="nav-link"><i class="fas fa-users"></i> Leadership</a></li>
+            <li><a href="contact.html" class="nav-link"><i class="fas fa-phone"></i> Contact</a></li>
+            <li><a href="library.html" class="nav-link"><i class="fas fa-book-open"></i> Library</a></li>
+            <li><a href="media.html" class="nav-link"><i class="fas fa-photo-video"></i> Media</a></li>
+            <li><a href="ask-question.html" class="nav-link"><i class="fas fa-question-circle"></i> Ask Question</a></li>
+            <li><a href="join-programs.html" class="nav-link"><i class="fas fa-user-plus"></i> Join Programs</a></li>
+            <li><a href="notifications.html" class="nav-link"><i class="fas fa-bell"></i> Notifications</a></li>
+            <li><a href="pay.html" class="nav-link"><i class="fas fa-credit-card"></i> Pay</a></li>
+            <li><a href="join-us.html" class="nav-link"><i class="fas fa-hand-holding-heart"></i> Join Us</a></li>
+        </ul>
+    </nav>
+
+    <!-- Main Container -->
+    <div class="container">
+        <!-- Header -->
+        <header class="header">
+            <div class="header-content">
+                <button class="menu-toggle" id="menuToggle"><i class="fas fa-bars"></i></button>
+                <div class="logo-container">
+                    <img src="logo.png" alt="KIUMA Logo" class="header-logo" onerror="this.style.display='none'; if(this.nextElementSibling) this.nextElementSibling.style.display='block';" onload="this.style.display='block'; if(this.nextElementSibling) this.nextElementSibling.style.display='none';">
+                    <svg class="header-logo-svg" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg" style="display: none;">
+                        <circle cx="100" cy="100" r="95" fill="none" stroke="#4CAF50" stroke-width="4"/>
+                        <path id="topArc" d="M 20,100 A 80,80 0 0,1 180,100" fill="none"/>
+                        <text fill="#4CAF50" font-size="9" font-weight="bold" font-family="Arial, sans-serif" letter-spacing="0.5">
+                            <textPath href="#topArc" startOffset="50%" text-anchor="middle">KAMPALA INTERNATIONAL UNIVERSITY</textPath>
+                        </text>
+                        <path id="bottomArc" d="M 180,100 A 80,80 0 0,1 20,100" fill="none"/>
+                        <text fill="#4CAF50" font-size="9" font-weight="bold" font-family="Arial, sans-serif" letter-spacing="0.5">
+                            <textPath href="#bottomArc" startOffset="50%" text-anchor="middle">MUSLIM ASSOCIATION</textPath>
+                        </text>
+                        <text x="100" y="145" font-size="22" font-weight="bold" fill="#4CAF50" text-anchor="middle" font-family="Arial, sans-serif" letter-spacing="2">KIUMA</text>
+                    </svg>
+                </div>
+                <button class="notifications-btn" id="notificationsBtn">
+                    <i class="fas fa-bell"></i>
+                    <span class="badge" style="display: none;">0</span>
+                </button>
+            </div>
+        </header>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <!-- Welcome Section -->
+            <section class="welcome-section">
+                <div class="greeting-container">
+                    <h2 class="greeting">
+                        <a href="about.html">KIUMA</a>
+                    </h2>
+                    <p class="greeting-subtitle">Kampala International University Muslim Students Association</p>
+                </div>
+                <a href="join-us.html" class="account-icon-btn" id="accountIconBtn">
+                    <i class="fas fa-user-circle" id="accountIcon"></i>
+                </a>
+            </section>
+
+            <!-- Prayer Times Card -->
+            <section class="prayer-times-section">
+                <div class="card">
+                    <div class="card-header">
+                        <h3><i class="fas fa-clock"></i> Prayer Times</h3>
+                        <span class="prayer-date" id="prayerDate">Today</span>
+                    </div>
+                    <div class="card-body">
+                        <div class="prayer-times-grid">
+                            <div class="prayer-time-item">
+                                <div class="prayer-name">Fajr</div>
+                                <div class="prayer-time" id="fajrTime">5:30 AM</div>
+                            </div>
+                            <div class="prayer-time-item">
+                                <div class="prayer-name">Dhuhr</div>
+                                <div class="prayer-time" id="dhuhrTime">12:45 PM</div>
+                            </div>
+                            <div class="prayer-time-item">
+                                <div class="prayer-name">Asr</div>
+                                <div class="prayer-time" id="asrTime">4:00 PM</div>
+                            </div>
+                            <div class="prayer-time-item">
+                                <div class="prayer-name">Maghrib</div>
+                                <div class="prayer-time" id="maghribTime">6:45 PM</div>
+                            </div>
+                            <div class="prayer-time-item">
+                                <div class="prayer-name">Isha</div>
+                                <div class="prayer-time" id="ishaTime">8:00 PM</div>
+                            </div>
+                        </div>
+                        <div class="next-prayer">
+                            <i class="fas fa-moon"></i>
+                            <span>Next: <strong id="nextPrayer">Fajr</strong> in <strong id="timeUntilNext">2h 15m</strong></span>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Quick Actions -->
+            <section class="quick-actions-section">
+                <h3 class="section-title">Quick Actions</h3>
+                <div class="quick-actions-grid">
+                    <a href="quran.html" class="quick-action-card">
+                        <div class="action-icon bg-primary">
+                            <i class="fas fa-quran"></i>
+                        </div>
+                        <div class="action-content">
+                            <h4>Read Quran</h4>
+                            <p>Daily verses & reflection</p>
+                        </div>
+                        <i class="fas fa-chevron-right"></i>
+                    </a>
+
+                    <a href="prayer-times.html" class="quick-action-card">
+                        <div class="action-icon bg-success">
+                            <i class="fas fa-clock"></i>
+                        </div>
+                        <div class="action-content">
+                            <h4>Prayer Times</h4>
+                            <p>View complete schedule</p>
+                        </div>
+                        <i class="fas fa-chevron-right"></i>
+                    </a>
+
+                    <a href="events.html" class="quick-action-card">
+                        <div class="action-icon bg-warning">
+                            <i class="fas fa-calendar-alt"></i>
+                        </div>
+                        <div class="action-content">
+                            <h4>Upcoming Events</h4>
+                            <p>Join our activities</p>
+                        </div>
+                        <i class="fas fa-chevron-right"></i>
+                    </a>
+
+                    <a href="programs.html" class="quick-action-card">
+                        <div class="action-icon bg-info">
+                            <i class="fas fa-book"></i>
+                        </div>
+                        <div class="action-content">
+                            <h4>Islamic Programs</h4>
+                            <p>Learn & grow</p>
+                        </div>
+                        <i class="fas fa-chevron-right"></i>
+                    </a>
+                </div>
+            </section>
+
+            <!-- Featured Content -->
+            <section class="featured-section">
+                <h3 class="section-title">Featured</h3>
+                
+                <!-- Islamic Character Series -->
+                <div class="card featured-card">
+                    <div class="card-header">
+                        <h4><i class="fas fa-heart"></i> Islamic Character Series</h4>
+                        <button class="btn btn-sm btn-ghost" id="toggleAkhlaq">
+                            <i class="fas fa-chevron-down"></i>
+                        </button>
+                    </div>
+                    <div class="card-body" id="akhlaqContent">
+                        <div class="akhlaq-grid">
+                            <div class="akhlaq-item">
+                                <div class="akhlaq-icon">
+                                    <i class="fas fa-hand-holding-heart"></i>
+                                </div>
+                                <div class="akhlaq-content">
+                                    <h5>Honesty</h5>
+                                    <p>Truthfulness in speech and action</p>
+                                </div>
+                            </div>
+                            <div class="akhlaq-item">
+                                <div class="akhlaq-icon">
+                                    <i class="fas fa-hands-helping"></i>
+                                </div>
+                                <div class="akhlaq-content">
+                                    <h5>Kindness</h5>
+                                    <p>Compassion towards others</p>
+                                </div>
+                            </div>
+                            <div class="akhlaq-item">
+                                <div class="akhlaq-icon">
+                                    <i class="fas fa-balance-scale"></i>
+                                </div>
+                                <div class="akhlaq-content">
+                                    <h5>Justice</h5>
+                                    <p>Fairness in all dealings</p>
+                                </div>
+                            </div>
+                            <div class="akhlaq-item">
+                                <div class="akhlaq-icon">
+                                    <i class="fas fa-pray"></i>
+                                </div>
+                                <div class="akhlaq-content">
+                                    <h5>Piety</h5>
+                                    <p>Devotion to Allah</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Latest Announcements -->
+                <div class="card featured-card">
+                    <div class="card-header">
+                        <h4><i class="fas fa-bullhorn"></i> Latest Announcements</h4>
+                    </div>
+                    <div class="card-body">
+                        <div class="announcement-list">
+                            <div class="announcement-item">
+                                <div class="announcement-badge bg-primary">New</div>
+                                <div class="announcement-content">
+                                    <h5>Weekly Halaqa</h5>
+                                    <p>Join us every Thursday for Islamic studies</p>
+                                    <small class="text-muted">2 days ago</small>
+                                </div>
+                            </div>
+                            <div class="announcement-item">
+                                <div class="announcement-badge bg-success">Event</div>
+                                <div class="announcement-content">
+                                    <h5>Ramadan Preparation</h5>
+                                    <p>Special programs starting next month</p>
+                                    <small class="text-muted">5 days ago</small>
+                                </div>
+                            </div>
+                            <div class="announcement-item">
+                                <div class="announcement-badge bg-warning">Reminder</div>
+                                <div class="announcement-content">
+                                    <h5>Dues Payment</h5>
+                                    <p>Please clear your membership dues</p>
+                                    <small class="text-muted">1 week ago</small>
+                                </div>
+                            </div>
+                        </div>
+                        <a href="notifications.html" class="btn btn-outline btn-block">
+                            View All Announcements
+                        </a>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Activities Preview -->
+            <section class="activities-preview">
+                <div class="section-header">
+                    <h3 class="section-title">Activities</h3>
+                    <a href="activities.html" class="btn btn-sm btn-ghost">View All</a>
+                </div>
+                <div class="activities-grid">
+                    <div class="activity-card">
+                        <div class="activity-image">
+                            <i class="fas fa-book-reader"></i>
+                        </div>
+                        <div class="activity-content">
+                            <h4>Study Circles</h4>
+                            <p>Weekly Islamic education sessions</p>
+                        </div>
+                    </div>
+                    <div class="activity-card">
+                        <div class="activity-image">
+                            <i class="fas fa-hands-helping"></i>
+                        </div>
+                        <div class="activity-content">
+                            <h4>Community Service</h4>
+                            <p>Helping those in need</p>
+                        </div>
+                    </div>
+                    <div class="activity-card">
+                        <div class="activity-image">
+                            <i class="fas fa-users"></i>
+                        </div>
+                        <div class="activity-content">
+                            <h4>Social Events</h4>
+                            <p>Building brotherhood & sisterhood</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Contact Quick Links -->
+            <section class="contact-section">
+                <div class="card">
+                    <div class="card-header">
+                        <h4><i class="fas fa-phone"></i> Get in Touch</h4>
+                    </div>
+                    <div class="card-body">
+                        <div class="contact-links">
+                            <a href="tel:+256123456789" class="contact-link">
+                                <i class="fas fa-phone"></i>
+                                <span>Call Us</span>
+                            </a>
+                            <a href="mailto:info@kiuma.org" class="contact-link">
+                                <i class="fas fa-envelope"></i>
+                                <span>Email</span>
+                            </a>
+                            <a href="https://wa.me/256123456789" class="contact-link">
+                                <i class="fab fa-whatsapp"></i>
+                                <span>WhatsApp</span>
+                            </a>
+                            <a href="contact.html" class="contact-link">
+                                <i class="fas fa-map-marker-alt"></i>
+                                <span>Location</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <!-- Bottom Navigation -->
+        <nav class="bottom-nav">
+            <a href="index.html" class="nav-link active">
+                <i class="fas fa-home"></i>
+                <span>Home</span>
+            </a>
+            <a href="programs.html" class="nav-link">
+                <i class="fas fa-book"></i>
+                <span>Programs</span>
+            </a>
+            <a href="events.html" class="nav-link">
+                <i class="fas fa-calendar"></i>
+                <span>Events</span>
+            </a>
+            <a href="pay.html" class="nav-link">
+                <i class="fas fa-credit-card"></i>
+                <span>Pay</span>
+            </a>
+            <a href="join-us.html" class="nav-link" id="accountNavItem">
+                <i class="fas fa-user-circle"></i>
+                <span id="accountNavText">Join</span>
+            </a>
+        </nav>
+    </div>
+
+    <!-- Important Lessons Modal -->
+    <div class="modal-overlay" id="lessonsModal" style="display: none;">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3><i class="fas fa-book-open"></i> Important Lessons</h3>
+                <button class="modal-close" id="closeLessonsModal">
+                    <i class="fas fa-times"></i>
+                </button>
+            </div>
+            <div class="modal-body">
+                <div class="lessons-list">
+                    <div class="lesson-item">
+                        <h4><i class="fas fa-pray"></i> Importance of Salah</h4>
+                        <p>Prayer is the pillar of Islam and our direct connection with Allah.</p>
+                    </div>
+                    <div class="lesson-item">
+                        <h4><i class="fas fa-heart"></i> Good Character</h4>
+                        <p>The Prophet (PBUH) said: "The best among you are those with the best character."</p>
+                    </div>
+                    <div class="lesson-item">
+                        <h4><i class="fas fa-hand-holding-heart"></i> Helping Others</h4>
+                        <p>Service to humanity is an integral part of our faith.</p>
+                    </div>
+                    <div class="lesson-item">
+                        <h4><i class="fas fa-book-reader"></i> Seeking Knowledge</h4>
+                        <p>"Seeking knowledge is an obligation upon every Muslim."</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- JavaScript -->
+    <script src="js/app.js"></script>
+    <script src="js/prayer-times.js"></script>
+    <script src="js/navigation.js"></script>
+    <script>
+        // Initialize app
+        document.addEventListener('DOMContentLoaded', function() {
+            // Initialize prayer times
+            if (typeof initPrayerTimes === 'function') {
+                initPrayerTimes();
+            }
+            
+            // Initialize navigation
+            if (typeof initNavigation === 'function') {
+                initNavigation();
+            }
+            
+            // Check user authentication
+            checkAuthState();
+            
+            // Load announcements
+            loadAnnouncements();
+        });
+
+        // Check authentication state
+        function checkAuthState() {
+            const userData = localStorage.getItem('userData');
+            const accountNavText = document.getElementById('accountNavText');
+            const accountIcon = document.getElementById('accountIcon');
+            
+            if (userData) {
+                try {
+                    const user = JSON.parse(userData);
+                    if (user.name) {
+                        accountNavText.textContent = 'Account';
+                        accountIcon.className = 'fas fa-user';
+                    }
+                } catch (e) {
+                    console.error('Error parsing user data:', e);
+                }
+            }
+        }
+
+        // Load announcements
+        function loadAnnouncements() {
+            // This would typically fetch from a database
+            // For now, showing static content
+            console.log('Announcements loaded');
+        }
+
+        // Toggle Akhlaq section
+        document.getElementById('toggleAkhlaq').addEventListener('click', function() {
+            const content = document.getElementById('akhlaqContent');
+            const icon = this.querySelector('i');
+            
+            if (content.style.display === 'none') {
+                content.style.display = 'block';
+                icon.className = 'fas fa-chevron-up';
+            } else {
+                content.style.display = 'none';
+                icon.className = 'fas fa-chevron-down';
+            }
+        });
+
+        // Close lessons modal
+        document.getElementById('closeLessonsModal').addEventListener('click', function() {
+            document.getElementById('lessonsModal').style.display = 'none';
+        });
+
+        // Close modal on outside click
+        document.getElementById('lessonsModal').addEventListener('click', function(e) {
+            if (e.target === this) {
+                this.style.display = 'none';
+            }
+        });
+
+        // Notifications button
+        document.getElementById('notificationsBtn').addEventListener('click', function() {
+            window.location.href = 'notifications.html';
+        });
+
+        // Account icon button
+        document.getElementById('accountIconBtn').addEventListener('click', function() {
+            window.location.href = 'join-us.html';
+        });
+    </script>
+</body>
+</html>

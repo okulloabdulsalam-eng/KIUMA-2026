@@ -1,0 +1,567 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, user-scalable=yes, viewport-fit=cover">
+    <meta name="description" content="KIUMA Programs - Educational and spiritual development programs">
+    <meta name="theme-color" content="#4CAF50">
+    <meta name="mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <title>KIUMA Programs</title>
+    <link rel="manifest" href="manifest.json">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="styles-mobile.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body class="programs-page">
+    <!-- Navigation Menu -->
+    <nav class="nav-menu" id="navMenu">
+        <div class="nav-header">
+            <span class="nav-close" id="navClose"><i class="fas fa-times"></i></span>
+        </div>
+        <ul class="nav-list">
+            <li><a href="index.html" class="nav-link"><i class="fas fa-home"></i> Home</a></li>
+            <li><a href="about.html" class="nav-link"><i class="fas fa-info-circle"></i> About</a></li>
+            <li><a href="values.html" class="nav-link"><i class="fas fa-heart"></i> Values</a></li>
+            <li><a href="programs.html" class="nav-link active"><i class="fas fa-book"></i> Programs</a></li>
+            <li><a href="quran.html" class="nav-link"><i class="fas fa-quran"></i> Quran</a></li>
+            <li><a href="counselling.html" class="nav-link"><i class="fas fa-comments"></i> Counselling</a></li>
+            <li><a href="activities.html" class="nav-link"><i class="fas fa-running"></i> Activities</a></li>
+            <li><a href="events.html" class="nav-link"><i class="fas fa-calendar-alt"></i> Events</a></li>
+            <li><a href="leadership.html" class="nav-link"><i class="fas fa-users"></i> Leadership</a></li>
+            <li><a href="contact.html" class="nav-link"><i class="fas fa-phone"></i> Contact</a></li>
+            <li><a href="library.html" class="nav-link"><i class="fas fa-book-open"></i> Library</a></li>
+            <li><a href="media.html" class="nav-link"><i class="fas fa-photo-video"></i> Media</a></li>
+            <li><a href="ask-question.html" class="nav-link"><i class="fas fa-question-circle"></i> Ask Question</a></li>
+            <li><a href="join-programs.html" class="nav-link"><i class="fas fa-user-plus"></i> Join Programs</a></li>
+            <li><a href="notifications.html" class="nav-link"><i class="fas fa-bell"></i> Notifications</a></li>
+            <li><a href="pay.html" class="nav-link"><i class="fas fa-credit-card"></i> Pay</a></li>
+            <li><a href="join-us.html" class="nav-link"><i class="fas fa-hand-holding-heart"></i> Join Us</a></li>
+        </ul>
+    </nav>
+
+    <!-- Main Container -->
+    <div class="container">
+        <!-- Header -->
+        <header class="header">
+            <div class="header-content">
+                <button class="menu-toggle" id="menuToggle"><i class="fas fa-bars"></i></button>
+                <h1 class="page-title">Programs</h1>
+                <button class="notifications-btn" id="notificationsBtn">
+                    <i class="fas fa-bell"></i>
+                    <span class="badge" style="display: none;">0</span>
+                </button>
+            </div>
+        </header>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <!-- Programs Hero -->
+            <section class="programs-hero">
+                <div class="card bg-primary">
+                    <div class="card-body text-center">
+                        <h2><i class="fas fa-book-open"></i> Educational Programs</h2>
+                        <p>Discover our range of programs designed to enhance your spiritual and academic journey</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Program Categories -->
+            <section class="program-categories">
+                <div class="category-tabs">
+                    <button class="category-tab active" data-category="all">All Programs</button>
+                    <button class="category-tab" data-category="educational">Educational</button>
+                    <button class="category-tab" data-category="spiritual">Spiritual</button>
+                    <button class="category-tab" data-category="community">Community</button>
+                </div>
+            </section>
+
+            <!-- Featured Programs -->
+            <section class="featured-programs">
+                <h3 class="section-title">Featured Programs</h3>
+                <div class="programs-grid">
+                    <!-- Weekly Halaqa -->
+                    <div class="program-card" data-category="spiritual educational">
+                        <div class="program-header">
+                            <div class="program-icon bg-primary">
+                                <i class="fas fa-book-reader"></i>
+                            </div>
+                            <div class="program-badge">Featured</div>
+                        </div>
+                        <div class="program-content">
+                            <h4>Weekly Halaqa</h4>
+                            <p class="program-description">Join us every Thursday for Islamic studies, Quranic discussions, and spiritual growth sessions.</p>
+                            <div class="program-details">
+                                <div class="detail-item">
+                                    <i class="fas fa-calendar"></i>
+                                    <span>Every Thursday</span>
+                                </div>
+                                <div class="detail-item">
+                                    <i class="fas fa-clock"></i>
+                                    <span>6:00 PM - 8:00 PM</span>
+                                </div>
+                                <div class="detail-item">
+                                    <i class="fas fa-map-marker-alt"></i>
+                                    <span>Main Hall</span>
+                                </div>
+                            </div>
+                            <div class="program-actions">
+                                <button class="btn btn-primary btn-sm" onclick="joinProgram('Weekly Halaqa')">Join Program</button>
+                                <button class="btn btn-outline btn-sm" onclick="viewProgramDetails('Weekly Halaqa')">Learn More</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Arabic Classes -->
+                    <div class="program-card" data-category="educational">
+                        <div class="program-header">
+                            <div class="program-icon bg-success">
+                                <i class="fas fa-language"></i>
+                            </div>
+                            <div class="program-badge bg-success">New</div>
+                        </div>
+                        <div class="program-content">
+                            <h4>Arabic Language Classes</h4>
+                            <p class="program-description">Learn Arabic from basics to advanced levels. Perfect for understanding Quran and Islamic texts.</p>
+                            <div class="program-details">
+                                <div class="detail-item">
+                                    <i class="fas fa-calendar"></i>
+                                    <span>Tuesday & Saturday</span>
+                                </div>
+                                <div class="detail-item">
+                                    <i class="fas fa-clock"></i>
+                                    <span>4:00 PM - 6:00 PM</span>
+                                </div>
+                                <div class="detail-item">
+                                    <i class="fas fa-map-marker-alt"></i>
+                                    <span>Room 201</span>
+                                </div>
+                            </div>
+                            <div class="program-actions">
+                                <button class="btn btn-primary btn-sm" onclick="joinProgram('Arabic Classes')">Join Program</button>
+                                <button class="btn btn-outline btn-sm" onclick="viewProgramDetails('Arabic Classes')">Learn More</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Quran Memorization -->
+                    <div class="program-card" data-category="spiritual educational">
+                        <div class="program-header">
+                            <div class="program-icon bg-info">
+                                <i class="fas fa-quran"></i>
+                            </div>
+                            <div class="program-badge bg-info">Popular</div>
+                        </div>
+                        <div class="program-content">
+                            <h4>Quran Memorization (Hifz)</h4>
+                            <p class="program-description">Structured program for memorizing the Holy Quran with proper tajweed and understanding.</p>
+                            <div class="program-details">
+                                <div class="detail-item">
+                                    <i class="fas fa-calendar"></i>
+                                    <span>Daily</span>
+                                </div>
+                                <div class="detail-item">
+                                    <i class="fas fa-clock"></i>
+                                    <span>5:00 AM - 7:00 AM</span>
+                                </div>
+                                <div class="detail-item">
+                                    <i class="fas fa-map-marker-alt"></i>
+                                    <span>Prayer Hall</span>
+                                </div>
+                            </div>
+                            <div class="program-actions">
+                                <button class="btn btn-primary btn-sm" onclick="joinProgram('Quran Memorization')">Join Program</button>
+                                <button class="btn btn-outline btn-sm" onclick="viewProgramDetails('Quran Memorization')">Learn More</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Islamic Studies -->
+                    <div class="program-card" data-category="educational spiritual">
+                        <div class="program-header">
+                            <div class="program-icon bg-warning">
+                                <i class="fas fa-graduation-cap"></i>
+                            </div>
+                        </div>
+                        <div class="program-content">
+                            <h4>Islamic Studies Course</h4>
+                            <p class="program-description">Comprehensive course covering Islamic history, jurisprudence, and contemporary issues.</p>
+                            <div class="program-details">
+                                <div class="detail-item">
+                                    <i class="fas fa-calendar"></i>
+                                    <span>Monday & Wednesday</span>
+                                </div>
+                                <div class="detail-item">
+                                    <i class="fas fa-clock"></i>
+                                    <span>3:00 PM - 5:00 PM</span>
+                                </div>
+                                <div class="detail-item">
+                                    <i class="fas fa-map-marker-alt"></i>
+                                    <span>Lecture Hall</span>
+                                </div>
+                            </div>
+                            <div class="program-actions">
+                                <button class="btn btn-primary btn-sm" onclick="joinProgram('Islamic Studies')">Join Program</button>
+                                <button class="btn btn-outline btn-sm" onclick="viewProgramDetails('Islamic Studies')">Learn More</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Community Service -->
+                    <div class="program-card" data-category="community">
+                        <div class="program-header">
+                            <div class="program-icon bg-error">
+                                <i class="fas fa-hands-helping"></i>
+                            </div>
+                        </div>
+                        <div class="program-content">
+                            <h4>Community Service Program</h4>
+                            <p class="program-description">Engage in meaningful community service projects and make a positive impact.</p>
+                            <div class="program-details">
+                                <div class="detail-item">
+                                    <i class="fas fa-calendar"></i>
+                                    <span>Weekends</span>
+                                </div>
+                                <div class="detail-item">
+                                    <i class="fas fa-clock"></i>
+                                    <span>Flexible</span>
+                                </div>
+                                <div class="detail-item">
+                                    <i class="fas fa-map-marker-alt"></i>
+                                    <span>Various Locations</span>
+                                </div>
+                            </div>
+                            <div class="program-actions">
+                                <button class="btn btn-primary btn-sm" onclick="joinProgram('Community Service')">Join Program</button>
+                                <button class="btn btn-outline btn-sm" onclick="viewProgramDetails('Community Service')">Learn More</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Leadership Development -->
+                    <div class="program-card" data-category="educational community">
+                        <div class="program-header">
+                            <div class="program-icon" style="background: #9C27B0;">
+                                <i class="fas fa-users"></i>
+                            </div>
+                        </div>
+                        <div class="program-content">
+                            <h4>Leadership Development</h4>
+                            <p class="program-description">Develop leadership skills through workshops, seminars, and practical experience.</p>
+                            <div class="program-details">
+                                <div class="detail-item">
+                                    <i class="fas fa-calendar"></i>
+                                    <span>Monthly</span>
+                                </div>
+                                <div class="detail-item">
+                                    <i class="fas fa-clock"></i>
+                                    <span>2:00 PM - 4:00 PM</span>
+                                </div>
+                                <div class="detail-item">
+                                    <i class="fas fa-map-marker-alt"></i>
+                                    <span>Conference Room</span>
+                                </div>
+                            </div>
+                            <div class="program-actions">
+                                <button class="btn btn-primary btn-sm" onclick="joinProgram('Leadership Development')">Join Program</button>
+                                <button class="btn btn-outline btn-sm" onclick="viewProgramDetails('Leadership Development')">Learn More</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Program Benefits -->
+            <section class="program-benefits">
+                <div class="card">
+                    <div class="card-header">
+                        <h3><i class="fas fa-star"></i> Program Benefits</h3>
+                    </div>
+                    <div class="card-body">
+                        <div class="benefits-grid">
+                            <div class="benefit-item">
+                                <div class="benefit-icon">
+                                    <i class="fas fa-certificate"></i>
+                                </div>
+                                <h4>Certificates</h4>
+                                <p>Receive certificates upon successful completion</p>
+                            </div>
+                            <div class="benefit-item">
+                                <div class="benefit-icon">
+                                    <i class="fas fa-users"></i>
+                                </div>
+                                <h4>Networking</h4>
+                                <p>Connect with like-minded individuals</p>
+                            </div>
+                            <div class="benefit-item">
+                                <div class="benefit-icon">
+                                    <i class="fas fa-brain"></i>
+                                </div>
+                                <h4>Personal Growth</h4>
+                                <p>Develop spiritual and academic skills</p>
+                            </div>
+                            <div class="benefit-item">
+                                <div class="benefit-icon">
+                                    <i class="fas fa-heart"></i>
+                                </div>
+                                <h4>Community Impact</h4>
+                                <p>Make a positive difference in society</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Join Programs CTA -->
+            <section class="join-cta">
+                <div class="card bg-success">
+                    <div class="card-body text-center">
+                        <h3><i class="fas fa-user-plus"></i> Ready to Join?</h3>
+                        <p>Take the first step towards personal and spiritual growth</p>
+                        <a href="join-programs.html" class="btn btn-white">Browse All Programs</a>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <!-- Bottom Navigation -->
+        <nav class="bottom-nav">
+            <a href="index.html" class="nav-link">
+                <i class="fas fa-home"></i>
+                <span>Home</span>
+            </a>
+            <a href="programs.html" class="nav-link active">
+                <i class="fas fa-book"></i>
+                <span>Programs</span>
+            </a>
+            <a href="events.html" class="nav-link">
+                <i class="fas fa-calendar"></i>
+                <span>Events</span>
+            </a>
+            <a href="pay.html" class="nav-link">
+                <i class="fas fa-credit-card"></i>
+                <span>Pay</span>
+            </a>
+            <a href="join-us.html" class="nav-link" id="accountNavItem">
+                <i class="fas fa-user-circle"></i>
+                <span id="accountNavText">Join</span>
+            </a>
+        </nav>
+    </div>
+
+    <!-- Program Details Modal -->
+    <div class="modal-overlay" id="programModal" style="display: none;">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3 id="modalProgramTitle">Program Details</h3>
+                <button class="modal-close" id="closeProgramModal">
+                    <i class="fas fa-times"></i>
+                </button>
+            </div>
+            <div class="modal-body" id="modalProgramContent">
+                <!-- Content will be populated dynamically -->
+            </div>
+        </div>
+    </div>
+
+    <!-- JavaScript -->
+    <script src="js/app.js"></script>
+    <script src="js/navigation.js"></script>
+    <script>
+        // Initialize page
+        document.addEventListener('DOMContentLoaded', function() {
+            // Initialize navigation
+            if (typeof initNavigation === 'function') {
+                initNavigation();
+            }
+            
+            // Check authentication
+            checkAuthState();
+            
+            // Initialize category tabs
+            initCategoryTabs();
+        });
+
+        // Check authentication state
+        function checkAuthState() {
+            const userData = localStorage.getItem('userData');
+            const accountNavText = document.getElementById('accountNavText');
+            
+            if (userData) {
+                try {
+                    const user = JSON.parse(userData);
+                    if (user.name) {
+                        if (accountNavText) accountNavText.textContent = 'Account';
+                        const accountIcon = document.querySelector('#accountNavItem i');
+                        if (accountIcon) accountIcon.className = 'fas fa-user';
+                    }
+                } catch (e) {
+                    console.error('Error parsing user data:', e);
+                }
+            }
+        }
+
+        // Initialize category tabs
+        function initCategoryTabs() {
+            const tabs = document.querySelectorAll('.category-tab');
+            const programs = document.querySelectorAll('.program-card');
+
+            tabs.forEach(tab => {
+                tab.addEventListener('click', () => {
+                    // Update active tab
+                    tabs.forEach(t => t.classList.remove('active'));
+                    tab.classList.add('active');
+
+                    // Filter programs
+                    const category = tab.dataset.category;
+                    programs.forEach(program => {
+                        if (category === 'all' || program.dataset.category.includes(category)) {
+                            program.style.display = 'block';
+                        } else {
+                            program.style.display = 'none';
+                        }
+                    });
+                });
+            });
+        }
+
+        // Join program
+        function joinProgram(programName) {
+            const userData = localStorage.getItem('userData');
+            
+            if (!userData) {
+                if (window.kiuma) {
+                    window.kiuma.showToast('Please sign in to join programs', 'warning');
+                }
+                setTimeout(() => {
+                    window.location.href = 'join-us.html';
+                }, 1000);
+                return;
+            }
+
+            // Simulate joining program
+            if (window.kiuma) {
+                window.kiuma.showToast(`Successfully joined ${programName}!`, 'success');
+            }
+
+            // Store joined programs
+            const joinedPrograms = JSON.parse(localStorage.getItem('joinedPrograms') || '[]');
+            if (!joinedPrograms.includes(programName)) {
+                joinedPrograms.push(programName);
+                localStorage.setItem('joinedPrograms', JSON.stringify(joinedPrograms));
+            }
+        }
+
+        // View program details
+        function viewProgramDetails(programName) {
+            const modal = document.getElementById('programModal');
+            const modalTitle = document.getElementById('modalProgramTitle');
+            const modalContent = document.getElementById('modalProgramContent');
+
+            // Program details data
+            const programDetails = {
+                'Weekly Halaqa': {
+                    description: 'Our Weekly Halaqa is a cornerstone of spiritual development at KIUMA. These sessions provide an opportunity for students to deepen their understanding of Islam, engage in meaningful discussions, and build a strong spiritual foundation.',
+                    objectives: [
+                        'Deepen understanding of Islamic principles',
+                        'Develop regular study habits',
+                        'Build community through shared learning',
+                        'Apply Islamic teachings to daily life'
+                    ],
+                    requirements: [
+                        'Commitment to weekly attendance',
+                        'Active participation in discussions',
+                        'Respect for diverse opinions',
+                        'Willingness to learn and grow'
+                    ]
+                },
+                'Arabic Classes': {
+                    description: 'Learn Arabic from experienced instructors in a supportive environment. Our classes cater to all levels, from beginners to advanced learners.',
+                    objectives: [
+                        'Master Arabic reading and writing',
+                        'Understand Quranic Arabic',
+                        'Develop conversational skills',
+                        'Appreciate Arabic literature'
+                    ],
+                    requirements: [
+                        'Regular attendance',
+                        'Practice between classes',
+                        'Completion of assignments',
+                        'Passion for learning'
+                    ]
+                },
+                'Quran Memorization': {
+                    description: 'Join our structured Hifz program to memorize the Holy Quran with proper tajweed and understanding under the guidance of qualified instructors.',
+                    objectives: [
+                        'Memorize selected Quranic chapters',
+                        'Master proper tajweed rules',
+                        'Understand memorized verses',
+                        'Develop consistent revision habits'
+                    ],
+                    requirements: [
+                        'Daily commitment of 2-3 hours',
+                        'Regular attendance',
+                        'Consistent revision schedule',
+                        'Respect for the Holy Quran'
+                    ]
+                }
+            };
+
+            const details = programDetails[programName] || {
+                description: 'Join this comprehensive program to enhance your knowledge and skills.',
+                objectives: ['Learn from experienced instructors', 'Develop new skills', 'Build community connections'],
+                requirements: ['Regular attendance', 'Active participation', 'Commitment to learning']
+            };
+
+            modalTitle.textContent = programName;
+            modalContent.innerHTML = `
+                <div class="program-details-modal">
+                    <div class="detail-section">
+                        <h4><i class="fas fa-info-circle"></i> About the Program</h4>
+                        <p>${details.description}</p>
+                    </div>
+                    <div class="detail-section">
+                        <h4><i class="fas fa-bullseye"></i> Learning Objectives</h4>
+                        <ul>
+                            ${details.objectives.map(obj => `<li>${obj}</li>`).join('')}
+                        </ul>
+                    </div>
+                    <div class="detail-section">
+                        <h4><i class="fas fa-list-check"></i> Requirements</h4>
+                        <ul>
+                            ${details.requirements.map(req => `<li>${req}</li>`).join('')}
+                        </ul>
+                    </div>
+                    <div class="modal-actions">
+                        <button class="btn btn-primary" onclick="joinProgram('${programName}'); closeProgramModal();">Join Program</button>
+                        <button class="btn btn-secondary" onclick="closeProgramModal()">Close</button>
+                    </div>
+                </div>
+            `;
+
+            modal.style.display = 'flex';
+        }
+
+        // Close program modal
+        function closeProgramModal() {
+            document.getElementById('programModal').style.display = 'none';
+        }
+
+        // Modal close button
+        document.getElementById('closeProgramModal').addEventListener('click', closeProgramModal);
+
+        // Close modal on outside click
+        document.getElementById('programModal').addEventListener('click', function(e) {
+            if (e.target === this) {
+                closeProgramModal();
+            }
+        });
+
+        // Notifications button
+        document.getElementById('notificationsBtn').addEventListener('click', function() {
+            window.location.href = 'notifications.html';
+        });
+    </script>
+</body>
+</html>

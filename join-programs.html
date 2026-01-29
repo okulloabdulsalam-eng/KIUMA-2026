@@ -1,0 +1,712 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, user-scalable=yes, viewport-fit=cover">
+    <meta name="description" content="Join KIUMA Programs - Register for educational and spiritual programs">
+    <meta name="theme-color" content="#4CAF50">
+    <meta name="mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <title>Join Programs - KIUMA</title>
+    <link rel="manifest" href="manifest.json">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="styles-mobile.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body class="join-programs-page">
+    <!-- Navigation Menu -->
+    <nav class="nav-menu" id="navMenu">
+        <div class="nav-header">
+            <span class="nav-close" id="navClose"><i class="fas fa-times"></i></span>
+        </div>
+        <ul class="nav-list">
+            <li><a href="index.html" class="nav-link"><i class="fas fa-home"></i> Home</a></li>
+            <li><a href="about.html" class="nav-link"><i class="fas fa-info-circle"></i> About</a></li>
+            <li><a href="values.html" class="nav-link"><i class="fas fa-heart"></i> Values</a></li>
+            <li><a href="programs.html" class="nav-link"><i class="fas fa-book"></i> Programs</a></li>
+            <li><a href="quran.html" class="nav-link"><i class="fas fa-quran"></i> Quran</a></li>
+            <li><a href="counselling.html" class="nav-link"><i class="fas fa-comments"></i> Counselling</a></li>
+            <li><a href="activities.html" class="nav-link"><i class="fas fa-running"></i> Activities</a></li>
+            <li><a href="events.html" class="nav-link"><i class="fas fa-calendar-alt"></i> Events</a></li>
+            <li><a href="leadership.html" class="nav-link"><i class="fas fa-users"></i> Leadership</a></li>
+            <li><a href="contact.html" class="nav-link"><i class="fas fa-phone"></i> Contact</a></li>
+            <li><a href="library.html" class="nav-link"><i class="fas fa-book-open"></i> Library</a></li>
+            <li><a href="media.html" class="nav-link"><i class="fas fa-photo-video"></i> Media</a></li>
+            <li><a href="ask-question.html" class="nav-link"><i class="fas fa-question-circle"></i> Ask Question</a></li>
+            <li><a href="join-programs.html" class="nav-link active"><i class="fas fa-user-plus"></i> Join Programs</a></li>
+            <li><a href="notifications.html" class="nav-link"><i class="fas fa-bell"></i> Notifications</a></li>
+            <li><a href="pay.html" class="nav-link"><i class="fas fa-credit-card"></i> Pay</a></li>
+            <li><a href="join-us.html" class="nav-link"><i class="fas fa-hand-holding-heart"></i> Join Us</a></li>
+        </ul>
+    </nav>
+
+    <!-- Main Container -->
+    <div class="container">
+        <!-- Header -->
+        <header class="header">
+            <div class="header-content">
+                <button class="menu-toggle" id="menuToggle"><i class="fas fa-bars"></i></button>
+                <h1 class="page-title">Join Programs</h1>
+                <button class="notifications-btn" id="notificationsBtn">
+                    <i class="fas fa-bell"></i>
+                    <span class="badge" style="display: none;">0</span>
+                </button>
+            </div>
+        </header>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <!-- Join Programs Hero -->
+            <section class="join-programs-hero">
+                <div class="card bg-primary">
+                    <div class="card-body text-center">
+                        <h2><i class="fas fa-user-plus"></i> Join Our Programs</h2>
+                        <p>Register for educational and spiritual development programs</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Available Programs -->
+            <section class="available-programs">
+                <h3 class="section-title">Available Programs</h3>
+                <div class="programs-list">
+                    <!-- Weekly Halaqa -->
+                    <div class="program-card">
+                        <div class="program-header">
+                            <div class="program-icon bg-primary">
+                                <i class="fas fa-book-reader"></i>
+                            </div>
+                            <div class="program-info">
+                                <h4>Weekly Halaqa</h4>
+                                <p>Islamic studies and discussions</p>
+                                <div class="program-meta">
+                                    <span class="program-schedule">Every Thursday</span>
+                                    <span class="program-time">6:00 PM - 8:00 PM</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="program-description">
+                            Join our weekly study circles for Quranic discussions, Hadith studies, and Islamic topics.
+                        </div>
+                        <div class="program-actions">
+                            <button class="btn btn-primary btn-sm" onclick="joinProgram('Weekly Halaqa')">Join Now</button>
+                            <button class="btn btn-outline btn-sm" onclick="viewProgramDetails('Weekly Halaqa')">Details</button>
+                        </div>
+                    </div>
+
+                    <!-- Arabic Classes -->
+                    <div class="program-card">
+                        <div class="program-header">
+                            <div class="program-icon bg-success">
+                                <i class="fas fa-language"></i>
+                            </div>
+                            <div class="program-info">
+                                <h4>Arabic Language Classes</h4>
+                                <p>Learn Arabic for Quran understanding</p>
+                                <div class="program-meta">
+                                    <span class="program-schedule">Tuesday & Saturday</span>
+                                    <span class="program-time">4:00 PM - 6:00 PM</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="program-description">
+                            Learn Arabic language from basics to advanced levels to better understand Quran and Islamic texts.
+                        </div>
+                        <div class="program-actions">
+                            <button class="btn btn-primary btn-sm" onclick="joinProgram('Arabic Classes')">Join Now</button>
+                            <button class="btn btn-outline btn-sm" onclick="viewProgramDetails('Arabic Classes')">Details</button>
+                        </div>
+                    </div>
+
+                    <!-- Quran Memorization -->
+                    <div class="program-card">
+                        <div class="program-header">
+                            <div class="program-icon bg-info">
+                                <i class="fas fa-quran"></i>
+                            </div>
+                            <div class="program-info">
+                                <h4>Quran Memorization (Hifz)</h4>
+                                <p>Memorize Quran with proper tajweed</p>
+                                <div class="program-meta">
+                                    <span class="program-schedule">Daily</span>
+                                    <span class="program-time">5:00 AM - 7:00 AM</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="program-description">
+                            Structured program for memorizing the Holy Quran with proper tajweed and understanding.
+                        </div>
+                        <div class="program-actions">
+                            <button class="btn btn-primary btn-sm" onclick="joinProgram('Quran Memorization')">Join Now</button>
+                            <button class="btn btn-outline btn-sm" onclick="viewProgramDetails('Quran Memorization')">Details</button>
+                        </div>
+                    </div>
+
+                    <!-- Islamic Studies -->
+                    <div class="program-card">
+                        <div class="program-header">
+                            <div class="program-icon bg-warning">
+                                <i class="fas fa-graduation-cap"></i>
+                            </div>
+                            <div class="program-info">
+                                <h4>Islamic Studies Course</h4>
+                                <p>Comprehensive Islamic education</p>
+                                <div class="program-meta">
+                                    <span class="program-schedule">Monday & Wednesday</span>
+                                    <span class="program-time">3:00 PM - 5:00 PM</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="program-description">
+                            Comprehensive course covering Islamic history, jurisprudence, and contemporary issues.
+                        </div>
+                        <div class="program-actions">
+                            <button class="btn btn-primary btn-sm" onclick="joinProgram('Islamic Studies')">Join Now</button>
+                            <button class="btn btn-outline btn-sm" onclick="viewProgramDetails('Islamic Studies')">Details</button>
+                        </div>
+                    </div>
+
+                    <!-- Leadership Development -->
+                    <div class="program-card">
+                        <div class="program-header">
+                            <div class="program-icon" style="background: #9C27B0;">
+                                <i class="fas fa-users"></i>
+                            </div>
+                            <div class="program-info">
+                                <h4>Leadership Development</h4>
+                                <p>Build leadership skills</p>
+                                <div class="program-meta">
+                                    <span class="program-schedule">Monthly</span>
+                                    <span class="program-time">2:00 PM - 4:00 PM</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="program-description">
+                            Develop leadership skills through workshops, seminars, and practical experience.
+                        </div>
+                        <div class="program-actions">
+                            <button class="btn btn-primary btn-sm" onclick="joinProgram('Leadership Development')">Join Now</button>
+                            <button class="btn btn-outline btn-sm" onclick="viewProgramDetails('Leadership Development')">Details</button>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Registration Form -->
+            <section class="registration-form-section" id="registrationFormSection" style="display: none;">
+                <div class="card">
+                    <div class="card-header">
+                        <h3 id="registrationFormTitle"><i class="fas fa-user-plus"></i> Program Registration</h3>
+                        <button class="btn btn-sm btn-ghost" onclick="closeRegistrationForm()">
+                            <i class="fas fa-times"></i>
+                        </button>
+                    </div>
+                    <div class="card-body">
+                        <form id="registrationForm">
+                            <div class="form-group">
+                                <label class="form-label" for="regFullName">Full Name</label>
+                                <input type="text" id="regFullName" class="form-input" placeholder="Enter your full name" required>
+                            </div>
+
+                            <div class="form-group">
+                                <label class="form-label" for="regEmail">Email Address</label>
+                                <input type="email" id="regEmail" class="form-input" placeholder="Enter your email" required>
+                            </div>
+
+                            <div class="form-group">
+                                <label class="form-label" for="regPhone">Phone Number</label>
+                                <input type="tel" id="regPhone" class="form-input" placeholder="Enter your phone number" required>
+                            </div>
+
+                            <div class="form-group">
+                                <label class="form-label" for="regStudentId">Student ID</label>
+                                <input type="text" id="regStudentId" class="form-input" placeholder="Enter your student ID">
+                            </div>
+
+                            <div class="form-group">
+                                <label class="form-label" for="regProgram">Program</label>
+                                <input type="text" id="regProgram" class="form-input" readonly>
+                            </div>
+
+                            <div class="form-group">
+                                <label class="form-label" for="regExperience">Previous Experience</label>
+                                <textarea id="regExperience" class="form-input form-textarea" placeholder="Tell us about your previous experience with this topic" rows="3"></textarea>
+                            </div>
+
+                            <div class="form-group">
+                                <label class="form-label" for="regGoals">Your Goals</label>
+                                <textarea id="regGoals" class="form-input form-textarea" placeholder="What do you hope to achieve from this program?" rows="3"></textarea>
+                            </div>
+
+                            <div class="form-group">
+                                <label class="form-label" for="regAvailability">Availability</label>
+                                <select id="regAvailability" class="form-input" required>
+                                    <option value="">Select your availability</option>
+                                    <option value="full-time">Full-time</option>
+                                    <option value="part-time">Part-time</option>
+                                    <option value="weekends">Weekends only</option>
+                                    <option value="flexible">Flexible</option>
+                                </select>
+                            </div>
+
+                            <div class="form-group">
+                                <label class="checkbox-label">
+                                    <input type="checkbox" id="regCommitment" required>
+                                    <span class="checkmark"></span>
+                                    I commit to regular attendance and active participation
+                                </label>
+                            </div>
+
+                            <div class="form-group">
+                                <label class="checkbox-label">
+                                    <input type="checkbox" id="regTerms" required>
+                                    <span class="checkmark"></span>
+                                    I agree to the program terms and conditions
+                                </label>
+                            </div>
+
+                            <button type="submit" class="btn btn-primary btn-block">
+                                <i class="fas fa-check"></i> Submit Registration
+                            </button>
+                        </form>
+                    </div>
+                </div>
+            </section>
+
+            <!-- My Programs -->
+            <section class="my-programs">
+                <div class="card">
+                    <div class="card-header">
+                        <h3><i class="fas fa-list"></i> My Programs</h3>
+                        <button class="btn btn-sm btn-ghost" onclick="viewAllPrograms()">View All</button>
+                    </div>
+                    <div class="card-body">
+                        <div class="my-programs-list" id="myProgramsList">
+                            <!-- User's programs will be loaded here -->
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Program Benefits -->
+            <section class="program-benefits">
+                <div class="card">
+                    <div class="card-header">
+                        <h3><i class="fas fa-star"></i> Program Benefits</h3>
+                    </div>
+                    <div class="card-body">
+                        <div class="benefits-grid">
+                            <div class="benefit-item">
+                                <div class="benefit-icon bg-primary">
+                                    <i class="fas fa-certificate"></i>
+                                </div>
+                                <h4>Certificates</h4>
+                                <p>Receive certificates upon successful completion</p>
+                            </div>
+
+                            <div class="benefit-item">
+                                <div class="benefit-icon bg-success">
+                                    <i class="fas fa-users"></i>
+                                </div>
+                                <h4>Networking</h4>
+                                <p>Connect with like-minded individuals</p>
+                            </div>
+
+                            <div class="benefit-item">
+                                <div class="benefit-icon bg-info">
+                                    <i class="fas fa-brain"></i>
+                                </div>
+                                <h4>Personal Growth</h4>
+                                <p>Develop spiritual and academic skills</p>
+                            </div>
+
+                            <div class="benefit-item">
+                                <div class="benefit-icon bg-warning">
+                                    <i class="fas fa-heart"></i>
+                                </div>
+                                <h4>Community Impact</h4>
+                                <p>Make a positive difference in society</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <!-- Bottom Navigation -->
+        <nav class="bottom-nav">
+            <a href="index.html" class="nav-link">
+                <i class="fas fa-home"></i>
+                <span>Home</span>
+            </a>
+            <a href="programs.html" class="nav-link">
+                <i class="fas fa-book"></i>
+                <span>Programs</span>
+            </a>
+            <a href="events.html" class="nav-link">
+                <i class="fas fa-calendar"></i>
+                <span>Events</span>
+            </a>
+            <a href="pay.html" class="nav-link">
+                <i class="fas fa-credit-card"></i>
+                <span>Pay</span>
+            </a>
+            <a href="join-us.html" class="nav-link" id="accountNavItem">
+                <i class="fas fa-user-circle"></i>
+                <span id="accountNavText">Join</span>
+            </a>
+        </nav>
+    </div>
+
+    <!-- JavaScript -->
+    <script src="js/app.js"></script>
+    <script src="js/navigation.js"></script>
+    <script>
+        // Global variables
+        let selectedProgram = null;
+        let programRegistrations = [];
+
+        // Initialize page
+        document.addEventListener('DOMContentLoaded', function() {
+            // Initialize navigation
+            if (typeof initNavigation === 'function') {
+                initNavigation();
+            }
+            
+            // Check authentication
+            checkAuthState();
+            
+            // Load user programs
+            loadUserPrograms();
+            
+            // Initialize registration form
+            initRegistrationForm();
+        });
+
+        // Check authentication state
+        function checkAuthState() {
+            const userData = localStorage.getItem('userData');
+            const accountNavText = document.getElementById('accountNavText');
+            
+            if (userData) {
+                try {
+                    const user = JSON.parse(userData);
+                    if (user.name) {
+                        if (accountNavText) accountNavText.textContent = 'Account';
+                        const accountIcon = document.querySelector('#accountNavItem i');
+                        if (accountIcon) accountIcon.className = 'fas fa-user';
+                        
+                        // Pre-fill form with user data
+                        document.getElementById('regFullName').value = user.name || '';
+                        document.getElementById('regEmail').value = user.email || '';
+                        document.getElementById('regStudentId').value = user.studentId || '';
+                    }
+                } catch (e) {
+                    console.error('Error parsing user data:', e);
+                }
+            }
+        }
+
+        // Load user programs
+        function loadUserPrograms() {
+            const saved = localStorage.getItem('joinedPrograms');
+            if (saved) {
+                programRegistrations = JSON.parse(saved);
+            }
+            displayUserPrograms();
+        }
+
+        // Display user programs
+        function displayUserPrograms() {
+            const container = document.getElementById('myProgramsList');
+            
+            if (programRegistrations.length === 0) {
+                container.innerHTML = '<p class="text-center text-muted">You haven\'t joined any programs yet</p>';
+                return;
+            }
+
+            container.innerHTML = programRegistrations.map(program => `
+                <div class="my-program-item">
+                    <div class="program-info">
+                        <h4>${program.name}</h4>
+                        <p class="program-date">Joined: ${new Date(program.date).toLocaleDateString()}</p>
+                        <p class="program-status">Status: ${program.status || 'Active'}</p>
+                    </div>
+                    <div class="program-actions">
+                        <button class="btn btn-sm btn-outline" onclick="viewProgramProgress('${program.name}')">Progress</button>
+                    </div>
+                </div>
+            `).join('');
+        }
+
+        // Initialize registration form
+        function initRegistrationForm() {
+            const form = document.getElementById('registrationForm');
+            
+            form.addEventListener('submit', function(e) {
+                e.preventDefault();
+                submitRegistration();
+            });
+        }
+
+        // Join program
+        function joinProgram(programName) {
+            const userData = localStorage.getItem('userData');
+            
+            if (!userData) {
+                if (window.kiuma) {
+                    window.kiuma.showToast('Please sign in to join programs', 'warning');
+                }
+                setTimeout(() => {
+                    window.location.href = 'join-us.html';
+                }, 1000);
+                return;
+            }
+
+            selectedProgram = programName;
+            const formSection = document.getElementById('registrationFormSection');
+            const title = document.getElementById('registrationFormTitle');
+            const programInput = document.getElementById('regProgram');
+
+            // Show form
+            formSection.style.display = 'block';
+            title.innerHTML = `<i class="fas fa-user-plus"></i> Register for ${programName}`;
+            programInput.value = programName;
+
+            // Scroll to form
+            formSection.scrollIntoView({ behavior: 'smooth' });
+        }
+
+        // Submit registration
+        function submitRegistration() {
+            const registrationData = {
+                programName: document.getElementById('regProgram').value,
+                fullName: document.getElementById('regFullName').value,
+                email: document.getElementById('regEmail').value,
+                phone: document.getElementById('regPhone').value,
+                studentId: document.getElementById('regStudentId').value,
+                experience: document.getElementById('regExperience').value,
+                goals: document.getElementById('regGoals').value,
+                availability: document.getElementById('regAvailability').value,
+                commitment: document.getElementById('regCommitment').checked,
+                terms: document.getElementById('regTerms').checked,
+                date: new Date().toISOString(),
+                status: 'Pending'
+            };
+
+            // Save registration
+            if (!programRegistrations.find(p => p.name === registrationData.programName)) {
+                programRegistrations.push({
+                    name: registrationData.programName,
+                    date: registrationData.date,
+                    status: registrationData.status
+                });
+                localStorage.setItem('joinedPrograms', JSON.stringify(programRegistrations));
+            }
+
+            // Save detailed registration
+            const registrations = JSON.parse(localStorage.getItem('programRegistrations') || '[]');
+            registrations.push(registrationData);
+            localStorage.setItem('programRegistrations', JSON.stringify(registrations));
+
+            // Show success message
+            if (window.kiuma) {
+                window.kiuma.showToast(`Successfully registered for ${registrationData.programName}!`, 'success');
+            }
+
+            // Reset form
+            document.getElementById('registrationForm').reset();
+            document.getElementById('registrationFormSection').style.display = 'none';
+            selectedProgram = null;
+
+            // Update display
+            displayUserPrograms();
+        }
+
+        // View program details
+        function viewProgramDetails(programName) {
+            if (window.kiuma) {
+                window.kiuma.showToast(`Viewing details for ${programName}...`, 'info');
+            }
+        }
+
+        // Close registration form
+        function closeRegistrationForm() {
+            document.getElementById('registrationFormSection').style.display = 'none';
+            document.getElementById('registrationForm').reset();
+            selectedProgram = null;
+        }
+
+        // View all programs
+        function viewAllPrograms() {
+            if (window.kiuma) {
+                window.kiuma.showToast('Full program history coming soon', 'info');
+            }
+        }
+
+        // View program progress
+        function viewProgramProgress(programName) {
+            if (window.kiuma) {
+                window.kiuma.showToast(`Viewing progress for ${programName}...`, 'info');
+            }
+        }
+
+        // Notifications button
+        document.getElementById('notificationsBtn').addEventListener('click', function() {
+            window.location.href = 'notifications.html';
+        });
+    </script>
+
+    <style>
+        /* Join Programs Page Styles */
+        .programs-list {
+            display: grid;
+            gap: var(--space-md);
+        }
+
+        .program-card {
+            background: var(--white);
+            border: 1px solid var(--gray-200);
+            border-radius: var(--radius-lg);
+            overflow: hidden;
+            transition: all 0.3s ease;
+        }
+
+        .program-card:hover {
+            box-shadow: var(--shadow-md);
+            transform: translateY(-2px);
+        }
+
+        .program-header {
+            display: flex;
+            align-items: flex-start;
+            padding: var(--space-md);
+            background: var(--gray-50);
+        }
+
+        .program-icon {
+            width: 48px;
+            height: 48px;
+            border-radius: var(--radius-lg);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--white);
+            margin-right: var(--space-md);
+            flex-shrink: 0;
+        }
+
+        .program-info {
+            flex: 1;
+        }
+
+        .program-info h4 {
+            font-size: var(--text-lg);
+            font-weight: 600;
+            color: var(--gray-900);
+            margin: 0 0 var(--space-xs) 0;
+        }
+
+        .program-info p {
+            font-size: var(--text-sm);
+            color: var(--gray-600);
+            margin: 0 0 var(--space-xs) 0;
+        }
+
+        .program-meta {
+            display: flex;
+            gap: var(--space-md);
+            font-size: var(--text-xs);
+            color: var(--gray-500);
+        }
+
+        .program-description {
+            padding: var(--space-md);
+            font-size: var(--text-sm);
+            color: var(--gray-700);
+            background: var(--white);
+        }
+
+        .program-actions {
+            padding: var(--space-md);
+            background: var(--white);
+            border-top: 1px solid var(--gray-200);
+            display: flex;
+            gap: var(--space-sm);
+        }
+
+        .my-programs-list {
+            display: grid;
+            gap: var(--space-sm);
+        }
+
+        .my-program-item {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: var(--space-md);
+            background: var(--gray-50);
+            border-radius: var(--radius-lg);
+            transition: all 0.3s ease;
+        }
+
+        .my-program-item:hover {
+            background: var(--gray-100);
+        }
+
+        .program-info h4 {
+            font-size: var(--text-base);
+            font-weight: 600;
+            color: var(--gray-900);
+            margin: 0 0 var(--space-xs) 0;
+        }
+
+        .program-date, .program-status {
+            font-size: var(--text-xs);
+            color: var(--gray-600);
+            margin: 0;
+        }
+
+        .benefits-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: var(--space-md);
+        }
+
+        .benefit-item {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            text-align: center;
+            padding: var(--space-md);
+            background: var(--gray-50);
+            border-radius: var(--radius-lg);
+        }
+
+        .benefit-icon {
+            width: 48px;
+            height: 48px;
+            border-radius: var(--radius-lg);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--white);
+            margin-bottom: var(--space-sm);
+        }
+
+        .benefit-item h4 {
+            font-size: var(--text-base);
+            font-weight: 600;
+            color: var(--gray-900);
+            margin: 0 0 var(--space-xs) 0;
+        }
+
+        .benefit-item p {
+            font-size: var(--text-sm);
+            color: var(--gray-600);
+            margin: 0;
+        }
+    </style>
+</body>
+</html>

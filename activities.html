@@ -1,0 +1,603 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, user-scalable=yes, viewport-fit=cover">
+    <meta name="description" content="KIUMA Activities - Student activities and community engagement programs">
+    <meta name="theme-color" content="#4CAF50">
+    <meta name="mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <title>Activities - KIUMA</title>
+    <link rel="manifest" href="manifest.json">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="styles-mobile.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body class="activities-page">
+    <!-- Navigation Menu -->
+    <nav class="nav-menu" id="navMenu">
+        <div class="nav-header">
+            <span class="nav-close" id="navClose"><i class="fas fa-times"></i></span>
+        </div>
+        <ul class="nav-list">
+            <li><a href="index.html" class="nav-link"><i class="fas fa-home"></i> Home</a></li>
+            <li><a href="about.html" class="nav-link"><i class="fas fa-info-circle"></i> About</a></li>
+            <li><a href="values.html" class="nav-link"><i class="fas fa-heart"></i> Values</a></li>
+            <li><a href="programs.html" class="nav-link"><i class="fas fa-book"></i> Programs</a></li>
+            <li><a href="quran.html" class="nav-link"><i class="fas fa-quran"></i> Quran</a></li>
+            <li><a href="counselling.html" class="nav-link"><i class="fas fa-comments"></i> Counselling</a></li>
+            <li><a href="activities.html" class="nav-link active"><i class="fas fa-running"></i> Activities</a></li>
+            <li><a href="events.html" class="nav-link"><i class="fas fa-calendar-alt"></i> Events</a></li>
+            <li><a href="leadership.html" class="nav-link"><i class="fas fa-users"></i> Leadership</a></li>
+            <li><a href="contact.html" class="nav-link"><i class="fas fa-phone"></i> Contact</a></li>
+            <li><a href="library.html" class="nav-link"><i class="fas fa-book-open"></i> Library</a></li>
+            <li><a href="media.html" class="nav-link"><i class="fas fa-photo-video"></i> Media</a></li>
+            <li><a href="ask-question.html" class="nav-link"><i class="fas fa-question-circle"></i> Ask Question</a></li>
+            <li><a href="join-programs.html" class="nav-link"><i class="fas fa-user-plus"></i> Join Programs</a></li>
+            <li><a href="notifications.html" class="nav-link"><i class="fas fa-bell"></i> Notifications</a></li>
+            <li><a href="pay.html" class="nav-link"><i class="fas fa-credit-card"></i> Pay</a></li>
+            <li><a href="join-us.html" class="nav-link"><i class="fas fa-hand-holding-heart"></i> Join Us</a></li>
+        </ul>
+    </nav>
+
+    <!-- Main Container -->
+    <div class="container">
+        <!-- Header -->
+        <header class="header">
+            <div class="header-content">
+                <button class="menu-toggle" id="menuToggle"><i class="fas fa-bars"></i></button>
+                <h1 class="page-title">Activities</h1>
+                <button class="notifications-btn" id="notificationsBtn">
+                    <i class="fas fa-bell"></i>
+                    <span class="badge" style="display: none;">0</span>
+                </button>
+            </div>
+        </header>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <!-- Activities Hero -->
+            <section class="activities-hero">
+                <div class="card bg-primary">
+                    <div class="card-body text-center">
+                        <h2><i class="fas fa-running"></i> Student Activities</h2>
+                        <p>Engage, learn, and grow through our diverse activities</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Activity Categories -->
+            <section class="activity-categories">
+                <div class="category-tabs">
+                    <button class="category-tab active" data-category="all">All Activities</button>
+                    <button class="category-tab" data-category="educational">Educational</button>
+                    <button class="category-tab" data-category="spiritual">Spiritual</button>
+                    <button class="category-tab" data-category="social">Social</button>
+                    <button class="category-tab" data-category="sports">Sports</button>
+                </div>
+            </section>
+
+            <!-- Featured Activities -->
+            <section class="featured-activities">
+                <h3 class="section-title">Featured Activities</h3>
+                <div class="activities-grid">
+                    <!-- Study Circles -->
+                    <div class="activity-card" data-category="educational spiritual">
+                        <div class="activity-image">
+                            <i class="fas fa-book-reader"></i>
+                        </div>
+                        <div class="activity-content">
+                            <div class="activity-badge bg-primary">Weekly</div>
+                            <h4>Study Circles</h4>
+                            <p>Weekly Islamic education sessions focusing on Quran, Hadith, and Islamic jurisprudence.</p>
+                            <div class="activity-details">
+                                <div class="detail-item">
+                                    <i class="fas fa-calendar"></i>
+                                    <span>Every Thursday</span>
+                                </div>
+                                <div class="detail-item">
+                                    <i class="fas fa-clock"></i>
+                                    <span>6:00 PM - 8:00 PM</span>
+                                </div>
+                                <div class="detail-item">
+                                    <i class="fas fa-map-marker-alt"></i>
+                                    <span>Prayer Hall</span>
+                                </div>
+                            </div>
+                            <div class="activity-actions">
+                                <button class="btn btn-primary btn-sm" onclick="joinActivity('Study Circles')">Join</button>
+                                <button class="btn btn-outline btn-sm" onclick="viewActivityDetails('Study Circles')">Details</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Community Service -->
+                    <div class="activity-card" data-category="social">
+                        <div class="activity-image">
+                            <i class="fas fa-hands-helping"></i>
+                        </div>
+                        <div class="activity-content">
+                            <div class="activity-badge bg-success">Monthly</div>
+                            <h4>Community Service</h4>
+                            <p>Volunteer opportunities to serve the local community through various outreach programs.</p>
+                            <div class="activity-details">
+                                <div class="detail-item">
+                                    <i class="fas fa-calendar"></i>
+                                    <span>First Saturday</span>
+                                </div>
+                                <div class="detail-item">
+                                    <i class="fas fa-clock"></i>
+                                    <span>9:00 AM - 1:00 PM</span>
+                                </div>
+                                <div class="detail-item">
+                                    <i class="fas fa-map-marker-alt"></i>
+                                    <span>Various Locations</span>
+                                </div>
+                            </div>
+                            <div class="activity-actions">
+                                <button class="btn btn-primary btn-sm" onclick="joinActivity('Community Service')">Volunteer</button>
+                                <button class="btn btn-outline btn-sm" onclick="viewActivityDetails('Community Service')">Details</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Sports Activities -->
+                    <div class="activity-card" data-category="sports">
+                        <div class="activity-image">
+                            <i class="fas fa-football-ball"></i>
+                        </div>
+                        <div class="activity-content">
+                            <div class="activity-badge bg-info">Weekly</div>
+                            <h4>Sports & Recreation</h4>
+                            <p>Football, volleyball, and other sports activities promoting physical fitness and teamwork.</p>
+                            <div class="activity-details">
+                                <div class="detail-item">
+                                    <i class="fas fa-calendar"></i>
+                                    <span>Tuesday & Friday</span>
+                                </div>
+                                <div class="detail-item">
+                                    <i class="fas fa-clock"></i>
+                                    <span>5:00 PM - 7:00 PM</span>
+                                </div>
+                                <div class="detail-item">
+                                    <i class="fas fa-map-marker-alt"></i>
+                                    <span>Sports Field</span>
+                                </div>
+                            </div>
+                            <div class="activity-actions">
+                                <button class="btn btn-primary btn-sm" onclick="joinActivity('Sports & Recreation')">Join</button>
+                                <button class="btn btn-outline btn-sm" onclick="viewActivityDetails('Sports & Recreation')">Details</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Quran Memorization -->
+                    <div class="activity-card" data-category="educational spiritual">
+                        <div class="activity-image">
+                            <i class="fas fa-quran"></i>
+                        </div>
+                        <div class="activity-content">
+                            <div class="activity-badge bg-warning">Daily</div>
+                            <h4>Quran Memorization</h4>
+                            <p>Daily sessions for memorizing and understanding the Holy Quran with proper tajweed.</p>
+                            <div class="activity-details">
+                                <div class="detail-item">
+                                    <i class="fas fa-calendar"></i>
+                                    <span>Daily</span>
+                                </div>
+                                <div class="detail-item">
+                                    <i class="fas fa-clock"></i>
+                                    <span>5:00 AM - 7:00 AM</span>
+                                </div>
+                                <div class="detail-item">
+                                    <i class="fas fa-map-marker-alt"></i>
+                                    <span>Prayer Hall</span>
+                                </div>
+                            </div>
+                            <div class="activity-actions">
+                                <button class="btn btn-primary btn-sm" onclick="joinActivity('Quran Memorization')">Join</button>
+                                <button class="btn btn-outline btn-sm" onclick="viewActivityDetails('Quran Memorization')">Details</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Social Events -->
+                    <div class="activity-card" data-category="social">
+                        <div class="activity-image">
+                            <i class="fas fa-users"></i>
+                        </div>
+                        <div class="activity-content">
+                            <div class="activity-badge" style="background: #9C27B0;">Bi-weekly</div>
+                            <h4>Social Gatherings</h4>
+                            <p>Regular social events to build brotherhood and sisterhood among Muslim students.</p>
+                            <div class="activity-details">
+                                <div class="detail-item">
+                                    <i class="fas fa-calendar"></i>
+                                    <span>Alternate Saturdays</span>
+                                </div>
+                                <div class="detail-item">
+                                    <i class="fas fa-clock"></i>
+                                    <span>3:00 PM - 6:00 PM</span>
+                                </div>
+                                <div class="detail-item">
+                                    <i class="fas fa-map-marker-alt"></i>
+                                    <span>Student Center</span>
+                                </div>
+                            </div>
+                            <div class="activity-actions">
+                                <button class="btn btn-primary btn-sm" onclick="joinActivity('Social Gatherings')">Attend</button>
+                                <button class="btn btn-outline btn-sm" onclick="viewActivityDetails('Social Gatherings')">Details</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Islamic Workshops -->
+                    <div class="activity-card" data-category="educational spiritual">
+                        <div class="activity-image">
+                            <i class="fas fa-chalkboard-teacher"></i>
+                        </div>
+                        <div class="activity-content">
+                            <div class="activity-badge" style="background: #FF5722;">Monthly</div>
+                            <h4>Islamic Workshops</h4>
+                            <p>Specialized workshops on various Islamic topics including marriage, finance, and parenting.</p>
+                            <div class="activity-details">
+                                <div class="detail-item">
+                                    <i class="fas fa-calendar"></i>
+                                    <span>Third Sunday</span>
+                                </div>
+                                <div class="detail-item">
+                                    <i class="fas fa-clock"></i>
+                                    <span>2:00 PM - 5:00 PM</span>
+                                </div>
+                                <div class="detail-item">
+                                    <i class="fas fa-map-marker-alt"></i>
+                                    <span>Lecture Hall</span>
+                                </div>
+                            </div>
+                            <div class="activity-actions">
+                                <button class="btn btn-primary btn-sm" onclick="joinActivity('Islamic Workshops')">Register</button>
+                                <button class="btn btn-outline btn-sm" onclick="viewActivityDetails('Islamic Workshops')">Details</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Activity Statistics -->
+            <section class="activity-stats">
+                <div class="card">
+                    <div class="card-header">
+                        <h3><i class="fas fa-chart-bar"></i> Activity Statistics</h3>
+                    </div>
+                    <div class="card-body">
+                        <div class="stats-grid">
+                            <div class="stat-item">
+                                <div class="stat-number">15+</div>
+                                <div class="stat-label">Active Activities</div>
+                            </div>
+                            <div class="stat-item">
+                                <div class="stat-number">500+</div>
+                                <div class="stat-label">Participants</div>
+                            </div>
+                            <div class="stat-item">
+                                <div class="stat-number">20+</div>
+                                <div class="stat-label">Volunteers</div>
+                            </div>
+                            <div class="stat-item">
+                                <div class="stat-number">95%</div>
+                                <div class="stat-label">Satisfaction Rate</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Upcoming Activities -->
+            <section class="upcoming-activities">
+                <div class="card">
+                    <div class="card-header">
+                        <h3><i class="fas fa-calendar-alt"></i> Upcoming Schedule</h3>
+                    </div>
+                    <div class="card-body">
+                        <div class="schedule-list">
+                            <div class="schedule-item">
+                                <div class="schedule-date">
+                                    <div class="date-day">30</div>
+                                    <div class="date-month">Jan</div>
+                                </div>
+                                <div class="schedule-content">
+                                    <h4>Study Circle - Islamic Ethics</h4>
+                                    <p>Thursday, 6:00 PM - Prayer Hall</p>
+                                </div>
+                                <button class="btn btn-sm btn-primary" onclick="joinActivity('Study Circle')">Join</button>
+                            </div>
+
+                            <div class="schedule-item">
+                                <div class="schedule-date">
+                                    <div class="date-day">01</div>
+                                    <div class="date-month">Feb</div>
+                                </div>
+                                <div class="schedule-content">
+                                    <h4>Community Service - Orphanage Visit</h4>
+                                    <p>Saturday, 9:00 AM - Various Locations</p>
+                                </div>
+                                <button class="btn btn-sm btn-primary" onclick="joinActivity('Community Service')">Volunteer</button>
+                            </div>
+
+                            <div class="schedule-item">
+                                <div class="schedule-date">
+                                    <div class="date-day">04</div>
+                                    <div class="date-month">Feb</div>
+                                </div>
+                                <div class="schedule-content">
+                                    <h4>Sports - Football Tournament</h4>
+                                    <p>Tuesday, 5:00 PM - Sports Field</p>
+                                </div>
+                                <button class="btn btn-sm btn-primary" onclick="joinActivity('Sports')">Join</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Join Activity CTA -->
+            <section class="join-cta">
+                <div class="card bg-success">
+                    <div class="card-body text-center">
+                        <h3><i class="fas fa-user-plus"></i> Want to Start an Activity?</h3>
+                        <p>We welcome new ideas and initiatives from our members!</p>
+                        <button class="btn btn-white" onclick="proposeActivity()">Propose New Activity</button>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <!-- Bottom Navigation -->
+        <nav class="bottom-nav">
+            <a href="index.html" class="nav-link">
+                <i class="fas fa-home"></i>
+                <span>Home</span>
+            </a>
+            <a href="programs.html" class="nav-link">
+                <i class="fas fa-book"></i>
+                <span>Programs</span>
+            </a>
+            <a href="events.html" class="nav-link">
+                <i class="fas fa-calendar"></i>
+                <span>Events</span>
+            </a>
+            <a href="pay.html" class="nav-link">
+                <i class="fas fa-credit-card"></i>
+                <span>Pay</span>
+            </a>
+            <a href="join-us.html" class="nav-link" id="accountNavItem">
+                <i class="fas fa-user-circle"></i>
+                <span id="accountNavText">Join</span>
+            </a>
+        </nav>
+    </div>
+
+    <!-- Activity Details Modal -->
+    <div class="modal-overlay" id="activityModal" style="display: none;">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3 id="modalActivityTitle">Activity Details</h3>
+                <button class="modal-close" id="closeActivityModal">
+                    <i class="fas fa-times"></i>
+                </button>
+            </div>
+            <div class="modal-body" id="modalActivityContent">
+                <!-- Content will be populated dynamically -->
+            </div>
+        </div>
+    </div>
+
+    <!-- JavaScript -->
+    <script src="js/app.js"></script>
+    <script src="js/navigation.js"></script>
+    <script>
+        // Initialize page
+        document.addEventListener('DOMContentLoaded', function() {
+            // Initialize navigation
+            if (typeof initNavigation === 'function') {
+                initNavigation();
+            }
+            
+            // Check authentication
+            checkAuthState();
+            
+            // Initialize category tabs
+            initCategoryTabs();
+        });
+
+        // Check authentication state
+        function checkAuthState() {
+            const userData = localStorage.getItem('userData');
+            const accountNavText = document.getElementById('accountNavText');
+            
+            if (userData) {
+                try {
+                    const user = JSON.parse(userData);
+                    if (user.name) {
+                        if (accountNavText) accountNavText.textContent = 'Account';
+                        const accountIcon = document.querySelector('#accountNavItem i');
+                        if (accountIcon) accountIcon.className = 'fas fa-user';
+                    }
+                } catch (e) {
+                    console.error('Error parsing user data:', e);
+                }
+            }
+        }
+
+        // Initialize category tabs
+        function initCategoryTabs() {
+            const tabs = document.querySelectorAll('.category-tab');
+            const activities = document.querySelectorAll('.activity-card');
+
+            tabs.forEach(tab => {
+                tab.addEventListener('click', () => {
+                    // Update active tab
+                    tabs.forEach(t => t.classList.remove('active'));
+                    tab.classList.add('active');
+
+                    // Filter activities
+                    const category = tab.dataset.category;
+                    activities.forEach(activity => {
+                        if (category === 'all' || activity.dataset.category.includes(category)) {
+                            activity.style.display = 'block';
+                        } else {
+                            activity.style.display = 'none';
+                        }
+                    });
+                });
+            });
+        }
+
+        // Join activity
+        function joinActivity(activityName) {
+            const userData = localStorage.getItem('userData');
+            
+            if (!userData) {
+                if (window.kiuma) {
+                    window.kiuma.showToast('Please sign in to join activities', 'warning');
+                }
+                setTimeout(() => {
+                    window.location.href = 'join-us.html';
+                }, 1000);
+                return;
+            }
+
+            // Store joined activities
+            const joinedActivities = JSON.parse(localStorage.getItem('joinedActivities') || '[]');
+            if (!joinedActivities.includes(activityName)) {
+                joinedActivities.push(activityName);
+                localStorage.setItem('joinedActivities', JSON.stringify(joinedActivities));
+            }
+
+            if (window.kiuma) {
+                window.kiuma.showToast(`Successfully joined ${activityName}!`, 'success');
+            }
+        }
+
+        // View activity details
+        function viewActivityDetails(activityName) {
+            const modal = document.getElementById('activityModal');
+            const modalTitle = document.getElementById('modalActivityTitle');
+            const modalContent = document.getElementById('modalActivityContent');
+
+            // Activity details data
+            const activityDetails = {
+                'Study Circles': {
+                    description: 'Our study circles provide a structured environment for learning Islamic knowledge. Each session focuses on specific topics including Quranic exegesis, Hadith studies, Islamic jurisprudence, and contemporary Islamic issues.',
+                    objectives: [
+                        'Deepen understanding of Islamic teachings',
+                        'Develop regular study habits',
+                        'Build community through shared learning',
+                        'Apply Islamic principles to daily life'
+                    ],
+                    requirements: [
+                        'Regular attendance',
+                        'Active participation in discussions',
+                        'Respect for diverse opinions',
+                        'Commitment to personal growth'
+                    ],
+                    benefits: [
+                        'Increased Islamic knowledge',
+                        'Stronger community bonds',
+                        'Personal spiritual development',
+                        'Leadership opportunities'
+                    ]
+                },
+                'Community Service': {
+                    description: 'Engage in meaningful community service projects that make a positive impact on society. Our activities include orphanage visits, elderly care, environmental cleanups, and educational support programs.',
+                    objectives: [
+                        'Serve the local community',
+                        'Develop empathy and compassion',
+                        'Practice Islamic teachings of service',
+                        'Build bridges with wider community'
+                    ],
+                    requirements: [
+                        'Dedication to service',
+                        'Respect for community members',
+                        'Teamwork and cooperation',
+                        'Regular participation'
+                    ],
+                    benefits: [
+                        'Personal fulfillment',
+                        'Community impact',
+                        'Skill development',
+                        'Networking opportunities'
+                    ]
+                }
+            };
+
+            const details = activityDetails[activityName] || {
+                description: 'Join this exciting activity that offers opportunities for growth, learning, and community engagement.',
+                objectives: ['Learn new skills', 'Build relationships', 'Contribute to community'],
+                requirements: ['Regular participation', 'Positive attitude', 'Teamwork'],
+                benefits: ['Personal growth', 'Community service', 'Skill development']
+            };
+
+            modalTitle.textContent = activityName;
+            modalContent.innerHTML = `
+                <div class="activity-details-modal">
+                    <div class="detail-section">
+                        <h4><i class="fas fa-info-circle"></i> About the Activity</h4>
+                        <p>${details.description}</p>
+                    </div>
+                    <div class="detail-section">
+                        <h4><i class="fas fa-bullseye"></i> Objectives</h4>
+                        <ul>
+                            ${details.objectives.map(obj => `<li>${obj}</li>`).join('')}
+                        </ul>
+                    </div>
+                    <div class="detail-section">
+                        <h4><i class="fas fa-list-check"></i> Requirements</h4>
+                        <ul>
+                            ${details.requirements.map(req => `<li>${req}</li>`).join('')}
+                        </ul>
+                    </div>
+                    <div class="detail-section">
+                        <h4><i class="fas fa-star"></i> Benefits</h4>
+                        <ul>
+                            ${details.benefits.map(benefit => `<li>${benefit}</li>`).join('')}
+                        </ul>
+                    </div>
+                    <div class="modal-actions">
+                        <button class="btn btn-primary" onclick="joinActivity('${activityName}'); closeActivityModal();">Join Activity</button>
+                        <button class="btn btn-secondary" onclick="closeActivityModal()">Close</button>
+                    </div>
+                </div>
+            `;
+
+            modal.style.display = 'flex';
+        }
+
+        // Close activity modal
+        function closeActivityModal() {
+            document.getElementById('activityModal').style.display = 'none';
+        }
+
+        // Propose new activity
+        function proposeActivity() {
+            if (window.kiuma) {
+                window.kiuma.showToast('Activity proposal form coming soon!', 'info');
+            }
+        }
+
+        // Modal close button
+        document.getElementById('closeActivityModal').addEventListener('click', closeActivityModal);
+
+        // Close modal on outside click
+        document.getElementById('activityModal').addEventListener('click', function(e) {
+            if (e.target === this) closeActivityModal();
+        });
+
+        // Notifications button
+        document.getElementById('notificationsBtn').addEventListener('click', function() {
+            window.location.href = 'notifications.html';
+        });
+    </script>
+</body>
+</html>
